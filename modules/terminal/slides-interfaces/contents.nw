@@ -1375,12 +1375,14 @@ fast listan utelämnar mindre kluster, och att en kommandorad över SSH är
 den vanliga vägen in, men inte den enda.}
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=6c6f79 swedish=e07e89
+\begin{onlyin}{english} % sync english=33244b swedish=694221
 \leavevmode\ltnote{%
-  \Cref{ex:tor} is the author's first-hand account (author, 2026-11-19 and
-2026-11-20: the students used SNIC, now part of NAISS, and ThinLinc, a
-remote desktop, was not offered to them then, around 2020 to 2022; the
-author named no centre); the students are not named.  It
+  \Cref{ex:tor} is the author's first-hand account (author, 2026-11-19);
+  on 2026-11-20 the author confirmed: \enquote{It was in Linköping,
+  through SNIC which only offered SSH}, around 2020 to 2022.  What SNIC
+  offered these students differs from what the centres themselves had:
+  \cref{app:hpc-cli} finds remote desktops at the Swedish centres.  The
+  students are not named.  It
 illustrates what a command line on a
   remote computer is used for, and it is not evidence for the claim
   about computing clusters, which \cref{app:hpc-cli} examines.
@@ -1390,9 +1392,12 @@ One example comes from KTH.
 \begin{onlyin}{swedish}
 \leavevmode\ltnote{%
   \Cref{ex:tor} är författarens egen berättelse (författaren,
-2026-11-19 och 2026-11-20: studenterna använde SNIC, som nu är en del av
-NAISS, och ThinLinc, ett fjärrskrivbord, erbjöds inte dem då, omkring
-2020--2022; författaren namngav inget centrum); studenterna namnges inte.  Den
+  2026-11-19); den 2026-11-20 bekräftade författaren:
+  \enquote{\foreignlanguage{english}{It was in Linköping, through SNIC
+  which only offered SSH}}, omkring 2020--2022.  Det som SNIC erbjöd de här
+  studenterna skiljer sig från vad centren själva hade: \cref{app:hpc-cli}
+  finner fjärrskrivbord vid de svenska centren.  Studenterna namnges
+  inte.  Den
 belyser vad
 en kommandorad
   på en fjärrdator används till, och den är inget belägg för påståendet
@@ -1405,19 +1410,19 @@ Ett exempel kommer från KTH.
   \begin{example}[\ensv{A simulation too large for a laptop}%
     {En simulering för stor för en bärbar dator}] % sync english=f6d4cc swedish=d0cc37
     \label{ex:tor}
-\begin{onlyin}{english} % sync english=4d67ec swedish=5bdbe2
+\begin{onlyin}{english} % sync english=135912 swedish=a6c029
 Two KTH students had to simulate the Tor network.  That could not be
 done on a laptop: it required a high-performance computer.  They got
-computing time through SNIC, which is now part of NAISS, and the only
-way in that they were offered, around 2020 to 2022, was SSH, that is, a command
-line.
+computing time on one in Linköping, through SNIC, which is now part of
+NAISS, and around 2020 to 2022 SNIC offered them only SSH as the way in,
+that is, a command line.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Två studenter vid KTH behövde simulera Tornätverket.  Det gick inte att
 göra på en bärbar dator: det krävde en högpresterande dator.  De fick
-beräkningstid genom SNIC, som nu är en del av NAISS, och den enda vägen in
-som de erbjöds,
-någon gång 2020--2022, var SSH, alltså en kommandorad.
+beräkningstid på en i Linköping, genom SNIC, som nu är en del av NAISS,
+och omkring 2020--2022 erbjöd SNIC dem bara SSH som väg in, alltså en
+kommandorad.
 \end{onlyin}
   \end{example}
 \end{frame}
