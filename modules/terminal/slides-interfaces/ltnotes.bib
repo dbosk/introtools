@@ -6515,3 +6515,215 @@
   organization = {{Python Software Foundation}},
   note         = {Docstring, as printed by \texttt{help(os.listdir)} in Python 3.14.4},
 }
+
+% === provenance: Xiao2024DevGPT ===
+% CLAIM: Answers that AI assistants give to developers' programming
+%   requests often contain shell (Bash) code: in DevGPT, Bash is the third
+%   most common language of the code blocks in ChatGPT's answers, 4,332 of
+%   19,106 code snippets (22.7 %).
+% FOUND-VIA: scholar search "(ChatGPT OR \"large language model\" OR LLM OR
+%   LLMs OR Copilot OR \"AI assistant\" OR chatbot) AND (\"code snippet\" OR
+%   \"code snippets\" OR \"code block\" OR \"code blocks\") AND (developer OR
+%   developers OR programming OR programmer OR programmers) AND
+%   (conversation OR conversations OR answer OR answers OR response OR
+%   responses)" -n help-answers-terminal -l 0 -p s2 -p openalex -p wos
+%   -p scopus -p arxiv --in title-abstract (query Q8: returned by
+%   openalex, wos, scopus, arxiv; also in the OpenAlex full-text F1);
+%   place 3 in `scholar sessions check -s "Which
+%   programming languages do code snippets in ChatGPT or LLM answers to
+%   developers use, including bash and shell commands?"`.
+% PICKED: the only peer-reviewed paper found in this search (MSR 2024,
+%   4-page dataset paper) that reports the language mix of code in real
+%   ChatGPT answers to developers; primary source of the count. CodeChat (Zhong2025CodeChat) corroborates
+%   on a far larger, more recent sample.
+% QUOTE (p. 1, §1, MSR'24 p. 227): "the dataset contains a total of 29,778
+%   prompts/answers. This includes 19,106 code snippets, with Python
+%   (6,084), JavaScript (4,802), and Bash (4,332) as the top three
+%   programming languages."
+% VERIFIED: full-text PDF read (4 pp.). That the snippets come from
+%   ChatGPT's answers is documented in the dataset README
+%   (https://github.com/NAIST-SE/DevGPT, README.md, field table:
+%   "ListOfCode | Code list from the answer (includes code type and
+%   content)", read 2026-11-20) and in Aguiar2024MultiLanguage's abstract
+%   ("code snippets suggested by ChatGPT"). Scope limits: developers who
+%   shared ChatGPT links on GitHub/Hacker News, July-Oct 2023, GPT-3.5;
+%   "Bash" is ChatGPT's own code-fence label, which covers both one-line
+%   commands and scripts; the figure is a share of code blocks, not of
+%   answers (4,332/29,778 bounds the share of answers holding a Bash block
+%   at <= 14.5 %, my arithmetic). Not first-year students.
+% COUNTER: scholar search "(ChatGPT OR \"large language model\" OR LLM OR
+%   LLMs OR Copilot OR \"AI assistant\" OR chatbot) AND (\"code snippet\" OR
+%   \"code snippets\" OR \"code block\" OR \"code blocks\") AND (conversation
+%   OR conversations OR answer OR answers OR response OR responses) AND
+%   (shell OR bash OR \"command line\" OR terminal OR Python OR Java OR
+%   JavaScript OR \"programming language\" OR \"programming languages\")"
+%   (C4) and C2 -- qualifying, not refuting: Python and JavaScript snippets
+%   outnumber Bash in DevGPT itself, and CodeChat finds JSON and Python
+%   ahead of Bash; no study found that reports shell code as rare in AI
+%   answers. Claim narrowed from "usually" to "about one code block in
+%   six to five".
+% DATE: 2026-11-20
+@inproceedings{Xiao2024DevGPT,
+  author    = {Xiao, Tao and Treude, Christoph and Hata, Hideaki and Matsumoto, Kenichi},
+  title     = {{DevGPT}: Studying Developer-{ChatGPT} Conversations},
+  booktitle = {Proceedings of the 21st International Conference on Mining Software Repositories},
+  series    = {MSR '24},
+  pages     = {227--230},
+  publisher = {ACM},
+  year      = {2024},
+  doi       = {10.1145/3643991.3648400}
+}
+
+% === provenance: Zhong2025CodeChat ===
+% CLAIM: In 1.7 million code snippets that LLM chat assistants generated
+%   in real developer conversations (CodeChat, from WildChat, 2023-2025),
+%   Bash is the third most frequent language, 16 % of the snippets.
+% FOUND-VIA: scholar search Q8 (verbatim query as for Xiao2024DevGPT) -n
+%   help-answers-terminal -l 0 -p s2 -p openalex -p wos -p scopus -p arxiv
+%   --in title-abstract (returned by openalex, arxiv); also by C4 (s2,
+%   openalex, arxiv), Q10 and the OpenAlex full-text search F1
+%   ("(\"Stack Overflow\" OR StackOverflow) AND (\"code snippets\" OR \"code
+%   blocks\") AND (bash OR shell OR \"command line\" OR terminal) AND
+%   (\"programming language\" OR \"programming languages\") AND
+%   (distribution OR proportion OR percentage)" -n
+%   help-answers-terminal-fulltext -l 0 -p openalex); place 8 in the
+%   `sessions check` question on LLM answer languages.
+% PICKED: largest sample of real (not benchmark) developer-LLM
+%   conversations with a reported language distribution of LLM-generated
+%   code; several models (GPT-3.5 to o1). Preprint (arXiv v2, 2026), not
+%   yet refereed: cite beside DevGPT, not alone.
+% QUOTE (pp. 2-3, §II-A and §II-B): "We consider a conversation
+%   code-related if at least one LLM turn contains a code block enclosed in
+%   triple backticks ... followed by a programming language identifier ...
+%   Figure 4 shows the top 20 programming languages generated in CodeChat.
+%   The most frequent are JSON (20%), Python (20%), and Bash (16%),
+%   followed by JavaScript (7%), Java, and HTML (3% each)." 
+% VERIFIED: full-text PDF read (arXiv 2509.10402v2, 10 pp.). Scope
+%   limits: WildChat users (public free chatbot), code-related
+%   conversations only (18.4 % of WildChat); language = the code-fence
+%   label the LLM wrote; share of snippets, not of answers; Bash is
+%   excluded from their quality analysis because shell scripts have
+%   "limited structural complexity" (p. 4), so commands and scripts are
+%   not separated.
+% COUNTER: C4 and C2 as for Xiao2024DevGPT -- qualifying: JSON and Python
+%   are each more frequent than Bash; Bash is a minority (16 %) of
+%   LLM-generated code. Nothing refuting found.
+% DATE: 2026-11-20
+@misc{Zhong2025CodeChat,
+  author        = {Zhong, Suzhen and Zou, Ying and Adams, Bram},
+  title         = {Developer-{LLM} Conversations: An Empirical Study of Interactions and Generated Code Quality},
+  year          = {2025},
+  eprint        = {2509.10402},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  doi           = {10.48550/arXiv.2509.10402},
+  note          = {Preprint, version 2 (2026)}
+}
+
+% === provenance: Islam2022Npm ===
+% CLAIM: On Stack Overflow, in one command-heavy area (npm package usage),
+%   a large share of the accepted answers contain a command to execute:
+%   in a random sample of 286 accepted answers, 19.58 % contain an execute
+%   command alone and a further 15.03 %, 5.24 % and 3.85 % contain one
+%   together with a usage example and/or step-by-step instructions, i.e.
+%   about 44 % in all (my arithmetic from Fig. 5).
+% FOUND-VIA: scholar search "(\"Stack Overflow\" OR StackOverflow OR
+%   ChatGPT OR LLM OR \"AI assistant\") AND (installation OR install OR
+%   \"package manager\" OR pip OR npm OR \"apt-get\" OR \"command-line
+%   tool\" OR \"command-line tools\") AND (answer OR answers OR command OR
+%   commands)" -n help-answers-terminal -l 0 -p s2 -p openalex -p wos
+%   -p scopus -p arxiv --in title-abstract (query Q11; returned by
+%   openalex, wos, scopus, arxiv); kept by `scholar llm classify` as
+%   supports-claim (confidence 0.6).
+% PICKED: the only study in the session that codes Stack Overflow answers
+%   for whether they contain a command to execute and reports the share;
+%   refereed journal; representative random sample. Its scope (answers to
+%   npm package-usage questions) is narrow and command-heavy, so it backs a
+%   share for such questions only, not for Stack Overflow as a whole.
+% QUOTE (p. 14, §4.2 and p. 16, §5.2): "The representative sample consists
+%   of 286 randomly selected accepted answer, with a confidence level of
+%   95% ... Execute command: The accepted answer explicitly mentions
+%   executing commands. In definition, execute commands describe the
+%   process of running a computer software program, script, or command.
+%   As shown in Fig. 4, npm install -g @angular/cli is an execute command
+%   ... We observe that usage example (36.76%) is most dominant attribute
+%   in accepted answer, followed by execute command (19.58%). The third
+%   most frequent (15.03%) attribute combination in the accepted answer is
+%   execute command and usage example."
+% VERIFIED: full-text PDF read (IEICE J-STAGE copy, 8 pp.), Fig. 5 read
+%   as an image: bars "Execute command 19.58", "Execute command and usage
+%   example 15.03", "Execute command, step by step instruction, and usage
+%   example 5.24", "Execute command and step by step instruction 3.85";
+%   sum 43.70 % (my arithmetic). The paper's own text says 36.76 % and its
+%   caption 37.76 % for "usage example" (an internal inconsistency, not
+%   affecting the command figures). Scope: npm package-usage questions,
+%   developers, not novices.
+% COUNTER: C5 "(\"Stack Overflow\" OR StackOverflow OR ChatGPT OR LLM OR
+%   \"AI assistant\") AND (installation OR install OR \"package manager\" OR
+%   pip OR npm OR \"apt-get\" OR shell OR bash OR \"command line\" OR
+%   terminal) AND (answer OR answers OR command OR commands) AND (rare OR
+%   minority OR \"small share\" OR few OR proportion OR prevalence OR GUI
+%   OR \"graphical user interface\")" -- qualifying: the companion study
+%   of package-manager issues (Islam et al., IEICE 2023, also Q11) finds
+%   external links, not commands, the most common attribute of accepted
+%   answers (Maven 45.09 %, npm 44.37 %, NuGet 42.86 %); usage examples
+%   outnumber commands here too. Nothing refuting.
+% DATE: 2026-11-20
+@article{Islam2022Npm,
+  author  = {Islam, Syful and Wang, Dong and Gaikovina Kula, Raula and Ishio, Takashi and Matsumoto, Kenichi},
+  title   = {An Exploration of npm Package Co-Usage Examples from {Stack Overflow}: A Case Study},
+  journal = {IEICE Transactions on Information and Systems},
+  volume  = {E105.D},
+  number  = {1},
+  pages   = {11--18},
+  year    = {2022},
+  doi     = {10.1587/transinf.2021mpp0003}
+}
+
+% === provenance: VSCodePythonTutorial ===
+% CLAIM: In VS Code, running a Python file opens a terminal panel and runs
+%   the program there.
+% FOUND-VIA: known item, the editor's own documentation, "Getting Started
+%   with Python in VS Code", https://code.visualstudio.com/docs/python/
+%   python-tutorial (curl, 2026-11-20); the author's review note on
+%   Gränssnitt v1, p. 13, named the point.
+% PICKED: the maker's documentation of the behaviour, primary.
+% QUOTE (section "Run Python code"): "Click the Run Python File play button
+%   in the top-right side of the editor. The button opens a terminal panel
+%   in which your Python interpreter is automatically activated, then runs
+%   python3 hello.py (macOS/Linux) or python hello.py (Windows)"
+% VERIFIED: full-text (the documentation page, read in full on
+%   2026-11-20; undated, so the access date is given).
+% COUNTER: none found, searched: VSCodium's site and documentation
+%   (vscodium.com; github.com/VSCodium/vscodium docs/index.md, 2026-11-20),
+%   which do not document running Python, so the text names VS Code only.
+% DATE: 2026-11-20
+@online{VSCodePythonTutorial,
+  author       = {{Microsoft}},
+  title        = {Getting Started with {Python} in {VS Code}},
+  organization = {Visual Studio Code documentation},
+  url          = {https://code.visualstudio.com/docs/python/python-tutorial},
+  urldate      = {2026-11-20},
+}
+
+% === provenance: VSCodeTerminalBasics ===
+% CLAIM: VS Code has an integrated terminal.
+% FOUND-VIA: known item, the editor's own documentation, "Terminal
+%   Basics", https://code.visualstudio.com/docs/terminal/basics (curl,
+%   2026-11-20).
+% PICKED: the maker's documentation, primary.
+% QUOTE (opening paragraph): "Visual Studio Code includes a full featured
+%   integrated terminal that starts at the root of your workspace."
+% VERIFIED: full-text (the documentation page, read on 2026-11-20;
+%   undated, so the access date is given).
+% COUNTER: none found, searched: VSCodium's site and documentation
+%   (2026-11-20), which say only that VSCodium is a binary distribution of
+%   VS Code; the text names VS Code only.
+% DATE: 2026-11-20
+@online{VSCodeTerminalBasics,
+  author       = {{Microsoft}},
+  title        = {Terminal Basics},
+  organization = {Visual Studio Code documentation},
+  url          = {https://code.visualstudio.com/docs/terminal/basics},
+  urldate      = {2026-11-20},
+}

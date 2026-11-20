@@ -248,15 +248,15 @@ den i en filhanterare.
 \end{onlyin}
 
 \begin{frame}[fragile]
-  \begin{figure}[htbp]
+  \begin{figure}[tbp]
     \begin{sidecaption}{\ensv{The directory \texttt{demo} in a file
       manager, GNOME Files: six files, each shown as an icon with its
       name.  The directory also holds a hidden file, which the file
-      manager does not show.  Screenshot taken for this course.}%
+      manager does not show.}%
       {Katalogen \texttt{demo} i en filhanterare, GNOME Files: sex
       filer, var och en visad som en ikon med sitt namn.  Katalogen
-      innehåller också en dold fil, som filhanteraren inte visar.
-      Skärmbilden är tagen för den här kursen.}}[fig:demo-gui] % sync english=d6e14f swedish=d9e898
+      innehåller också en dold fil, som filhanteraren inte
+      visar.}}[fig:demo-gui] % sync english=cb9332 swedish=a84f6c
       \includegraphics[width=0.9\linewidth,height=0.55\textheight,
         keepaspectratio]{figs/gui-files-demo.png}
     \end{sidecaption}
@@ -481,7 +481,7 @@ i [[demo]]:
 \end{frame}
 
 \begin{frame}[fragile]
-  \begin{figure}[htbp]
+  \begin{figure}[tbp]
     \begin{sidecaption}{\ensv{Listing a directory with \texttt{dir} in
       the Command shell of Windows: the directory \texttt{C:\textbackslash
       Temp} of a Windows system in 2009.  Besides the names,
@@ -524,7 +524,7 @@ finger i stället för en mus.
 \end{onlyin}
 
 \begin{frame}[fragile]
-  \begin{figure}[htbp]
+  \begin{figure}[tbp]
     \begin{sidecaption}{\ensv{Graphical user interfaces of two systems:
       the desktop of Ubuntu 24.04, a Linux system (left), and the home
       screen of Android 14 (Go edition) on a phone (right).  Images:
@@ -541,13 +541,13 @@ finger i stället för en mus.
   \end{figure}
 \end{frame}
 
-\begin{onlyin}{english} % sync english=38db76 swedish=3059b2
+\begin{onlyin}{english} % sync english=e454c5 swedish=f4dc18
 \leavevmode\ltnote{%
   Relevant learning objectives: \ref{InterfacesLOKinds} and
   \ref{InterfacesLOBoth}.
 
   An open exercise: many differences are true, and the class's answers
-  are gone through on the slides.  The model answer after it is in
+  are gone through on the slides.  The solution after it is in
   the notes only.  It points to the
   difference the rest of the lecture builds on, text in both directions,
   which a program can write and read as well as a person can; it is not
@@ -564,7 +564,7 @@ We have now seen the same task done through two user interfaces.
   \ref{InterfacesLOBoth}.
 
   En öppen övningsuppgift: många skillnader är sanna, och klassens svar
-  gås igenom på bilderna.  Modellsvaret efter den finns bara i
+  gås igenom på bilderna.  Lösningsförslaget efter den finns bara i
   anteckningarna.  Det pekar på den skillnad som resten av föreläsningen
   bygger på, text i båda riktningarna, som ett program kan skriva och
   läsa lika väl som en människa; det är inte det enda försvarbara
@@ -593,7 +593,7 @@ avgörande?
   \end{exercise}
 \end{frame}
 
-\begin{solution}[\ensv{A model answer}{Ett modellsvar}] % sync english=55b158 swedish=fa89ac
+\begin{solution}
   \label{sol:crucial-difference}
 \begin{onlyin}{english} % sync english=1e3d7d swedish=a6d4b8
 There are many.  In the GUI you see what is there and point at it, so
@@ -1174,7 +1174,7 @@ kolumner som det vill; men du skriver mer själv.  Föreläsningarna
 vidare på skalets sida.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=253bc2 swedish=5c8b5b
+\begin{onlyin}{english} % sync english=d47452 swedish=5f45c6
 \leavevmode\ltnote{%
   Relevant learning objective: \ref{InterfacesLOBoth}.
 
@@ -1183,9 +1183,9 @@ vidare på skalets sida.
   \Cref{ex:reports} asks how the task would be done in a file manager
   before anything is said about the command line's way, so that the
   student meets the cost of the GUI for a bulk task first-hand.  The
-  numbers (3287 files, 368 to pick) come from the runs and from the
-  generator, so they hold for the data the students can generate
-  themselves.
+  numbers (3287 files, 368 to pick) come from the runs on reports that
+  the build makes with a script beside the deck; the lecture
+  \emph{Scripts} is to show that script.
 }%
 Now a task where the difference counts.  The directory [[reports]]
 holds one report per day from 1 January 2001 to 31 December 2009, each
@@ -1201,8 +1201,8 @@ lets only the first lines through, shows how they are named:
   frågar hur uppgiften skulle göras i en filhanterare innan något sägs om
   kommandoradens sätt, så att studenten själv möter vad ett GUI kostar
   för en massuppgift.  Talen (3287 filer, 368 att välja) kommer från
-  körningarna och från generatorn, så de gäller för den data som
-  studenterna kan skapa själva.
+  körningarna på rapporter som bygget skapar med ett skript bredvid
+  föreläsningen; föreläsningen \emph{Skript} ska visa det skriptet.
 }%
 Nu en uppgift där skillnaden spelar roll.  Katalogen [[reports]]
 innehåller en rapport per dag från den 1 januari 2001 till den 31
@@ -1225,62 +1225,6 @@ I katalogen [[examples]]:
     \runshell[transcript, cwd=examples]{ls reports | head -n 3}
   \end{example}
 \end{frame}
-
-\begin{onlyin}{english} % sync english=b7d2a3 swedish=b4323e
-We made the reports with a short script, which writes one small file per
-day.  You will be able to read all of it after the lecture
-\emph{Scripts}; here it is, so that you can make the same reports
-yourself.  It runs through the years, the months and the days, and the
-number of days in a month comes from a small function, which knows that
-February has 29 days in a leap year.
-\end{onlyin}
-\begin{onlyin}{swedish}
-Vi skapade rapporterna med ett kort skript, som skriver en liten fil per
-dag.  Du kommer att kunna läsa hela det efter föreläsningen
-\emph{Skript}; här är det, så att du kan skapa samma rapporter själv.
-Det går igenom åren, månaderna och dagarna, och antalet dagar i en månad
-kommer från en liten funktion, som vet att februari har 29 dagar ett
-skottår.
-\end{onlyin}
-
-<<[[generate-reports.sh]]>>=
-#!/bin/sh
-<<function [[days_in_month]]>>
-
-mkdir -p reports
-for year in $(seq 2001 2009); do
-  for month in 01 02 03 04 05 06 07 08 09 10 11 12; do
-    for day in $(seq -w 1 "$(days_in_month "$year" "$month")"); do
-      echo "Report for $year-$month-$day" \
-        > "reports/$year-$month-$day.txt"
-    done
-  done
-done
-@
-
-\begin{onlyin}{english} % sync english=f3e3f2 swedish=78dcfa
-A year is a leap year if it is divisible by four, except a year
-divisible by 100 that is not divisible by 400:
-\end{onlyin}
-\begin{onlyin}{swedish}
-Ett år är ett skottår om det är delbart med fyra, utom ett år som är
-delbart med 100 men inte med 400:
-\end{onlyin}
-
-<<function [[days_in_month]]>>=
-days_in_month() {
-  case $2 in
-    04 | 06 | 09 | 11) echo 30 ;;
-    02)
-      if [ $((($1 % 4 == 0 && $1 % 100 != 0) || $1 % 400 == 0)) -eq 1 ]
-      then echo 29
-      else echo 28
-      fi
-      ;;
-    *) echo 31 ;;
-  esac
-}
-@
 
 \begin{frame}[fragile]
   \begin{exercise}[\ensv{The summer reports}{Sommarrapporterna}] % sync english=aeafdd swedish=593eca
@@ -1597,6 +1541,37 @@ Linux efterliknar det och att Android är byggt på Linuxkärnan; svaret är
 olika för olika system.}  Android, ett system för mobiltelefoner, är byggt
 på Linuxkärnan, men resten av systemet är inte som på en Linuxdator, så
 du kan inte räkna med samma kommandorad där.
+\end{onlyin}
+
+\begin{onlyin}{english} % sync english=c2b19a swedish=c775e2
+You will meet the terminal on your own computer too, whenever you
+program.  If you run a Python program in the editor VS Code, the editor
+runs it in its integrated terminal\autocite{VSCodeTerminalBasics}: the
+button for running a Python file \textcquote{VSCodePythonTutorial}{opens
+a terminal panel in which your Python interpreter is automatically
+activated, then runs python3 hello.py}.  And when you look for help with
+a programming task, on Stack Overflow or from an AI assistant, a fair
+share of the answers are commands to type in a terminal.  In two large
+collections of programming conversations with AI assistants, 16 and 23
+per cent of the code blocks were Bash, that is, shell commands or
+scripts\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, and for questions
+about using packages from npm, about two in five accepted answers on
+Stack Overflow contain a command to run\autocite{Islam2022Npm}.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Du möter terminalen på din egen dator också, så snart du programmerar.
+Kör du ett Pythonprogram i redigeraren VS Code kör redigeraren det i sin
+inbyggda terminal\autocite{VSCodeTerminalBasics}: knappen för att köra en
+Pythonfil \foreigntextcquote{english}{VSCodePythonTutorial}{opens a
+terminal panel in which your Python interpreter is automatically
+activated, then runs python3 hello.py}.  Och när du söker hjälp med en
+programmeringsuppgift, på Stack Overflow eller hos en AI-assistent, är en
+hel del av svaren kommandon som du ska skriva i en terminal.  I två stora
+samlingar av programmeringssamtal med AI-assistenter var 16 och 23 procent
+av kodblocken Bash, alltså skalkommandon eller
+skalskript\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, och på frågor om
+att använda paket från npm innehåller ungefär två av fem accepterade svar
+på Stack Overflow ett kommando att köra\autocite{Islam2022Npm}.
 \end{onlyin}
 
 \begin{frame}[fragile]

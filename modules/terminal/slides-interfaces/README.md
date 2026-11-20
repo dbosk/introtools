@@ -28,9 +28,15 @@ later):
 
 - `demo/` is the directory the runs list (tracked; it holds one hidden
   file, `.settings`).  The file-manager figure shows this directory.
-- `examples/` is generated: the two Python programs and
-  `generate-reports.sh` are tangled from `contents.nw`, and
-  `examples/reports/` (3287 files) is made by running that script.
+- `examples/` is generated: the two Python programs are tangled from
+  `contents.nw`, and `examples/reports/` (3287 files, one per day of
+  2001--2009) is made by running `generate-reports.sh`.
+- `generate-reports.sh` is tracked here but not shown in the deck: the
+  lecture *Scripts* is to show it (author, 2026-11-20).  Its copy in
+  `slides-scripting/code/generate.sh` differs (30 days in every month,
+  3240 files in `tmp-reports/`, `echo -n`); *Scripts* should take this
+  version when it is converted, so that its counts match (368 summer
+  reports of 2005--2008).
 - `litteratursokning/` holds the exports of the three claim searches,
   copied in as exported, never hand-edited:
   - `cli-efficiency-full.tex` and `-full-sv.tex`, the hit lists of

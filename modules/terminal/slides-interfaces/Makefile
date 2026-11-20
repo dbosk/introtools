@@ -30,7 +30,6 @@ SRC+=		$(wildcard demo/* demo/.settings)
 # The tangled programs.  Recaps re-display these files with
 # \inputminted, so they must be built before the PDFs.
 EXAMPLES+=	examples/ls-api.py examples/ls.py
-EXAMPLES+=	examples/generate-reports.sh
 
 # noweb names every chunk label after the woven file, and every deck's
 # source is called contents.nw, so a book binding several decks would give
@@ -51,13 +50,15 @@ examples/%.sh: contents.nw
 	${NOTANGLE.sh}
 
 # The reports that the reports task is about: one file per day of
-# 2001--2009, made by the tangled script and never committed.  The stamp
-# stands for the whole directory, since its 3287 files have no one name to
-# depend on.
+# 2001--2009, made by generate-reports.sh (tracked beside the deck, not
+# shown in it; the lecture Scripts is to show it) and never committed.
+# The stamp stands for the whole directory, since its 3287 files have no
+# one name to depend on.
 REPORTS=	examples/reports/.made
-${REPORTS}: examples/generate-reports.sh
+${REPORTS}: generate-reports.sh
 	${RM} -R examples/reports
-	cd examples && sh generate-reports.sh
+	mkdir -p examples
+	cd examples && sh ../generate-reports.sh
 	touch $@
 
 .PHONY: examples
