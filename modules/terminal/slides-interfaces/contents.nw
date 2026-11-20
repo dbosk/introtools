@@ -1431,11 +1431,12 @@ fast listan utelämnar mindre kluster, och att en kommandorad över SSH är
 den vanliga vägen in, men inte den enda.}
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=d93a1e swedish=34e2fc
+\begin{onlyin}{english} % sync english=6c6f79 swedish=e07e89
 \leavevmode\ltnote{%
   \Cref{ex:tor} is the author's first-hand account (author, 2026-11-19 and
-2026-11-20: ThinLinc, a remote desktop, was not offered to the
-students then, around 2020 to 2022); the students are not named.  It
+2026-11-20: the students used SNIC, now part of NAISS, and ThinLinc, a
+remote desktop, was not offered to them then, around 2020 to 2022; the
+author named no centre); the students are not named.  It
 illustrates what a command line on a
   remote computer is used for, and it is not evidence for the claim
   about computing clusters, which \cref{app:hpc-cli} examines.
@@ -1445,8 +1446,10 @@ One example comes from KTH.
 \begin{onlyin}{swedish}
 \leavevmode\ltnote{%
   \Cref{ex:tor} är författarens egen berättelse (författaren,
-2026-11-19 och 2026-11-20: ThinLinc, ett fjärrskrivbord, erbjöds inte
-studenterna då, omkring 2020--2022); studenterna namnges inte.  Den belyser vad
+2026-11-19 och 2026-11-20: studenterna använde SNIC, som nu är en del av
+NAISS, och ThinLinc, ett fjärrskrivbord, erbjöds inte dem då, omkring
+2020--2022; författaren namngav inget centrum); studenterna namnges inte.  Den
+belyser vad
 en kommandorad
   på en fjärrdator används till, och den är inget belägg för påståendet
   om beräkningskluster, som \cref{app:hpc-cli} prövar.
@@ -1458,16 +1461,18 @@ Ett exempel kommer från KTH.
   \begin{example}[\ensv{A simulation too large for a laptop}%
     {En simulering för stor för en bärbar dator}] % sync english=f6d4cc swedish=d0cc37
     \label{ex:tor}
-\begin{onlyin}{english} % sync english=947693 swedish=ea1f97
+\begin{onlyin}{english} % sync english=4d67ec swedish=5bdbe2
 Two KTH students had to simulate the Tor network.  That could not be
 done on a laptop: it required a high-performance computer.  They got
-computing time on one in Linköping, and the only way in that they were
-offered, around 2020 to 2022, was SSH, that is, a command line.
+computing time through SNIC, which is now part of NAISS, and the only
+way in that they were offered, around 2020 to 2022, was SSH, that is, a command
+line.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Två studenter vid KTH behövde simulera Tornätverket.  Det gick inte att
 göra på en bärbar dator: det krävde en högpresterande dator.  De fick
-beräkningstid på en i Linköping, och den enda vägen in som de erbjöds,
+beräkningstid genom SNIC, som nu är en del av NAISS, och den enda vägen in
+som de erbjöds,
 någon gång 2020--2022, var SSH, alltså en kommandorad.
 \end{onlyin}
   \end{example}
