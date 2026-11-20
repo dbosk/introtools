@@ -118,7 +118,8 @@ ink only once its comments are fully addressed in a newer version (the
   is posed in *Interfaces* and solved in *Scripts* (author, 2026-11-18).
   The reports, one file per day of 2001--2009 (3287), are made at build
   time by the chunk `generate-reports.sh` in *Interfaces* and never
-  committed; *Scripts* reuses that chunk rather than a copy
+  committed. *Scripts* is not converted yet; when it is, it must reuse
+  that chunk rather than a copy
   (`didactic-decks/references/build-and-gotchas.md`, "Reusing a program
   another deck tangles").
 - Every backed-claim appendix chapter (B onwards; not the method chapter A;
@@ -140,7 +141,27 @@ counts too: several of its answers (error messages, literate programming,
 DRY, PEP 8) may meet claims in these decks, and a bilingual deck's
 appendix serves both books.
 
-Backed so far (question → answer): none yet.
+Backed so far (question → answer), all in *Interfaces* (agent work, not
+yet reviewed by the author):
+- B: is a command line more efficient or reproducible than a GUI for
+  repeated or bulk work, and harder for novices? → no general efficiency
+  advantage (the experiments split; the practice crossover is shown only
+  for keyboard shortcuts in GUIs); for bulk work no controlled
+  comparison, only case studies and small user studies of automation
+  against manual work, one preliminary 10-person experiment, and
+  administrators' reports; scripting for reproducibility is advice,
+  beside spreadsheet errors at scale and research scripts that often do
+  not re-run; harder for novices at the start in most studies, not all.
+- C: do HPC systems run Linux and are they reached through a command
+  line? → every TOP500 system runs Linux since November 2017 (smaller
+  clusters are not counted); SSH is the usual way in, not the only one
+  (remote desktops, web portals, notebooks); that the command line is a
+  barrier is often said, not measured.
+- D: which of today's systems descend from Unix? → the BSD systems and
+  macOS (code history; macOS is certified UNIX 03); Linux imitates Unix
+  and aims at POSIX and the Single UNIX Specification; Android builds on
+  the Linux kernel with a user space of its own; authors use "Unix-like"
+  and "descend" loosely.
 
 ## Build environment
 

@@ -31,9 +31,17 @@ later):
 - `examples/` is generated: the two Python programs and
   `generate-reports.sh` are tangled from `contents.nw`, and
   `examples/reports/` (3287 files) is made by running that script.
-- `litteratursokning/unix-lineage-full.tex` and `-full-sv.tex` are the
-  hit lists of Appendix D, exported with `scholar sessions export
-  unix-lineage -f table --bearing-only --lang en|sv`.
+- `litteratursokning/` holds the exports of the three claim searches,
+  copied in as exported, never hand-edited:
+  - `cli-efficiency-full.tex` and `-full-sv.tex`, the hit lists of
+    Appendix B, and `cli-efficiency.csv`, every record of the session
+    `cli-efficiency` with its decision (abstract column dropped for size);
+  - `hpc-cli-full.tex`, `-full-sv.tex` (Appendix C) and `hpc-cli.csv`;
+  - `unix-lineage-full.tex`, `-full-sv.tex` (Appendix D) and
+    `unix-lineage.csv`.
+  The tables come from `scholar sessions export <session> -f table
+  --bearing-only --lang en|sv --cited-from ltnotes.bib`; each appendix's
+  author's note (a `%` block above its `\input`) gives the full command.
 
 ## Figures
 
@@ -46,7 +54,7 @@ later):
 
 Still to supply: desktops of Windows and macOS and the home screen of an
 iPhone for `fig:gui-systems`.  No free image was found; Microsoft allows
-screenshots that the author takes himself (credit "Used with permission
+screenshots that the author takes (credit "Used with permission
 from Microsoft."), Apple's terms need written consent.
 
 The recorded lecture that the deck replaces:

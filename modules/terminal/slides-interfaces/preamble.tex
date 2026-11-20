@@ -21,6 +21,10 @@
   maxbibnames=99,
 ]{biblatex}
 \addbibresource{ltnotes.bib}
+% didactic turns url off globally; the dictionary entries (@inreference)
+% must still show where and when they were read (Appendix A.2 says their
+% footnotes do), so the type option turns it back on for them.
+\ExecuteBibliographyOptions[inreference]{url=true}
 % The web pages the appendices cite have long URLs; let biblatex break
 % them between letters rather than run them into the margin.
 \setcounter{biburllcpenalty}{7000}

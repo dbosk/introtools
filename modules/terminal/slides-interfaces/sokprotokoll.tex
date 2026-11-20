@@ -354,21 +354,23 @@ och ett med den styrka som dess bilaga bär.
 \section{\ensv{A note on language models}%
   {En anmärkning om språkmodeller}} % sync english=9c8834 swedish=eaaa32
 
-\begin{onlyin}{english} % sync english=48d940 swedish=6c7d2d
+\begin{onlyin}{english} % sync english=d02c3a swedish=23aa0a
 The searches in these appendices gave hundreds or thousands of hits
 each.  A language model was used to \emph{sort} them (does the hit
 belong to the topic at all, and which way does it point?) so that the
 screening could be checked.  In these appendices an AI agent, a language
 model working for the author, also ran the searches, fetched the
-documents, found the quotations in them and wrote the notes on the
+documents (the dictionary entries excepted: the author read those in a
+browser and pasted them), found the quotations in them and wrote the notes on
+the
 sources and the drafts of the chapters; every quotation is taken from
 the source's text, not from the model's memory.  Notice the division of
 labour: the model sorted, searched and drafted, but every source that is
 cited is to be read and chosen by a person, and the sorting too is to be
 confirmed by a person.  A model that sorts by abstracts can be wrong.
 The tables therefore list the records that bear on each claim, with the
-model's confidence where no person or agent confirmed its call, so that
-it can be questioned; the excluded records are kept with their decisions
+confidence that the screening model or agent gave each row, so that it
+can be questioned; the excluded records are kept with their decisions
 in the search's record; and the start of each appendix says that the
 human review is not yet complete.  Do use
 language models to find and sort; never let them be the last link.  They
@@ -380,16 +382,18 @@ var.  En språkmodell användes för att \emph{sortera} dem (hör träffen
 alls till ämnet, och åt vilket håll pekar den?) så att gallringen
 (\foreignlanguage{english}{screening}) kunde
 kontrolleras.  I de här bilagorna gjorde en AI-agent, en språkmodell som
-arbetade åt författaren, också sökningarna, hämtade dokumenten, letade
+arbetade åt författaren, också sökningarna, hämtade dokumenten (utom
+ordboksartiklarna: dem läste
+författaren i en webbläsare och klistrade in), letade
 upp citaten i dem och skrev anteckningarna om källorna och utkasten till
 kapitlen; varje citat är hämtat ur källans text, inte ur modellens
 minne.  Lägg märke till arbetsfördelningen: modellen sorterade, sökte och
 skrev utkast, men varje källa som citeras ska läsas och väljas av en
 människa, och även sorteringen ska bekräftas av en människa.  En modell
 som sorterar efter sammanfattningar kan ta miste.  Tabellerna listar
-därför de poster som rör varje påstående, med
-modellens konfidens där ingen människa eller agent bekräftat dess
-bedömning, så att den kan ifrågasättas; de uteslutna posterna sparas med
+därför de poster som rör varje påstående, med den
+konfidens som den gallrande modellen eller agenten gav varje rad, så att
+den kan ifrågasättas; de uteslutna posterna sparas med
 sina beslut i sökningens uppteckning; och början av varje bilaga säger
 att den mänskliga granskningen ännu inte är avslutad.  Använd gärna
 språkmodeller för att hitta och sortera; låt dem aldrig vara den sista länken.
@@ -718,8 +722,11 @@ bredvid orden i T2:s andra block, i T1:s andra block eller desktop.
 \begin{table}[htbp]
   \begin{sidecaption}{\ensv{Queries and hits per database, 18 November
     2026, with the tool \texttt{scholar}.  S = support query, C = counter
-    query, T = query in titles only; no source was retrieved as a known
-    item, but S9 adds two phrases taken from a study it had to return
+    query, T = query in titles only.  One source was retrieved as a known
+    item, outside these queries: the forensic reanalysis cited for the
+    errors in gene signatures, the primary study behind a commentary
+    that S7 returned; it is not in the hit table.  S9 adds two phrases taken
+    from a study it had to return
     (see the text).  The blocks are defined in the text.  Databases: OpenAlex
     (OA; not open access), Web of Science (WoS), IEEE Xplore (IEEE),
     Scopus, DBLP.  The searches have no upper limit: the numbers are
@@ -738,7 +745,10 @@ bredvid orden i T2:s andra block, i T1:s andra block eller desktop.
     used further.}%
     {Frågor och träffar per databas, 18 november 2026, med verktyget
     \texttt{scholar}.  S = stödfråga, C = motfråga, T = fråga bara i
-    titlar; ingen källa hämtades som känd titel, men S9 lägger till två
+    titlar.  En källa hämtades som känd titel, utanför de här frågorna: den
+    kriminaltekniska omanalys som citeras för felen i gensignaturer,
+    primärstudien bakom en kommentar som S7 gav; den finns inte i
+    träfftabellen.  S9 lägger till två
     fraser hämtade från en studie som den måste ge (se texten).  Blocken
     definieras i
     texten.  Databaser: OpenAlex (OA; inte open access), Web of Science
@@ -756,7 +766,7 @@ bredvid orden i T2:s andra block, i T1:s andra block eller desktop.
     (hastighetsgräns), IEEE svarade på C7 vid det andra (tidsgräns).
     Semantic Scholar, som inte står i tabellen, svarade på S1 med 0
     träffar: dess sökning tar inga booleska operatorer, så den användes
-    inte vidare.}% % sync english=c60143 swedish=ef17d0
+    inte vidare.}% % sync english=115e63 swedish=278792
   }[tab:cli-efficiency-queries]
     \centering\footnotesize
     \begin{tabular}{@{}llrrrrr@{}}
@@ -928,7 +938,7 @@ få tag på någon av dem.
 \end{onlyin}
 
 \paragraph{\ensv{Screening.}{Gallring.}} % sync english=156955 swedish=fe7361
-\begin{onlyin}{english} % sync english=ca78f5 swedish=f0e2c4
+\begin{onlyin}{english} % sync english=a8b234 swedish=03426e
 The searches returned 10\,405 records, 9\,744 after records of the same
 work from different databases were merged.  The hits in
 \cref{tab:cli-efficiency-queries} add up to 18\,372, more than the
@@ -969,8 +979,8 @@ as \emph{dataset record}.  The 802 include ten records whose abstract
 field held only other text, such as affiliations; the other 24 records
 without an abstract were decided as copies of a record of the same work
 that has one.  Two works that this appendix cites are among the
-excluded: the teachers' report of \textcite{Kendon2016Unix}, which states
-no data, and the interview study of \textcite{Doyle2007Why}, which
+excluded: the teachers' report of \textcite{Kendon2016Unix}, whose abstract
+reports no data, and the interview study of \textcite{Doyle2007Why}, which
 concerns teachers' conceptions, not users; both are cited as background.
 The criteria are these: a record is
 excluded if it is one of the following.
@@ -1035,8 +1045,9 @@ och 765 som \emph{datamängdspost}.  De 802 omfattar tio poster vars fält
 för sammanfattning bara innehöll annan text, som författarnas
 institutioner; de övriga 24 posterna utan sammanfattning avgjordes som
 kopior av en post för samma verk som har en.  Två verk som bilagan citerar
-är bland de uteslutna: lärarrapporten av \textcite{Kendon2016Unix}, som
-inte redovisar några data, och intervjustudien av \textcite{Doyle2007Why},
+är bland de uteslutna: lärarrapporten av \textcite{Kendon2016Unix}, vars
+sammanfattning inte redovisar några data, och intervjustudien av
+\textcite{Doyle2007Why},
 som gäller lärares uppfattningar, inte användare; båda citeras som
 bakgrund.
 Kriterierna är dessa: en post
@@ -1450,7 +1461,7 @@ analys ta en minut där manuell analys tar en expert timmar
 \end{onlyin}
 
 \paragraph{\ensv{Reproducibility.}{Reproducerbarhet.}} % sync english=32663b swedish=3a7076
-\begin{onlyin}{english} % sync english=4580e3 swedish=f0a06a
+\begin{onlyin}{english} % sync english=35068c swedish=88815d
 The advice is clear and widely repeated.  Among rules for reproducible
 computational research, \textcquote[2]{Sandve2013Ten}{\textins*{w}henever
 possible, rely on the execution of programs instead of manual
@@ -1512,7 +1523,8 @@ the results of 15~per~cent of statistics papers on brain imaging data
 could be reproduced \autocite{Xiong2022State}, of computational physics
 papers whose code was obtained two thirds could not easily be
 regenerated \autocite{Stodden2018Enabling}, and in hydrology
-1.6~per~cent of the tested articles could \autocite{Stagge2019Assessing}.
+1.6~per~cent of the tested articles could, fully or in part
+\autocite{Stagge2019Assessing}.
 And a graphical tool can keep the record that makes work repeatable:
 the \enquote{good enough} practices name data-cleaning tools that
 \textcquote[5]{Wilson2017Good}{provide a graphical user interface but
@@ -1609,7 +1621,7 @@ resultaten i 15~procent av statistikartiklarna om hjärnavbildningsdata
 gick att återskapa \autocite{Xiong2022State}, av artiklarna i
 beräkningsfysik vars kod kunde fås gick två tredjedelar inte lätt att
 återskapa \autocite{Stodden2018Enabling}, och inom hydrologi gick det
-för 1,6~procent av de prövade artiklarna
+för 1,6~procent av de prövade artiklarna, helt eller delvis
 \autocite{Stagge2019Assessing}.  Och ett grafiskt verktyg kan föra den
 logg som gör arbete upprepbart: \enquote{good enough}-praxisen nämner
 verktyg för datarensning som
@@ -1632,7 +1644,8 @@ och ingen av tio
 hydrologiska modeller som byggts genom ett grafiskt gränssnitt gick lätt
 att återskapa \autocite{Chawanda2020User}.  Men kod fallerar också: två
 tredjedelar av exempelkoden på modellkort gick inte att köra
-\autocite{Yao2026Understanding}, två av 19 notebooks från publicerade
+\autocite{Yao2026Understanding}, två av 19 interaktiva anteckningsböcker
+(\foreignlanguage{english}{notebooks}) från publicerade
 artiklar gick att återskapa \autocite{Kashiwa2026Study}, få bidrag till
 jämförelsetester gick att installera som de publicerats
 \autocite{Lyu2026Code}, arkiverade sökkörningar gick inte längre att
@@ -1644,7 +1657,7 @@ Willems2026Insights,Nust2022Infrastructures,Nong2023Open}.
 \end{onlyin}
 
 \paragraph{\ensv{Novices.}{Nybörjare.}} % sync english=418c40 swedish=545f0f
-\begin{onlyin}{english} % sync english=eabb2c swedish=4452ee
+\begin{onlyin}{english} % sync english=4099d3 swedish=13f2d8
 That newcomers find a command line harder at first is supported, but
 not without exceptions.  Novices made more errors and took longer with
 typed commands than with direct manipulation, and their errors were
@@ -1685,8 +1698,9 @@ web environment, though they felt less at ease with it
 \autocite{Cooper2020Exploring}.  How commands are named matters more
 than whether they are natural words: names that told operations with
 different syntax apart \textcquote{Landauer1983Natural}{greatly reduced
-difficulty}.  As background, teachers describe, in a report without
-data, that many students arrive without any experience of a command line
+difficulty}.  As background, teachers describe, in a report whose
+abstract reports no data, that many students arrive without any experience of a
+command line
 \autocite{Kendon2016Unix}, and
 among computing teachers \textcquote{Doyle2007Why}{Unix as a command
 line interface superior to GUIs} is itself one of their conceptions of
@@ -1766,7 +1780,9 @@ en webbmiljö, fastän de kände sig mindre hemma i den
 \autocite{Cooper2020Exploring}.  Hur kommandon heter spelar större roll
 än om de är naturliga ord: namn som skilde operationer med olika syntax
 åt \foreigntextcquote{english}{Landauer1983Natural}{greatly reduced
-difficulty}.  Som bakgrund beskriver lärare, i en rapport utan data, att
+difficulty}.  Som bakgrund beskriver lärare, i en rapport vars sammanfattning
+inte
+redovisar några data, att
 många studenter kommer utan någon erfarenhet av en kommandorad
 \autocite{Kendon2016Unix}, och bland
 datavetenskapslärare är
@@ -2252,7 +2268,7 @@ säger \emph{vi} är det agentens arbete, som författaren ännu inte har
 granskat.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=aa0a11 swedish=a991f3
+\begin{onlyin}{english} % sync english=4248ab swedish=2019d6
 We searched with the literature tool \texttt{scholar}, which sends one
 query to several bibliographic databases and records every query, its
 results and how each database answered.  OpenAlex, IEEE Xplore, Web of
@@ -2322,6 +2338,11 @@ database returned.  The counter queries C2--C6 reuse the HPC, Access and
 Barrier blocks of the support queries and set the Portal or Interactive
 block where the support queries have the Command line block; C4 has both.
 The first query has no Unix in its operating-system block; the others do.
+The caption of \cref{tab:sok-hpc-cli} counts failed and
+undated searches over every search that the session records, which
+besides these 13 queries includes superseded first versions of S2--S5
+and C1--C4, a merged record of S1 and title queries to IEEE Xplore in a
+malformed syntax; only the 13 queries of the table were used.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Vi sökte med litteraturverktyget \texttt{scholar}, som skickar en fråga
@@ -2394,7 +2415,12 @@ varje block ger begreppet i flera formuleringar.
 databas gav.  Motfrågorna C2--C6 återanvänder stödfrågornas block HPC,
 Åtkomst och Hinder och sätter blocket Portal eller Interaktiv där
 stödfrågorna har blocket Kommandorad; C4 har båda.  Den första frågan har
-inte Unix i sitt operativsystemsblock; de andra har det.
+inte Unix i sitt operativsystemsblock; de andra har det.  Bildtexten
+till \cref{tab:sok-hpc-cli} räknar misslyckade och
+odaterade sökningar över varje sökning som sessionen sparar, vilket
+utöver de här 13 frågorna omfattar ersatta första versioner av S2--S5
+och C1--C4, en sammanslagen post för S1 och titelfrågor till IEEE Xplore
+i en felaktig syntax; bara tabellens 13 frågor användes.
 \end{onlyin}
 
 \begin{table}[htbp]
@@ -2548,7 +2574,7 @@ saknade sammanfattning fick den beslutet från den kopia som hade en.
 \end{onlyin}
 
 \paragraph{\ensv{Screening.}{Gallring.}} % sync english=156955 swedish=fe7361
-\begin{onlyin}{english} % sync english=bca556 swedish=cd3db8
+\begin{onlyin}{english} % sync english=118e9e swedish=f97582
 A record is judged on its abstract, so a record without one is excluded
 unless one can be found.  After the searches 2\,781 records had no
 abstract, most of them from Scopus and Semantic Scholar, whose search
@@ -2563,7 +2589,8 @@ were folded into their copy; and the remaining 1\,933 were excluded as
 abstract by a language model (Claude Sonnet~5.5) against a written
 statement of the research question, as supporting the claim, qualifying
 it, an adjacent subject or off topic, with one of the labelled criteria
-on every excluded record.  An AI agent then re-screened, from title and
+on every excluded record.  An AI agent then re-screened, through four screening
+subagents (language models working from a written brief), from title and
 abstract and by the same criteria, all 511 records the model had kept
 and the 871 excluded records whose abstracts name a command line, SSH, a
 portal or gateway, Jupyter, a remote desktop, the TOP500 or a lightweight
@@ -2580,8 +2607,10 @@ posters, conference abstracts and reports are grey literature; where we
 cite one, the text says so.  Counted by criterion, which a few records
 carry two of, the exclusions were 5\,016 \emph{no access mode},
 3\,325 \emph{not HPC}, 1\,933 \emph{no abstract}, 386 \emph{dataset
-record} and 381 \emph{no evidence}.  We read the agent's notes on all
-278 kept records, and the abstracts, or the full texts where they could
+record} and 381 \emph{no evidence}.  The agent that wrote this appendix read
+the
+notes that the screening subagents had written on all 278 kept records,
+and the abstracts, or the full texts where they could
 be obtained, of those we cite.  \Cref{tab:sok-hpc-cli} counts
 fewer, 261 among 10\,449 works (32 cited, 68 other supporting and 161
 other qualifying), because it also merges records whose titles differ only in
@@ -2604,7 +2633,9 @@ poster klassades utifrån titel och sammanfattning av
 en språkmodell (Claude Sonnet~5.5) mot en skriven formulering av
 forskningsfrågan, som stödjande, kvalificerande, angränsande ämne eller
 utanför ämnet, med ett av de namngivna kriterierna på varje utesluten
-post.  En AI-agent gallrade sedan om, utifrån titel och sammanfattning
+post.  En AI-agent gallrade sedan om, genom fyra gallringsagenter
+(språkmodeller som arbetade utifrån en skriven instruktion), utifrån titel
+och sammanfattning
 och efter samma kriterier, alla 511 poster som modellen hade behållit
 och de 871 uteslutna poster vars sammanfattningar nämner en kommandorad,
 SSH, en portal eller en gateway, Jupyter, ett fjärrskrivbord, TOP500
@@ -2623,8 +2654,9 @@ och rapporter är grå litteratur; där vi citerar en sådan säger texten
 det.  Räknat efter kriterium, varav några poster har två, var
 uteslutningarna 5\,016 \emph{inget åtkomstsätt}, 3\,325 \emph{inte
 HPC}, 1\,933 \emph{ingen sammanfattning}, 386 \emph{datamängdspost} och
-381 \emph{inga belägg}.  Vi läste agentens anteckningar om alla 278
-behållna poster, och sammanfattningarna, eller fulltexterna där de gick
+381 \emph{inga belägg}.  Agenten som skrev den här bilagan läste de
+anteckningar som gallringsagenterna hade skrivit om alla 278 behållna
+poster, och sammanfattningarna, eller fulltexterna där de gick
 att få tag på, av dem som vi citerar.  \Cref{tab:sok-hpc-cli} räknar
 färre, 261 bland 10\,449 verk (32 citerade, 68 andra stödjande och 161
 andra kvalificerande), eftersom den också slår samman poster vars titlar bara
@@ -2749,7 +2781,7 @@ sökningen.
 
 \paragraph{\ensv{Which operating systems do HPC systems run?}%
   {Vilka operativsystem kör HPC-systemen?}} % sync english=ef5714 swedish=9318d3
-\begin{onlyin}{english} % sync english=af2afc swedish=ede4e5
+\begin{onlyin}{english} % sync english=294fb4 swedish=d10146
 All 500 systems on the TOP500 list of November 2026 have an operating
 system of the Linux family, and so has every list since November 2017;
 the list of June 2017 still had 498 Linux systems and two Unix
@@ -2778,7 +2810,8 @@ counted, and neither is a large system whose owner does not submit it.
 Second, the label describes the system as a whole, not every node of it.
 A supercomputer has login and service nodes besides its compute
 nodes\autocite[4]{Gerofi2019Intro}, and the compute nodes may run another
-kernel.  On Blue Gene/L \textcquote{Moreira2006BlueGene}{[c]ompute nodes
+kernel.  On Blue Gene/L \textcquote{Moreira2006BlueGene}{\textins*{c}ompute
+nodes
 run a lightweight operating system called the compute node kernel. I/O
 nodes run a port of the Linux operating system}, yet the TOP500 records
 the Blue Gene/Q system Sequoia as running Linux\autocite{Top500Sequoia2026}.
@@ -2828,7 +2861,7 @@ märkningen systemet som helhet, inte varje nod i det.  En superdator har
 inloggnings- och servicenoder utöver sina
 beräkningsnoder\autocite[4]{Gerofi2019Intro}, och beräkningsnoderna kan
 köra en annan kärna.  På Blue Gene/L
-\foreigntextcquote{english}{Moreira2006BlueGene}{[c]ompute nodes run a
+\foreigntextcquote{english}{Moreira2006BlueGene}{\textins*{c}ompute nodes run a
 lightweight operating system called the compute node kernel. I/O nodes
 run a port of the Linux operating system}, men TOP500 anger att Blue
 Gene/Q-systemet Sequoia kör Linux\autocite{Top500Sequoia2026}.  Boken
@@ -3230,7 +3263,7 @@ kunde inte genomsökas alls.
 \section{\ensv{Conclusion}{Slutsats}} % sync english=89db2a swedish=c3cc6f
 \label{sec:hpc-cli-conclusion}
 
-\begin{onlyin}{english} % sync english=903168 swedish=e9b603
+\begin{onlyin}{english} % sync english=f7bd27 swedish=f05688
 For the systems on the TOP500 list, yes to the first question, though
 the list does not cover smaller clusters; and, with a reservation, yes
 to the second.  Every system on the TOP500 list has run an operating system of
@@ -3240,8 +3273,9 @@ that were submitted, and the label covers the system rather than every
 node.  A command line over SSH is the first way into the HPC systems of
 the Swedish centres, and the literature describes it as the usual way
 into HPC; but it is not the only one.  The Swedish centres also offer a
-remote desktop, centres abroad offer web portals and notebooks that
-thousands use, and at least one new AI supercomputer is designed to be
+remote desktop, centres abroad offer web portals and notebooks, one gateway
+alone with
+thousands of users, and at least one new AI supercomputer is designed to be
 used mainly through them.
 
 For \cref{sec:where-cli} this means that the notes may say that
@@ -3262,8 +3296,9 @@ kommandorad över SSH är den första vägen in i de svenska centrens
 HPC-system, och litteraturen beskriver den som den vanliga vägen in i
 HPC; men den är inte den enda.  De svenska centren erbjuder också ett
 fjärrskrivbord, centrum utomlands erbjuder webbportaler och
-anteckningsböcker som
-tusentals använder, och minst en ny AI-superdator är utformad för att
+anteckningsböcker, där en enda
+gateway har haft tusentals användare, och minst en ny AI-superdator är utformad
+för att
 användas främst genom dem.
 
 För \cref{sec:where-cli} betyder det att texten får säga att superdatorer
@@ -3795,7 +3830,7 @@ begreppsorden; det är skälet till att de är kända titlar.
 
 \paragraph{\ensv{Screening and exclusion criteria.}%
   {Gallring och uteslutningskriterier.}} % sync english=c0d3d3 swedish=e2519b
-\begin{onlyin}{english} % sync english=ca8bd9 swedish=ef2eea
+\begin{onlyin}{english} % sync english=70b475 swedish=baecf2
 The searches returned 1437 records, 1267 of them distinct.
 Screening subagents, language models (Claude Sonnet) that worked for
 the agent from a written brief and a written statement of the research
@@ -3803,12 +3838,16 @@ question, read the title and abstract of each record.  For each they
 gave a verdict, one of four categories (supports the claim, qualifies
 it, adjacent subtopic, or off-topic false hit), for an excluded record
 exactly one of the criteria below, a confidence and a reason drawn from
-the abstract.  The statement carries amendments that the author
-approved on 19 November 2026: it includes the claim's part on Android's
-userland, and a record that states a relation to Unix only in passing,
+the abstract.  The statement carries four amendments of 19 November 2026.  The
+author decided one of them: a record that states a relation to Unix only
+in passing,
 with no evidence or source of its own, is an adjacent subtopic excluded
 as \emph{no evidence}, unless it is a textbook, or the vendor's or the
 project's own documentation, stating the fact; that supports the claim.
+The coordinating agent approved the other three: the statement includes
+the claim's part on Android's userland, every excluded record gets
+exactly one criterion, and the criteria \emph{dataset record} and
+\emph{not an operating system} were added.
 A record without an abstract was excluded as \emph{no abstract}.  The
 agent then read every record that the screeners kept or judged to bear
 on the claim, 84 in all, looked up an abstract or the full text for
@@ -3847,11 +3886,15 @@ a copy of a record of the same work that has one, and four from an
 abstract or a full text found on the publisher's or an archive's page.
 Of the 1437 records the agent kept 71 (65 supporting the claim, six
 qualifying it); \cref{tab:sok-unix-lineage} lists them as 63 works, and
-marks 19 of them as cited: the text cites 21, but two are held in the
-search's record under variant titles, one with a chapter number and one
-with an edition in the title.  Six records that bear on the claim
+marks 16 of them as cited: the text cites 17, but one is held in the
+search's record under a variant title, with a chapter number in it.  Six
+records that bear on the claim
 were excluded: five without an abstract, mostly from the 1980s, and the
-Unix History Repository as a \emph{dataset record}.
+Unix History Repository as a \emph{dataset record}.  One work that this
+appendix cites is among the excluded: the student report of
+\textcite{Goel2021Android}, which states Android's Linux kernel only in
+passing (\emph{no evidence}); it is cited only as repeating the
+textbook.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Sökningarna gav 1437 poster, varav 1267 olika.
@@ -3861,13 +3904,17 @@ forskningsfrågan, läste titeln och sammanfattningen på varje post.  För
 varje post gav de ett beslut, en av fyra kategorier (stöder påståendet,
 kvalificerar det, angränsande delämne eller felträff utanför ämnet), för
 en utesluten post exakt ett av kriterierna nedan, en konfidens och ett
-skäl hämtat ur sammanfattningen.  Formuleringen har tillägg som
-författaren godkände den 19 november 2026: den omfattar påståendets del
-om Androids användarland, och en post som nämner en relation till Unix
-bara i förbigående, utan egna belägg eller egen källa, är ett
+skäl hämtat ur sammanfattningen.  Formuleringen har fyra tillägg
+från den 19 november 2026.  Författaren beslutade ett av dem: en post
+som nämner en relation till Unix bara i förbigående, utan egna belägg eller
+egen källa, är ett
 angränsande delämne som utesluts som \emph{inga belägg}, utom när den är
 en lärobok, eller leverantörens eller projektets egen dokumentation, som
-anger faktumet; då stöder den påståendet.  En post utan sammanfattning
+anger faktumet; då stöder den påståendet.  Den samordnande agenten
+godkände de tre andra: formuleringen omfattar påståendets del om
+Androids användarland, varje utesluten post får exakt ett kriterium, och
+kriterierna \emph{datamängdspost} och \emph{inte ett operativsystem}
+lades till.  En post utan sammanfattning
 uteslöts som \emph{ingen sammanfattning}.  Agenten läste sedan varje post
 som gallringsagenterna behöll eller bedömde rör påståendet, 84
 sammanlagt, sökte upp en sammanfattning eller fulltexten för de 11 av dem
@@ -3907,24 +3954,28 @@ uteslöts så avgjordes en som kopia av en post för samma verk som har en,
 och fyra utifrån en sammanfattning eller en fulltext som hittades på
 förlagets eller ett arkivs sida.  Av de 1437 posterna behöll agenten 71
 (65 stödjande, sex kvalificerande); \cref{tab:sok-unix-lineage} listar
-dem som 63 verk, och markerar 19 av dem som citerade: texten citerar 21,
-men två finns i sökningens uppteckning under varianter av sina titlar,
-en med ett kapitelnummer och en med en upplaga i titeln.  Sex poster som rör
+dem som 63 verk, och markerar 16 av dem som citerade: texten citerar 17,
+men ett finns i sökningens uppteckning under en variant av sin titel,
+med ett kapitelnummer i den.  Sex poster som rör
 påståendet uteslöts: fem utan sammanfattning, de flesta från 1980-talet,
-och Unix History Repository som \emph{datamängdspost}.
+och Unix History Repository som \emph{datamängdspost}.  Ett verk
+som bilagan citerar är bland de uteslutna: studentrapporten av
+\textcite{Goel2021Android}, som nämner Androids Linuxkärna bara i
+förbigående (\emph{inga belägg}); den citeras bara som en upprepning av
+läroboken.
 \end{onlyin}
 
 \section{\ensv{Results}{Resultat}} % sync english=219c4a swedish=6e45f9
 \label{sec:unix-lineage-results}
 
 \paragraph{\ensv{Unix, the origin.}{Unix, ursprunget.}} % sync english=be7e8c swedish=94b3a4
-\begin{onlyin}{english} % sync english=3ab957 swedish=f423d0
+\begin{onlyin}{english} % sync english=352a41 swedish=18e749
 Ritchie and Thompson describe the system at Bell Laboratories and give
 its early history:
 \textcquote{RitchieThompson1974}{There have been three versions of UNIX.}
 They add that the system was first written in assembly language and
 then \textcquote{RitchieThompson1974}{rewritten in C} in the summer of
-1973, and it is this rewrite that made it portable.
+1973.
 \enquote{Descend from Unix} therefore means a code history that leads
 back to this system.
 \end{onlyin}
@@ -3935,7 +3986,7 @@ dess tidiga historia:
 versions of UNIX.}
 De tillägger att systemet först skrevs i assembler och sedan
 \foreigntextcquote{english}{RitchieThompson1974}{rewritten in C}
-sommaren 1973, och det är den omskrivningen som gjorde det portabelt.
+sommaren 1973.
 \enquote{Härstamma från Unix} betyder därför en kodhistoria som leder
 tillbaka till det här systemet.
 \end{onlyin}
@@ -4070,7 +4121,7 @@ gränssnittet, utan någon gemensam kod från början.
 
 \paragraph{\ensv{\enquote{Unix-like} is a loose word.}%
   {\enquote{Unixliknande} är ett löst ord.}} % sync english=2d419a swedish=9d034d
-\begin{onlyin}{english} % sync english=c60ff2 swedish=79b940
+\begin{onlyin}{english} % sync english=93a914 swedish=dd8930
 The word has no definition that everyone uses.
 A user group tried to set criteria for Unix-like systems already in
 1982\autocite{Mason1982Criteria}.
@@ -4085,15 +4136,12 @@ root: the UNIX operating system}.
 An article on Linux distributions says that Linux is
 \textcquote{Jung2017Trend}{considered to be a subset of the UNIX
 operating system} (its Korean abstract says, in our reading, that Linux
-was regarded as an imitation of Unix), and a book on open source
-opens with a chapter on \enquote{How UNIX Gave Birth to
-Linux}\autocite{Meeker2008OpenSource}; in the same loose way a book
+was regarded as an imitation of Unix); in the same loose way a book
 chapter says that Linux, BSD, Mac OS X and Android
-\textcquote{Allen2021Source}{count Unix as an ancestor}, a book on Linux
-writes that \textcquote{Negus2015Starting}{\textins*{t}he history of the Linux
-operating system can be tracked from early UNIX systems}, and the
-publisher's description of a FreeBSD book calls FreeBSD, a descendant,
-\textcquote{Lucas2007Absolute}{Unix-like}.
+\textcquote{Allen2021Source}{count Unix as an ancestor}, and a book on
+Linux writes that \textcquote{Negus2015Starting}{\textins*{t}he history of the
+Linux
+operating system can be tracked from early UNIX systems}.
 Where sources write that Linux descends from Unix they mean its design
 inheritance, and the code histories reported for the BSD systems and
 for Linux do not support more.
@@ -4120,16 +4168,13 @@ from a single tap root: the UNIX operating system}.
 En artikel om Linuxdistributioner säger att Linux är
 \foreigntextcquote{english}{Jung2017Trend}{considered to be a subset of
 the UNIX operating system} (dess koreanska sammanfattning säger, i vår
-läsning, att Linux sågs som en efterlikning av Unix), och en bok om
-öppen källkod börjar med ett kapitel om \enquote{How UNIX Gave Birth to
-Linux}\autocite{Meeker2008OpenSource}; på samma lösa sätt säger ett
+läsning, att Linux sågs som en efterlikning av Unix); på samma lösa sätt
+säger ett
 bokkapitel att Linux, BSD, Mac OS X och Android
 \foreigntextcquote{english}{Allen2021Source}{count Unix as an ancestor},
-en bok om Linux skriver att
+och en bok om Linux skriver att
 \foreigntextcquote{english}{Negus2015Starting}{\textins*{t}he history of
-the Linux operating system can be tracked from early UNIX systems}, och
-förlagets beskrivning av en bok om FreeBSD kallar FreeBSD, en ättling,
-\foreigntextcquote{english}{Lucas2007Absolute}{Unix-like}.
+the Linux operating system can be tracked from early UNIX systems}.
 Där källor skriver att Linux härstammar från Unix menar de dess arv i
 utformningen, och de kodhistorier som redovisas för BSD-systemen och
 för Linux stöder inte mer.
@@ -4144,13 +4189,14 @@ Det är inte härstamning, men det visar varför systemen känns lika.
 
 \paragraph{\ensv{macOS descends from Unix through BSD.}%
   {macOS härstammar från Unix genom BSD.}} % sync english=5a59eb swedish=ca72c6
-\begin{onlyin}{english} % sync english=5f506b swedish=b3a668
+\begin{onlyin}{english} % sync english=c2ecd6 swedish=689c31
 Apple's documentation of the kernel says that
 \textcquote{Apple2013KernelProgramming}{A large portion of this technology
 is derived from FreeBSD, a version of 4.4BSD}.
-The kernel of macOS is XNU, which combines Mach, a BSD layer and the
-I/O Kit; a book on its internals describes it so%
-\autocite{Levin2012Internals}.
+The kernel of OS X combines Mach, BSD and the I/O Kit: Apple writes that
+\textcquote{Apple2013KernelProgramming}{\textins*{t}he OS X kernel
+environment includes the Mach kernel, BSD, the I/O Kit, file systems, and
+networking components}.
 The Apple page is archived and dated 2013, and describes OS X, so it
 shows where the BSD layer came from, not what today's macOS is made of.
 \end{onlyin}
@@ -4158,8 +4204,10 @@ shows where the BSD layer came from, not what today's macOS is made of.
 Apples dokumentation av kärnan säger att
 \foreigntextcquote{english}{Apple2013KernelProgramming}{A large portion
 of this technology is derived from FreeBSD, a version of 4.4BSD}.
-Kärnan i macOS är XNU, som förenar Mach, ett BSD-lager och I/O Kit; en
-bok om dess inre beskriver den så\autocite{Levin2012Internals}.
+Kärnan i OS X förenar Mach, BSD och I/O Kit: Apple skriver att
+\foreigntextcquote{english}{Apple2013KernelProgramming}{\textins*{t}he OS
+X kernel environment includes the Mach kernel, BSD, the I/O Kit, file
+systems, and networking components}.
 Apples sida är arkiverad och daterad 2013, och beskriver OS X, så den
 visar var BSD-lagret kom ifrån, inte vad dagens macOS är gjort av.
 \end{onlyin}
@@ -4250,7 +4298,7 @@ kunde hitta i registret.
 
 \paragraph{\ensv{Android is built on the Linux kernel, not on a Linux
   system.}{Android är byggt på Linuxkärnan, inte på ett Linuxsystem.}} % sync english=3a3117 swedish=b3c1f8
-\begin{onlyin}{english} % sync english=e18a33 swedish=8668b8
+\begin{onlyin}{english} % sync english=81ef9f swedish=b8ef3c
 The Android Open Source Project says that
 \textcquote{Android2026Kernel}{The Android kernel is based on an upstream
 Linux Long Term Supported (LTS) kernel}.
@@ -4263,9 +4311,7 @@ report repeats it\autocite{Goel2021Android}.
 The sources that qualify the claim all concern the user space.
 A student project reports that Android
 \textcquote{Gupta2010DebianRunner}{runs atop the Linux kernel, yet lacks
-the ability to natively execute standard Linux desktop applications};
-a developer's guide to Android below the framework advertises that it
-shows how Android differs from its Linux roots\autocite{Yaghmour2013Embedded};
+the ability to natively execute standard Linux desktop applications},
 and a paper proposes a thin layer to give Android applications POSIX.1
 conformance\autocite{Nafees2013POSIX}.
 We found no source that calls Android a UNIX, and it is on none of the
@@ -4289,10 +4335,7 @@ De källor som kvalificerar påståendet gäller alla användarmiljön.
 Ett studentprojekt rapporterar att Android
 \foreigntextcquote{english}{Gupta2010DebianRunner}{runs atop the Linux
 kernel, yet lacks the ability to natively execute standard Linux desktop
-applications};
-en utvecklarhandbok om Android under ramverket anger att den visar hur
-Android skiljer sig från sina rötter i
-Linux\autocite{Yaghmour2013Embedded};
+applications},
 och en artikel föreslår ett tunt lager som ger Androidprogram
 POSIX.1-överensstämmelse\autocite{Nafees2013POSIX}.
 Vi hittade ingen källa som kallar Android ett UNIX, och det finns inte
@@ -4329,7 +4372,7 @@ citerar den inte som det.
 
 \section{\ensv{Discussion and limitations}{Diskussion och begränsningar}} % sync english=634094 swedish=5d16d0
 
-\begin{onlyin}{english} % sync english=2ffcdb swedish=28408d
+\begin{onlyin}{english} % sync english=e097de swedish=d735df
 The evidence is of two kinds, and the limits differ.
 The statements about each system's origin come from documents written by
 the people involved or by the system's own project (Ritchie and Thompson,
@@ -4370,12 +4413,10 @@ Thompson,
 McKusick, Torvalds, the kernel documentation, the Open Group's pages,
 Apple's and Android's pages, Spinellis's journal papers, Takahashi and
 Takamatsu and the Android student report.
-The following were read in abstract or publisher's description only: the
+The following were read in abstract only: the
 studies by Khomh and others, by German and others, by Mason, by Jung, by
 Yamamoto and others, and by Tenev and Duszynski, the chapters by Tarkoma
-and others and by La Lau, the two books on the internals of macOS and of
-Android, whose publishers' descriptions we saw, the book on open source,
-of which we saw only a table of contents, the student report on
+and others, by La Lau, by Allen and by Negus, the student report on
 DebianRunner, the conference version of Spinellis's repository paper,
 the chapter that compares Linux and Mac OS X, and the paper on POSIX.1
 conformance for Android applications.
@@ -4435,12 +4476,10 @@ och
 Thompson, McKusick, Torvalds, kärnans dokumentation, The Open Groups
 sidor, Apples och Androids sidor, Spinellis tidskriftsartiklar, Takahashi
 och Takamatsu samt studentrapporten om Android.
-Följande lästes bara i sammanfattning eller förlagets beskrivning:
+Följande lästes bara i sammanfattning:
 studierna av Khomh med flera, av German med flera, av Mason, av Jung, av
 Yamamoto med flera och av Tenev och Duszynski, kapitlen av Tarkoma med
-flera och av La Lau, de två böckerna om det inre i macOS och i Android,
-vars förlagsbeskrivningar vi såg, boken om öppen källkod, där vi bara
-såg en innehållsförteckning, studentrapporten om DebianRunner,
+flera, av La Lau, av Allen och av Negus, studentrapporten om DebianRunner,
 konferensversionen av Spinellis artikel om arkivet, kapitlet som jämför
 Linux och Mac OS X, och artikeln om POSIX.1-överensstämmelse för
 Androidprogram.
@@ -4462,7 +4501,7 @@ innan påståendet om Linux upprepas.
 
 \section{\ensv{Conclusion}{Slutsats}} % sync english=89db2a swedish=c3cc6f
 
-\begin{onlyin}{english} % sync english=fd7a65 swedish=2d5656
+\begin{onlyin}{english} % sync english=ad5b3b swedish=56a76e
 Of today's systems, the BSD systems, and macOS through them, descend from
 Unix; Linux does not, but imitates it; and Android is built on Linux's
 kernel.
@@ -4483,10 +4522,12 @@ Android uses a modified Linux kernel (a study from 2012 found that
 only 0.7\% of the kernel's files were modified) and a user space of its
 own, so it is built on Linux's kernel but is not a Linux desktop system.
 The main text of the notes may therefore say that Linux, macOS and the
-BSD
-systems are alike because the BSD systems and macOS descend from Unix and
-Linux imitates it, and that Android builds on the Linux kernel.
-It should not say that Linux descends from Unix, that the BSD systems
+BSD systems work much the same way and share a history and a standard:
+the BSD systems and macOS descend from Unix, Linux imitates it and aims
+at POSIX and the Single UNIX Specification, and macOS is certified to
+the latter; and that Android builds on the Linux kernel.  It should not
+say that the shared history alone makes them alike, which no source that
+we found tests, nor that Linux descends from Unix, that the BSD systems
 are certified UNIX systems, or that you can expect the same command line
 on Android: no source that we found says so.
 \end{onlyin}
@@ -4511,22 +4552,24 @@ Android använder en modifierad Linuxkärna (en studie från 2012 fann att
 bara 0,7 procent av kärnans filer var ändrade) och en egen
 användarmiljö, så det är byggt på Linux kärna men är inte ett
 Linuxskrivbordssystem.
-Huvudtexten får därför säga att Linux, macOS och
-BSD-systemen liknar varandra eftersom BSD-systemen och macOS härstammar
-från Unix och Linux efterliknar det, och att Android bygger på
-Linuxkärnan.
-Den bör inte säga att Linux härstammar från Unix, att BSD-systemen är
+Huvudtexten får därför säga att Linux, macOS och BSD-systemen fungerar
+på nästan samma sätt och har en gemensam historia och en gemensam
+standard: BSD-systemen och macOS härstammar från Unix, Linux efterliknar
+det och siktar mot POSIX och Single UNIX Specification, och macOS är
+certifierat enligt den senare; och att Android bygger på Linuxkärnan.
+Den bör inte säga att den gemensamma historien ensam gör dem lika, vilket
+ingen källa som vi hittade prövar, och inte heller att Linux härstammar
+från Unix, att BSD-systemen är
 certifierade UNIX-system, eller att du kan räkna med samma kommandorad
 på Android: ingen källa som vi hittade säger det.
 \end{onlyin}
 
 \section{\ensv{Further work}{Fortsatt arbete}} % sync english=a44494 swedish=969e69
 
-\begin{onlyin}{english} % sync english=38ecc6 swedish=3171db
+\begin{onlyin}{english} % sync english=ff5f05 swedish=c1ec1b
 This search left some things undone.
 The search should be redone through the university's network, so that
-Scopus returns abstracts, and the records should then be screened on
-their abstracts, not their titles.
+Scopus returns abstracts for the records that now lack one.
 IEEE Xplore, Semantic Scholar and DBLP should be searched when their
 limits reset or their keys are replaced; the queries S5, S5b, S4b and the
 counter queries C1 to C4 failed on IEEE Xplore.
@@ -4537,8 +4580,9 @@ subscription.
 The Open Group's certificate of conformance for macOS 26.0 Tahoe was
 not opened, and neither was the explanation of why the register's
 overview lists do not show Apple; both should be asked of The Open Group.
-The litigation that disputed whether Linux contains Unix code should be
-read from a court document or a legal history, not from a news summary.
+The litigation between SCO and others that the search by meaning
+returned should be read in a court document or a legal history, to learn
+what it concerned and how it ended.
 
 What the field lacks is as follows.
 No study measures how much of today's BSD code is Bell Labs code, or
@@ -4555,8 +4599,7 @@ text would stand as it is.
 \begin{onlyin}{swedish}
 Sökningen lämnade en del ogjort.
 Sökningen bör göras om genom universitetets nätverk, så att Scopus ger
-sammanfattningar, och posterna bör då gallras på sina sammanfattningar,
-inte sina titlar.
+sammanfattningar för de poster som nu saknar en.
 IEEE Xplore, Semantic Scholar och DBLP bör genomsökas när deras gränser
 återställs eller deras nycklar byts; frågorna S5, S5b, S4b och
 motfrågorna C1 till C4 misslyckades i IEEE Xplore.
@@ -4567,9 +4610,9 @@ The Open Groups intyg om överensstämmelse för macOS 26.0 Tahoe öppnades
 inte, och inte heller förklaringen till varför registrets
 översiktslistor inte visar Apple; båda bör efterfrågas hos The Open
 Group.
-Rättstvisten om huruvida Linux innehåller kod från Unix bör läsas i ett
-domstolsdokument eller en rättshistorisk framställning, inte i en
-nyhetssammanfattning.
+Rättstvisten mellan SCO och andra som sökningen efter betydelse gav bör
+läsas i ett domstolsdokument eller en rättshistorisk framställning, för
+att få veta vad den gällde och hur den slutade.
 
 Det här är vad forskningsfältet saknar.
 Ingen studie mäter hur stor del av dagens BSD-kod som är kod från Bell

@@ -727,14 +727,15 @@ Kört i [[demo]] skriver [[ls-api.py]] ut samma sex namn som [[ls]]:
   \end{example}
 \end{frame}
 
-\begin{onlyin}{english} % sync english=0ffee1 swedish=57b2e5
+\begin{onlyin}{english} % sync english=90353e swedish=eacaa6
 You need not follow the Python in this lecture; three details show what
 a program has to do for itself.  First, [[os.listdir]] also gives names
 that start with a dot.  Such files are hidden by convention: [[ls]] and
 the file manager leave them out, and [[demo]] holds one, which the
 lecture \emph{Commands and the file system} shows you how to see.  The
 program has to leave them out itself.  Second, the documentation of
-[[os.listdir]] says that \enquote{the list is in arbitrary order}, while
+[[os.listdir]] says that \textcquote{PythonOsListdir}{\textins*{t}he list is
+in arbitrary order}, while
 [[ls]] sorts the names; the program sorts them itself with [[sorted]].
 Third, the program is kept in another directory, [[examples]], next to
 [[demo]], and [[../examples/ls-api.py]] is how we name it from inside
@@ -752,8 +753,8 @@ dolda enligt en konvention: [[ls]] och filhanteraren utelämnar dem, och
 [[demo]] innehåller en, som föreläsningen \emph{Kommandon och
 filsystemet} visar hur du ser.  Programmet måste utelämna dem själv.
 För det andra säger dokumentationen av [[os.listdir]] att listan är i
-godtycklig ordning (\foreignlanguage{english}{\enquote{the list is in
-arbitrary order}}), medan [[ls]] sorterar namnen; programmet sorterar
+godtycklig ordning\autocite{PythonOsListdir}, medan [[ls]] sorterar namnen;
+programmet sorterar
 dem själv med [[sorted]].  För det tredje ligger programmet i en annan
 katalog, [[examples]], bredvid [[demo]], och [[../examples/ls-api.py]]
 är hur vi namnger det inifrån [[demo]]: [[..]] är katalogen ovanför.
@@ -975,7 +976,7 @@ programmeringsgränssnitt.
 \mode*
 \label{sec:cli-both}
 
-\begin{onlyin}{english} % sync english=20a87e swedish=55f0a6
+\begin{onlyin}{english} % sync english=13598f swedish=c99d03
 \leavevmode\ltnote{%
   Relevant learning objective: \ref{InterfacesLOBoth}.
 
@@ -984,7 +985,7 @@ programmeringsgränssnitt.
   A student who holds it predicts \texttt{1}, since [[ls]] printed one
   line in \cref{ex:ls}.  The premise the prediction needs (one line on
   the screen) is shown, in \cref{ex:ls}; the critical aspect (that
-  [[ls]] can tell a person from a program) is not named until the run
+  [[ls]] can tell a terminal from a pipe) is not named until the run
   in \cref{ex:ls-wc} has contradicted the prediction.
 }%
 We return to the command line with a new tool.  The program [[wc]],
@@ -1003,7 +1004,7 @@ screen.
   \texttt{1}, eftersom [[ls]] skrev ut en rad i \cref{ex:ls}.
   Förutsättningen som förutsägelsen behöver (en rad på skärmen) visas, i
   \cref{ex:ls}; den kritiska aspekten (att [[ls]] kan skilja en
-  människa från ett program) namnges först när körningen i
+terminal från ett rör) namnges först när körningen i
   \cref{ex:ls-wc} har motsagt förutsägelsen.
 }%
 Vi återvänder till kommandoraden med ett nytt verktyg.  Programmet
@@ -1069,9 +1070,12 @@ Genom [[cat]] kommer namnen ett per rad:
   \end{example}
 \end{frame}
 
-\begin{onlyin}{english} % sync english=2b32b9 swedish=87e781
-So [[ls]] tells its two kinds of reader apart.  When its output goes to
-the terminal, a person reads it, and [[ls]] sets the names out for the
+\begin{onlyin}{english} % sync english=25323a swedish=4110b3
+So [[ls]] tells a terminal from a pipe: its manual says that
+\textcquote{GNUCoreutilsLs}{\textins*{i}f standard output is a terminal, the
+output is in columns \textelp{}; otherwise, the output is listed one per
+line}.  When its output goes to the terminal, a person reads it, and [[ls]]
+sets the names out for the
 eye; when it goes into a pipe, a program reads it, and [[ls]] writes
 what a program can use.  This is why a command line serves a person and
 a program at once.  It is a user interface, since you type the commands
@@ -1081,7 +1085,9 @@ join two programs whose makers never thought of each other: [[ls]] and
 [[wc]] were written separately, and neither knows the other.
 \end{onlyin}
 \begin{onlyin}{swedish}
-[[ls]] skiljer alltså sina två sorters läsare åt.  När utskriften går
+[[ls]] skiljer alltså en terminal från ett rör: enligt dess manual
+skrivs utskriften i kolumner om standardutmatningen är en terminal, och
+annars ett namn per rad\autocite{GNUCoreutilsLs}.  När utskriften går
 till terminalen läser en människa den, och [[ls]] ställer upp namnen för
 ögat; när den går in i ett rör läser ett program den, och [[ls]] skriver
 det som ett program kan använda.  Det är därför en kommandorad tjänar en
@@ -1376,7 +1382,7 @@ kommandorad?
   \end{exercise}
 \end{frame}
 
-\begin{onlyin}{english} % sync english=a3d307 swedish=e8fdec
+\begin{onlyin}{english} % sync english=b349c0 swedish=e177b6
 A \emph{server} is a computer that you reach over the network rather
 than sit at.  KTH has one for its students, [[student-shell]], and the
 way in is the command [[ssh]], which logs you into the other computer
@@ -1389,8 +1395,9 @@ counted\autocite{Top500OSFamily2026,Top500Participation2026}.
 High-performance computers are reached mainly through such a command
 line, over SSH, and it is the first way into the systems of the Swedish
 centres; but it is not the only one, since the Swedish centres also offer
-remote desktops, and centres abroad offer web portals and notebooks that
-thousands use\autocite{Lafayette2022SSH,NSCGettingStarted2026,%
+remote desktops, and centres abroad offer web portals and notebooks; one
+gateway alone
+has had thousands of users\autocite{Lafayette2022SSH,NSCGettingStarted2026,%
 PDCSSHLogin2026,NSCGraphics2026,PDCInteractive2026,Miller2012CIPRES,%
 Strande2017Comet}.\footnote{The scientific basis is in
 \cref{app:hpc-cli}: it asks whether high-performance computers run Linux
@@ -1413,8 +1420,9 @@ computing}, HPC) nås huvudsakligen genom en sådan kommandorad, över
 SSH, och det är den första vägen in i de svenska centrens system; men den
 är inte den enda, eftersom de svenska centren också erbjuder
 fjärrskrivbord, och centrum utomlands erbjuder webbportaler och
-interaktiva anteckningsböcker (\foreignlanguage{english}{notebooks}) som
-tusentals använder\autocite{Lafayette2022SSH,NSCGettingStarted2026,%
+interaktiva anteckningsböcker (\foreignlanguage{english}{notebooks}); en
+enda gateway har haft tusentals
+användare\autocite{Lafayette2022SSH,NSCGettingStarted2026,%
 PDCSSHLogin2026,NSCGraphics2026,PDCInteractive2026,Miller2012CIPRES,%
 Strande2017Comet}.\footnote{Det vetenskapliga underlaget finns i
 \cref{app:hpc-cli}: den frågar om högpresterande datorer kör Linux och
@@ -1423,10 +1431,12 @@ fast listan utelämnar mindre kluster, och att en kommandorad över SSH är
 den vanliga vägen in, men inte den enda.}
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=f01a82 swedish=762518
+\begin{onlyin}{english} % sync english=d93a1e swedish=34e2fc
 \leavevmode\ltnote{%
-  \Cref{ex:tor} is the author's first-hand account (author, 2026-11-19);
-  the students are not named.  It illustrates what a command line on a
+  \Cref{ex:tor} is the author's first-hand account (author, 2026-11-19 and
+2026-11-20: ThinLinc, a remote desktop, was not offered to the
+students then, around 2020 to 2022); the students are not named.  It
+illustrates what a command line on a
   remote computer is used for, and it is not evidence for the claim
   about computing clusters, which \cref{app:hpc-cli} examines.
 }%
@@ -1435,7 +1445,9 @@ One example comes from KTH.
 \begin{onlyin}{swedish}
 \leavevmode\ltnote{%
   \Cref{ex:tor} är författarens egen berättelse (författaren,
-  2026-11-19); studenterna namnges inte.  Den belyser vad en kommandorad
+2026-11-19 och 2026-11-20: ThinLinc, ett fjärrskrivbord, erbjöds inte
+studenterna då, omkring 2020--2022); studenterna namnges inte.  Den belyser vad
+en kommandorad
   på en fjärrdator används till, och den är inget belägg för påståendet
   om beräkningskluster, som \cref{app:hpc-cli} prövar.
 }%
@@ -1446,34 +1458,35 @@ Ett exempel kommer från KTH.
   \begin{example}[\ensv{A simulation too large for a laptop}%
     {En simulering för stor för en bärbar dator}] % sync english=f6d4cc swedish=d0cc37
     \label{ex:tor}
-\begin{onlyin}{english} % sync english=5c7532 swedish=3cf919
+\begin{onlyin}{english} % sync english=947693 swedish=ea1f97
 Two KTH students had to simulate the Tor network.  That could not be
 done on a laptop: it required a high-performance computer.  They got
-computing time on one in Linköping, and the only way in was SSH, that
-is, a command line.
+computing time on one in Linköping, and the only way in that they were
+offered, around 2020 to 2022, was SSH, that is, a command line.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Två studenter vid KTH behövde simulera Tornätverket.  Det gick inte att
 göra på en bärbar dator: det krävde en högpresterande dator.  De fick
-beräkningstid på en i Linköping, och den enda vägen in var SSH, alltså
-en kommandorad.
+beräkningstid på en i Linköping, och den enda vägen in som de erbjöds,
+någon gång 2020--2022, var SSH, alltså en kommandorad.
 \end{onlyin}
   \end{example}
 \end{frame}
 
-\begin{onlyin}{english} % sync english=472ca6 swedish=3e6b05
+\begin{onlyin}{english} % sync english=ed4b67 swedish=f3910c
 When you do research, in a degree project, say, your experiments leave
 their results in files, and you will want to process them.  Guides to
 research computing advise doing that with programs and scripts rather
 than by hand\autocite{Sandve2013Ten,Wilson2014Best,Wilson2017Good}; one
 of them puts it as \textcquote[5]{Wilson2017Good}{write scripts for
-every stage of data processing}.  Work done by hand in a graphical
-program can go wrong at scale: in leading genomics journals,
+every stage of data processing}.  A graphical tool's defaults can
+corrupt data at scale: in leading genomics journals,
 \textcquote{Ziemann2016Gene}{approximately one-fifth of papers with
 supplementary Excel gene lists contain erroneous gene name conversions},
 made by the spreadsheet's default settings.  A script is no guarantee
 either: of more than 9000 files of R code published with research data,
-74 per cent failed to run without error\autocite{Trisovic2022Large}.
+74 per cent failed to run without error in a first run, and 56 per cent
+after their code had been cleaned\autocite{Trisovic2022Large}.
 \end{onlyin}
 \begin{onlyin}{swedish}
 När du forskar, i ett examensarbete till exempel, lämnar dina experiment
@@ -1482,17 +1495,18 @@ datoranvändning i forskning råder dig att göra det med program och
 skript i stället för för
 hand\autocite{Sandve2013Ten,Wilson2014Best,Wilson2017Good}; en av dem
 uttrycker det som att man ska skriva skript för varje steg i
-databearbetningen\autocite[5]{Wilson2017Good}.  Arbete som görs för hand
-i ett grafiskt program kan gå fel i stor skala: i ledande tidskrifter i
+databearbetningen\autocite[5]{Wilson2017Good}.  Ett grafiskt verktygs
+standardinställningar kan förvanska data i stor skala: i ledande tidskrifter i
 genomik innehöll ungefär en femtedel av artiklarna med genlistor i Excel
 som bilaga felaktigt omvandlade gennamn, orsakade av kalkylprogrammets
 standardinställningar\autocite{Ziemann2016Gene}.  Ett skript är ingen
 garanti heller: av mer än 9000 filer med R-kod som publicerats
 tillsammans med forskningsdata gick 74 procent inte att köra utan
-fel\autocite{Trisovic2022Large}.
+fel i en första körning, och 56 procent sedan koden hade
+städats\autocite{Trisovic2022Large}.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=bc4bdc swedish=aacf9c
+\begin{onlyin}{english} % sync english=1ccc48 swedish=a9fdd4
 System administrators, who look after computers for others, have been
 asked which interface they use.  From a survey of 300
 administrators of firewalls, the authors sum up which interface the
@@ -1509,7 +1523,7 @@ easier one to start with\autocite{Margono1995Study,Staggers2000Comparing,%
 DeLeon1983Trouble,Durham1998Learning}.  With practice, typing a command
 can become faster than choosing it from a menu, as an experiment showed
 for keyboard shortcuts, not for a shell\autocite{Remington2016With}; but
-many experienced users never switch to the shortcuts of the programs
+many experienced users seldom use the shortcuts of the programs
 they use every day\autocite{Lane2005Hidden,Tak2013Satisficing}.  What a command
 line gives you for certain is what
 the reports showed: a line of commands that you can write down and run
@@ -1537,7 +1551,7 @@ med\autocite{Margono1995Study,Staggers2000Comparing,DeLeon1983Trouble,%
 Durham1998Learning}.  Med övning kan det gå snabbare att skriva ett
 kommando än att välja det i en meny, som ett experiment visade för
 kortkommandon, inte för ett skal\autocite{Remington2016With}; men många
-erfarna användare går aldrig över till kortkommandona i de program som
+erfarna användare använder sällan kortkommandona i de program som
 de använder varje dag\autocite{Lane2005Hidden,Tak2013Satisficing}.  Det som en
 kommandorad säkert ger dig är det som rapporterna visade: en rad
 kommandon som du kan skriva ner och köra igen, på hur många filer som
@@ -1549,10 +1563,11 @@ i effektivitet, och att det rekommenderas att köra stegen som skript för
 reproducerbarhetens skull, men att det inte har mätts.}
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=586658 swedish=61541b
+\begin{onlyin}{english} % sync english=9b6259 swedish=28599b
 The command line you meet in these lectures runs on Linux, and on macOS
-and the BSD systems you meet one that is much the same.  That is because
-these systems share a history: the BSD systems, and macOS through them,
+and the BSD systems you meet one that works much the same way; the
+systems share a history and a standard: the BSD systems, and macOS through
+them,
 descend from Unix, the system that Ritchie and Thompson described at
 Bell Laboratories in 1974, while Linux was written from scratch to
 imitate it.\footnote{The scientific basis is in \cref{app:unix-lineage}:
@@ -1565,8 +1580,9 @@ cannot expect the same command line there.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Den kommandorad som du möter i de här föreläsningarna körs på Linux, och
-på macOS och BSD-systemen möter du en som är nästan likadan.  Det beror på
-att systemen har en gemensam historia: BSD-systemen, och macOS genom
+på macOS och BSD-systemen möter du en som fungerar på nästan samma sätt;
+systemen har en gemensam historia och en gemensam standard: BSD-systemen, och
+macOS genom
 dem, härstammar från Unix, det system som Ritchie och Thompson beskrev
 vid Bell Laboratories 1974, medan Linux skrevs från grunden för att
 efterlikna det.\footnote{Det vetenskapliga underlaget finns i
@@ -1577,6 +1593,37 @@ olika för olika system.}  Android, ett system för mobiltelefoner, är byggt
 på Linuxkärnan, men resten av systemet är inte som på en Linuxdator, så
 du kan inte räkna med samma kommandorad där.
 \end{onlyin}
+
+\begin{frame}[fragile]
+  \frametitle{\ensv{Where you will meet a command line}%
+    {Där du kommer att möta en kommandorad}} % sync english=7e2f61 swedish=cb23b7
+\begin{onlyin}{english} % sync english=15cbb5 swedish=87b6af
+\begin{itemize}
+  \item On remote servers, such as KTH's [[student-shell]], which you
+    reach with [[ssh]].
+  \item On high-performance computers: they run Linux, and a command
+    line over SSH is the usual way in, though not the only
+    one\mode<article>{\autocite{Top500OSFamily2026,Lafayette2022SSH,%
+      NSCGettingStarted2026}}.
+  \item When you process research data, which guides advise doing with
+    scripts rather than by
+    hand\mode<article>{\autocite{Sandve2013Ten,Wilson2017Good}}.
+\end{itemize}
+\end{onlyin}
+\begin{onlyin}{swedish}
+\begin{itemize}
+  \item På fjärrservrar, som KTH:s [[student-shell]], som du når med
+    [[ssh]].
+  \item På högpresterande datorer: de kör Linux, och en kommandorad över
+    SSH är den vanliga vägen in, men inte den
+    enda\mode<article>{\autocite{Top500OSFamily2026,Lafayette2022SSH,%
+      NSCGettingStarted2026}}.
+  \item När du bearbetar forskningsdata, vilket guider råder dig att göra
+    med skript i stället för för
+    hand\mode<article>{\autocite{Sandve2013Ten,Wilson2017Good}}.
+\end{itemize}
+\end{onlyin}
+\end{frame}
 
 \mode<all>
 \section{\ensv{Summary}{Sammanfattning}} % sync english=8e76a9 swedish=c40567
