@@ -2574,93 +2574,131 @@ saknade sammanfattning fick den beslutet från den kopia som hade en.
 \end{onlyin}
 
 \paragraph{\ensv{Screening.}{Gallring.}} % sync english=156955 swedish=fe7361
-\begin{onlyin}{english} % sync english=1abf5a swedish=774dd1
-A record is judged on its abstract, so a record without one is excluded
-unless one can be found.  After the searches 2\,781 records had no
-abstract, most of them from Scopus and Semantic Scholar, whose search
-results carry none.  Counted by where each of them ended up, we found
-the abstract of 747 by DOI, in OpenAlex, Semantic Scholar and Crossref;
-for 24 the link to the full text led to a readable text, and its first
-1\,500 characters stood in for the abstract (one of them is a book
-chapter we read in full through the university's access); 69 were
-copies of a record that had an abstract and took its decision; eight
-were folded into their copy; and the remaining 1\,933 were excluded as
-\emph{no abstract}.  All other records were classified from title and
-abstract by a language model (Claude Sonnet~5.5) against a written
-statement of the research question, as supporting the claim, qualifying
-it, an adjacent subject or off topic, with one of the labelled criteria
-on every excluded record.  An AI agent then re-screened, through four screening
-subagents (language models working from a written brief), from title and
-abstract and by the same criteria, all 511 records the model had kept
-and the 871 excluded records whose abstracts name a command line, SSH, a
-portal or gateway, Jupyter, a remote desktop, the TOP500 or a lightweight
-kernel together with users, access or an operating system, and later the
-70 records that got an abstract back or had been classified on
-non-abstract text.  The decisions are the model's for 7\,762 records and
-the agent's for 3\,400; the author has not reviewed them, and no random
-sample of them has yet been checked by a person.  Of the 11\,162
-records, 278 were kept (84 supporting the claim, 194 qualifying it) and
-10\,884 excluded (1\,933 for lack of an abstract, 5\,917 as an adjacent
-subject, 3\,031 as off topic, and three that bear on the claim but are
-records of a conference event or a panel's slides, not works).  Kept
-posters, conference abstracts and reports are grey literature; where we
-cite one, the text says so.  Counted by criterion, which a few records
-carry two of, the exclusions were 5\,016 \emph{no access mode},
-3\,325 \emph{not HPC}, 1\,933 \emph{no abstract}, 386 \emph{dataset
-record} and 381 \emph{no evidence}.  The agent that wrote this appendix read
-the screening subagents' one-line reasons, in shortened form, for all
-kept records, and the abstracts, or the full texts where they could be
-obtained, of the records cited.  \Cref{tab:sok-hpc-cli} counts
-fewer, 261 among 10\,449 works (32 cited, 68 other supporting and 161
-other qualifying), because it also merges records whose titles differ only in
-case,
+\begin{onlyin}{english} % sync english=88db9e swedish=0d725d
+The searches returned 10\,449 unique works in 11\,162 records.  A
+language-model classifier in the search tool first decided the records
+from title and abstract (4\,824 of its calls record the model, Claude
+Sonnet~5.5, and 2\,755 record none), and AI agents decided the rest: four
+Sonnet screening subagents working from a written brief, and the agent
+that wrote this appendix.
+
+In a review between 20 and 27 November 2026 AI agents redid the screen.
+The search tool fetched abstracts for 541 records that had none, and
+Sonnet screening agents, in batches of at most 100 and blind to the
+earlier decision, screened them.  The 1\,446 records still without an
+abstract were screened by title alone under the rule for records without
+an abstract.  A first round in batches of 365 came back with rows left at
+their defaults and was discarded; the round that counts had batches of
+at most 97, each checked for a reason and a confidence per record.
+Look-ups in Crossref, DataCite, HAL and OpenAlex found abstracts for 14
+more records, which were stored with their source and screened; for 111
+they found none, and those stay excluded for lack of an abstract.
+
+A blind second screen of 100 seeded excluded records with abstracts (34
+with a confidence below 0.7, 33 at or above it and 33 without one) found
+about 11 misses among the first and third groups and none in the second
+(0 of 33, where the 95~per~cent upper bound is about 9~per~cent).  All
+1\,619 records of the first and third groups were then screened again by
+blind screening agents.
+
+During the review the author decided that a paper describing only its
+own portal, gateway, graphical interface or Jupyter service does not bear
+on the claim; only usage data, a survey, a statement of typical practice,
+the command line as a barrier, or a statement covering a whole centre
+counts.  Adjudicating agents (Claude Opus) applied this line to every
+earlier keep and to every record of the second screen that the screening
+agents judged to bear on the claim, 953 records, with their copies
+following them.  A reviewing agent read every keep about operating
+systems or command-line access, every cited work, every ruling with a
+confidence below 0.6 and a seeded tenth of the rest, and changed five
+rulings; it also read the full text of two records, a cited chapter whose
+record held only its opening and a national service's user survey, which
+asks about satisfaction, not about how users reach the system.
+
+Records held as posters, slides, talk abstracts, software or repository
+entries were excluded as such even when they state a practice, and the
+copies of one work were given one decision.  The confidence of 123
+exclusions by title alone under the author's line was set by class of
+title.  Of the 11\,162 records, 476 were kept (171 supporting the claim,
+305 qualifying it): 360 with a confidence of 0.6 or more and 116 below,
+all of which were read again.  The other 10\,686 were excluded; counted
+by criterion, which some records carry two of, the exclusions were
+4\,977 \emph{no access mode}, 3\,463 \emph{not HPC}, 1\,429 \emph{no
+abstract}, 528 \emph{no evidence} and 445 \emph{dataset record}.  Of the
+excluded records 184 bear on the claim: 107 without an abstract, 60
+dataset records and 17 without evidence.  686 earlier exclusions by
+agents, outside every set that the review read, carry no recorded
+reason.  The check of the records' currency found four retracted
+records, all excluded.  Every decision is an AI's, and the author has not
+reviewed the screening.  Kept reports are grey literature; where we cite
+one, the text says so.  \Cref{tab:sok-hpc-cli} counts fewer, 413 among
+10\,449 works (32 cited, 133 other supporting and 248 other qualifying),
+because it also merges records whose titles differ only in case,
 punctuation or year, which the session keeps apart.
 \end{onlyin}
 \begin{onlyin}{swedish}
-En post bedöms på sin sammanfattning, så en post utan sammanfattning
-utesluts om ingen kan hittas.  Efter sökningarna saknade 2\,781 poster
-sammanfattning, de flesta från Scopus och Semantic Scholar, vars
-sökresultat inte har någon.  Räknat efter var var och en av dem hamnade
-hittade vi sammanfattningen för 747 via DOI, i OpenAlex, Semantic
-Scholar och Crossref; för 24 ledde länken till fulltexten till en läsbar
-text, och dess första 1\,500 tecken fick stå i stället för
-sammanfattningen (en av dem är ett bokkapitel som vi läste i sin helhet
-genom universitetets åtkomst); 69 var kopior av en post som hade en
-sammanfattning och fick dess beslut; åtta slogs samman med sin kopia;
-och de återstående 1\,933 uteslöts som \emph{ingen sammanfattning}.  Alla andra
-poster klassades utifrån titel och sammanfattning av
-en språkmodell (Claude Sonnet~5.5) mot en skriven formulering av
-forskningsfrågan, som stödjande, kvalificerande, angränsande ämne eller
-utanför ämnet, med ett av de namngivna kriterierna på varje utesluten
-post.  En AI-agent gallrade sedan om, genom fyra gallringsagenter
-(språkmodeller som arbetade utifrån en skriven instruktion), utifrån titel
-och sammanfattning
-och efter samma kriterier, alla 511 poster som modellen hade behållit
-och de 871 uteslutna poster vars sammanfattningar nämner en kommandorad,
-SSH, en portal eller en gateway, Jupyter, ett fjärrskrivbord, TOP500
-eller en lättviktskärna tillsammans med användare, åtkomst eller ett
-operativsystem, och senare de 70 poster som fick tillbaka en
-sammanfattning eller hade klassats på annan text än en sammanfattning.
-Besluten är modellens för 7\,762 poster och agentens för 3\,400;
-författaren har inte granskat dem, och inget slumpmässigt urval av dem
-har ännu kontrollerats av en människa.  Av de 11\,162 posterna behölls 278
-(84 stödjande, 194 kvalificerande) och 10\,884 uteslöts (1\,933 i brist
-på sammanfattning, 5\,917 som angränsande ämne, 3\,031 som utanför ämnet
-och tre som rör påståendet men är poster om ett konferensevenemang eller
-en panels bilder, inte verk).  Behållna posterpresentationer,
-konferenssammanfattningar
-och rapporter är grå litteratur; där vi citerar en sådan säger texten
-det.  Räknat efter kriterium, varav några poster har två, var
-uteslutningarna 5\,016 \emph{inget åtkomstsätt}, 3\,325 \emph{inte
-HPC}, 1\,933 \emph{ingen sammanfattning}, 386 \emph{datamängdspost} och
-381 \emph{inga belägg}.  Agenten som skrev den här bilagan läste
-gallringsagenternas enradiga skäl, i förkortad form, för alla behållna
-poster, och sammanfattningarna, eller fulltexterna där de gick att få
-tag på, för de poster som citeras.  \Cref{tab:sok-hpc-cli} räknar
-färre, 261 bland 10\,449 verk (32 citerade, 68 andra stödjande och 161
-andra kvalificerande), eftersom den också slår samman poster vars titlar bara
-skiljer sig i
-versaler, skiljetecken eller år, vilka sessionen håller isär.
+Sökningarna gav 10\,449 unika verk i 11\,162 poster.  En klassificerare
+med en språkmodell i sökverktyget avgjorde först posterna utifrån titel
+och sammanfattning (4\,824 av dess anrop anger modellen, Claude
+Sonnet~5.5, och 2\,755 anger ingen), och AI-agenter avgjorde resten: fyra
+gallringsagenter (Sonnet) som arbetade utifrån en skriven instruktion,
+och agenten som skrev den här bilagan.
+
+I en granskning mellan den 20 och den 27 november 2026 gjorde AI-agenter
+om gallringen.  Sökverktyget hämtade sammanfattningar för 541 poster som
+saknade en, och gallringsagenter (Sonnet), i omgångar om högst 100 och
+blinda för det tidigare beslutet, gallrade dem.  De 1\,446 poster som
+fortfarande saknade sammanfattning gallrades bara på titeln, enligt
+regeln för poster utan sammanfattning.  En första runda i omgångar om 365
+kom tillbaka med rader som lämnats med sina förval och kastades; den
+runda som räknas hade omgångar om högst 97, var och en kontrollerad så
+att varje post hade ett skäl och en konfidens.  Uppslagningar i Crossref,
+DataCite, HAL och OpenAlex hittade sammanfattningar för 14 poster till,
+som sparades med sin källa och gallrades; för 111 hittade de ingen, och
+de förblir uteslutna i brist på sammanfattning.
+
+En blind andra gallring av 100 slumpvis valda uteslutna poster med
+sammanfattning (34 med en konfidens under 0,7, 33 på eller över den och
+33 utan någon) fann ungefär 11 missar bland den första och den tredje
+gruppen och ingen i den andra (0 av 33, där den övre gränsen på
+95~procent är ungefär 9~procent).  Alla 1\,619 posterna i den första och
+den tredje gruppen gallrades sedan om av blinda gallringsagenter.
+
+Under granskningen beslutade författaren att en artikel som bara beskriver
+sin egen portal, gateway, sitt grafiska gränssnitt eller sin
+Jupyter-tjänst inte rör påståendet; bara användningsdata, en enkät, en
+beskrivning av vanlig praxis, kommandoraden som ett hinder eller ett
+uttalande om ett helt centrum räknas.  Avgörande agenter (Claude Opus)
+tillämpade den gränsen på varje tidigare behållen post och på varje post
+i den andra gallringen som gallringsagenterna bedömde rör påståendet, 953
+poster, med kopiorna efter dem.  En granskande agent läste varje behållen
+post om operativsystem eller åtkomst via kommandorad, varje citerat
+verk, varje avgörande med en konfidens under 0,6 och en slumpvis vald
+tiondel av resten, och ändrade fem avgöranden; den läste också fulltexten
+av två poster, ett citerat kapitel vars post bara innehöll dess början
+och en nationell tjänsts användarenkät, som frågar om nöjdhet, inte om hur
+användarna når systemet.
+
+Poster som finns som posterpresentationer, bilder, sammanfattningar av
+föredrag, programvara eller arkivposter uteslöts som sådana även när de
+beskriver en praxis, och kopiorna av ett verk fick ett beslut.  Konfidensen
+för 123 uteslutningar enbart på titeln under författarens gräns sattes
+efter titelns slag.  Av de 11\,162 posterna behölls 476 (171 stödjande,
+305 kvalificerande): 360 med en konfidens på 0,6 eller mer och 116 under,
+som alla lästes igen.  De övriga 10\,686 uteslöts; räknat efter
+kriterium, varav några poster har två, var uteslutningarna 4\,977
+\emph{inget åtkomstsätt}, 3\,463 \emph{inte HPC}, 1\,429 \emph{ingen
+sammanfattning}, 528 \emph{inga belägg} och 445 \emph{datamängdspost}.  Av
+de uteslutna posterna rör 184 påståendet: 107 utan sammanfattning, 60
+datamängdsposter och 17 utan belägg.  686 tidigare uteslutningar av
+agenter, utanför varje mängd som granskningen läste, saknar ett sparat
+skäl.  Kontrollen av posternas aktualitet fann fyra tillbakadragna
+poster, alla uteslutna.  Varje beslut är en AI:s, och författaren har inte
+granskat gallringen.  Behållna rapporter är grå litteratur; där vi citerar
+en sådan säger texten det.  \Cref{tab:sok-hpc-cli} räknar färre, 413 bland
+10\,449 verk (32 citerade, 133 andra stödjande och 248 andra
+kvalificerande), eftersom den också slår samman poster vars titlar bara
+skiljer sig i versaler, skiljetecken eller år, vilka sessionen håller isär.
 \end{onlyin}
 
 \paragraph{\ensv{Studies the queries had to return.}%
@@ -3044,7 +3082,7 @@ delivered core hours}.
 \paragraph{\ensv{Can HPC be reached without a command line, and is the
   command line a barrier?}%
   {Kan HPC nås utan kommandorad, och är kommandoraden ett hinder?}} % sync english=4beb40 swedish=b85eb8
-\begin{onlyin}{english} % sync english=3c8e18 swedish=fda26a
+\begin{onlyin}{english} % sync english=82e5e7 swedish=376af7
 Yes to the first; to the second, mostly in the words of those who build
 the alternatives.  Web interfaces to HPC go back to Java applets in the
 1990s\autocite{Calegari2019Portals}.  Through the CIPRES gateway
@@ -3068,8 +3106,9 @@ into a system before submitting jobs to a batch scheduler}.  Two
 laboratory reports, which are grey literature, add that at NERSC Jupyter
 tools \textcquote{Paine2020Jupyter}{are being adopted and incorporated
 into High Performance Computing (HPC) and scientific user facilities}
-and that NERSC is moving automated access from SSH to web
-interfaces\autocite{Majumder2026HEPCloud}.  Nearly 5\,000 researchers in a
+and that NERSC is moving automated access from SSH to its own
+programming interfaces (APIs)\autocite{Majumder2026HEPCloud}.  Nearly 5\,000
+researchers in a
 survey on science gateways mostly rated such online resources important
 to their work\autocite{Lawrence2015Gateways}, though the abstract does not
 say how many of them use a gateway instead of a command line.
@@ -3083,8 +3122,8 @@ line or job scheduler can be intimidating}, and by
 researchers planning a study of first-time users, for whom shell
 scripting on Linux \textcquote{Ferdinandy2019FirstContact}{might be
 intimidating for research with small or no background in Information and
-Communications Technology}; 61 of the records we kept say the same, most
-of them in the abstract of a tool built to remove the barrier.  Two
+Communications Technology};
+91 of the kept records are about the command line as a barrier.  Two
 studies test it.  A usability study of 19 researchers found HPC clusters
 \textcquote{Suleman2025Usability}{complex and difficult to use} and called
 for a graphical portal, without singling out the command line, and a
@@ -3120,7 +3159,8 @@ batch scheduler}.  Två laboratorierapporter, som är grå litteratur,
 tillägger att Jupyter-verktyg vid NERSC håller på att tas in i HPC och i
 vetenskapliga användaranläggningar\autocite{Paine2020Jupyter} och att
 NERSC flyttar automatiserad åtkomst från
-SSH till webbgränssnitt\autocite{Majumder2026HEPCloud}.  Nästan 5\,000
+SSH till sina egna programmeringsgränssnitt
+(API:er)\autocite{Majumder2026HEPCloud}.  Nästan 5\,000
 forskare i en enkät om vetenskapliga gatewayer bedömde mestadels sådana
 nätresurser som viktiga för sitt arbete\autocite{Lawrence2015Gateways},
 fast sammanfattningen inte säger hur många av dem som använder en
@@ -3136,9 +3176,9 @@ forskare som planerar en studie av förstagångsanvändare, för vilka
 skalskript på Linux
 \foreigntextcquote{english}{Ferdinandy2019FirstContact}{might be
 intimidating for research with small or no background in Information
-and Communications Technology}; 61 av de poster vi behöll säger detsamma,
-de flesta i sammanfattningen av ett verktyg byggt för att ta bort
-hindret.  Två studier prövar det.  En användbarhetsstudie med 19
+and Communications Technology};
+91 av de behållna posterna handlar om kommandoraden som ett hinder.  Två
+studier prövar det.  En användbarhetsstudie med 19
 forskare fann HPC-kluster
 \foreigntextcquote{english}{Suleman2025Usability}{complex and difficult
 to use} och efterlyste en grafisk portal, utan att peka ut kommandoraden,
@@ -3172,7 +3212,7 @@ någon källa: den är författarens egen erfarenhet.
 
 \section{\ensv{Discussion and limitations}{Diskussion och begränsningar}} % sync english=634094 swedish=5d16d0
 
-\begin{onlyin}{english} % sync english=4dc801 swedish=795bfe
+\begin{onlyin}{english} % sync english=e4bdd2 swedish=b1b614
 The first part of the claim rests on the TOP500, which counts by
 submission: it is a census of the 500 fastest systems someone chose to
 submit, not of all HPC systems.  Smaller clusters may run other systems,
@@ -3193,14 +3233,14 @@ and desktop users elsewhere have no count of command-line users beside
 them.
 
 The screening has three limits.  Records without an abstract were
-excluded, 1\,933 of them, so an older or grey-literature work indexed
-without an abstract is missed unless a query on titles or the search by
-meaning brought it up; 66 of them share their title with a record that
-had an abstract and may be copies of it, which we did not merge on the
-title alone.  The decisions were made by a language model and
-an AI agent from titles and abstracts; the author has not reviewed them,
-and no sample has been checked by a person, so the rate of wrong
-exclusions is unknown.  And most sources were read only in their
+excluded, 1\,429 of them after the look-ups, so an older or
+grey-literature work indexed without an abstract is missed unless a query
+on titles or the search by meaning brought it up.  The decisions were
+made by a language model and by AI agents from titles and abstracts; the
+author has not reviewed them, and no person has checked a sample: the
+blind second screen measured how often agents disagree, not how often
+they are wrong, so the rate of wrong exclusions is unknown.  And most sources
+were read only in their
 abstracts, because the publishers' pages stopped automated downloads (ACM,
 Wiley, IEEE) or we have no subscription (Apress): of the sources we cite,
 only the TOP500 pages, the centres' guides, the book chapter on HPC
@@ -3235,15 +3275,15 @@ laboratorium, med en enkät som 15,6\,procent av dess användare besvarade;
 räkningarna av gateway- och skrivbordsanvändare på andra håll har ingen
 räkning av kommandoradsanvändare bredvid sig.
 
-Gallringen har tre gränser.  Poster utan sammanfattning uteslöts, 1\,933
-av dem, så ett äldre verk eller ett verk ur grå litteratur som
-indexerats utan sammanfattning missas om inte en fråga på titlar eller
-sökningen efter betydelse fick fram det; 66 av dem delar titel med en
-post som hade en sammanfattning och kan vara kopior av den, vilka vi inte
-slog samman på titeln ensam.  Besluten fattades av en språkmodell och en
-AI-agent utifrån titlar och sammanfattningar; författaren har inte
-granskat dem, och inget urval har kontrollerats av en människa, så
-andelen felaktiga uteslutningar är okänd.  Och de flesta källorna lästes
+Gallringen har tre gränser.  Poster utan sammanfattning uteslöts, 1\,429
+av dem efter uppslagningarna, så ett äldre verk eller ett verk ur grå
+litteratur som indexerats utan sammanfattning missas om inte en fråga på
+titlar eller sökningen efter betydelse fick fram det.  Besluten fattades
+av en språkmodell och av AI-agenter utifrån titlar och sammanfattningar;
+författaren har inte granskat dem, och ingen människa har kontrollerat
+ett urval: den blinda andra gallringen mätte hur ofta agenter är oeniga,
+inte hur ofta de har fel, så andelen felaktiga uteslutningar är okänd.  Och de
+flesta källorna lästes
 bara i sina sammanfattningar, eftersom förlagens sidor stoppade
 automatiska nedladdningar (ACM, Wiley, IEEE) eller vi saknar prenumeration
 (Apress): av de källor vi citerar lästes bara TOP500-sidorna, centrens
@@ -3311,14 +3351,14 @@ ett uppmätt resultat.
 
 \section{\ensv{Further work}{Fortsatt arbete}} % sync english=a44494 swedish=969e69
 
-\begin{onlyin}{english} % sync english=9c4366 swedish=e12ec9
+\begin{onlyin}{english} % sync english=46c8f1 swedish=c6a2d3
 This search left some things undone.  The full texts of most cited
 studies could not be obtained here, and the studies of science gateways,
 desktops and Jupyter may report how many users use which way in; the
 author can fetch them from a browser:
 \textcite{Chalker2021OnDemand,Lawrence2015Gateways,Paine2020Jupyter,%
 Thota2019Desktops,Sampedro2017Sandstone,Nakao2023Fugaku}.  The decisions
-of the model and the agent have not been checked by a person, and a
+of the model and the agents have not been checked by a person, and a
 random sample of them should be, to give their error rate.  DBLP could
 not be searched, and the search by meaning pointed to studies that name a
 system rather than HPC or have no abstract.
@@ -3342,7 +3382,7 @@ gatewayer, skrivbord och Jupyter kan redovisa hur många användare som
 använder vilken väg in; författaren kan hämta dem från en webbläsare:
 \textcite{Chalker2021OnDemand,Lawrence2015Gateways,Paine2020Jupyter,%
 Thota2019Desktops,Sampedro2017Sandstone,Nakao2023Fugaku}.  Modellens och
-agentens beslut har inte kontrollerats av en människa, och ett
+agenternas beslut har inte kontrollerats av en människa, och ett
 slumpmässigt urval av dem bör kontrolleras, för att ge deras felandel.
 DBLP kunde inte genomsökas, och sökningen efter betydelse pekade på
 studier som namnger ett system snarare än HPC eller saknar
@@ -3363,12 +3403,12 @@ inte att du kommer att göra det.
 
 \section{\ensv{Hits bearing on the claim}{Träffar som rör påståendet}} % sync english=b678a6 swedish=eaf510
 
-\begin{onlyin}{english} % sync english=79705c swedish=ee16ba
-\Cref{tab:sok-hpc-cli} lists the records that the model and the agent
+\begin{onlyin}{english} % sync english=393e0e swedish=9babee
+\Cref{tab:sok-hpc-cli} lists the records that the model and the agents
 kept as bearing on the claim.
 \end{onlyin}
 \begin{onlyin}{swedish}
-\Cref{tab:sok-hpc-cli} listar de poster som modellen och agenten
+\Cref{tab:sok-hpc-cli} listar de poster som modellen och agenterna
 behöll
 som relevanta för påståendet.
 \end{onlyin}
@@ -3394,35 +3434,30 @@ som relevanta för påståendet.
 %                     word blocks, subsets of the final ones), a merged
 %                     dblp+wos+ieee record of S1, and IEEE title queries
 %                     in a malformed field syntax (0).
-%   no-abstract rule: 2781 records without abstract: 1750 in the pre-s2
-%                     export and 1031 among the 1262 s2-round records.
-%                     Final state, by record id: round 1 = 653 abstract
-%                     found + 20 full-text start + 46 copies taking their
-%                     twin's decision + 8 folded + 1023 no-abstract; s2
-%                     round = 94 found + 4 full-text start + 23 copies +
-%                     910 no-abstract.  Totals 747 + 24 + 69 + 8 + 1933 =
-%                     2781.  (Earlier counts of 753 and 29 counted lookup
-%                     and download successes, some on records later folded
-%                     or decided as copies.)  Adding s2 results emptied
-%                     ~1280 stored abstracts (scholar bug, fixed in
-%                     0838b15, providers repaired by #192); they were
-%                     restored from the session's own earlier exports, 10
-%                     more by DOI lookup.  66 no-abstract records share a
-%                     title with a record that had an abstract (possible
-%                     copies, not folded).  Three event or panel records
-%                     that bear on the claim are excluded as
-%                     dataset-record (386 in all); the table's Cyrillic
-%                     title that prints empty is scholar#220.
-%   reconcile       : 13 + 1 copies folded; 74 pairs decided alike by
-%                     different sources stay unfolded.
-%   classification  : scholar llm context + llm classify --no-examples
-%                     --no-enrich -n 40, model anthropic/claude-sonnet-5-5;
-%                     the model never used qualifies-claim.  Agent review
-%                     (AI agent, recorded as source agent, not reviewed by
-%                     the author): 1382 rows (511 model keeps + 871
-%                     keyword-matched discards) screened by four Claude
-%                     Sonnet subagents against a written brief; 321 status
-%                     changes, plus 70 records re-screened after the repair.
+%   first screen    : scholar llm context + llm classify --no-examples
+%                     --no-enrich -n 40 (4824 calls record the model
+%                     anthropic/claude-sonnet-5-5, 2755 none); four Claude
+%                     Sonnet subagents re-screened 1382 rows against a
+%                     written brief (source agent).  Earlier no-abstract
+%                     history (2781 -> 1933 excluded) is superseded by the
+%                     review below.
+%   review          : 2026-11-20..27 by claims-bd-redo (agents only, not
+%                     reviewed by the author): scholar enrich fetched 541
+%                     abstracts; blind Sonnet screeners in batches <= 97
+%                     (a first round of 365-batches was discarded for
+%                     defaulted rows); Crossref/DataCite/HAL/OpenAlex
+%                     look-ups found 14 more, 111 none; blind second
+%                     screen of 100 seeded discards (strata 34/33/33),
+%                     census of 1619; the author's portal line
+%                     (2026-11-20, amendment 6 of the review context)
+%                     applied by Opus adjudicators to 953 representatives;
+%                     5 rulings changed by the reviewing agent.  Result:
+%                     476 kept (171/305), 10686 excluded, 184 bearing but
+%                     excluded (107 no-abstract, 60 dataset-record, 17
+%                     no-evidence), 686 earlier agent exclusions without a
+%                     recorded reason, 4 retracted records excluded.
+%                     Contexts and amendments: the review's plan file
+%                     hpc-cli-context-review.txt (outside the repo).
 %   check by meaning: scholar sessions check hpc-cli -s <6 questions>
 %                     (OpenAlex search.semantic); the first run, before the
 %                     repair, led to S6, S7, C5 and C6.
@@ -3433,13 +3468,31 @@ som relevanta för påståendet.
 %                     ltnotes.bib (not hand-edited; the caption counts by
 %                     unique hits, 10449; a row is cited when ltnotes.bib
 %                     cites the work).  The table wraps its one Cyrillic
-%                     title in \scholarnonlatin; the group below sets it
-%                     in T2A (declared in preamble.tex) instead of the
-%                     table's fallback marker.
+%                     titles in \scholarnonlatin; the group below sets
+%                     the Cyrillic one in T2A (declared in preamble.tex)
+%                     and gives the Japanese and Korean ones the marker.
+%                     Exports of 2026-11-27 (sha256 694c6f0d, 17749aed;
+%                     CSV 481aced2).
 %   provenance      : ltnotes.bib (CLAIM/FOUND-VIA/PICKED/QUOTE/VERIFIED/
 %                     COUNTER/DATE)
 \begingroup
-\newcommand{\scholarnonlatin}[1]{{\fontencoding{T2A}\selectfont #1}}%
+% The table wraps non-Latin titles in \scholarnonlatin.  T2A can set the
+% Cyrillic one; the Japanese and Korean ones print the edition's marker.
+% Under utf8 inputenc a Cyrillic letter starts with a two-byte sequence
+% and a CJK or Hangul one with a three-byte one, so the first token's
+% meaning tells them apart.  \scholarnonlatinsep keeps the export's
+% default, a space, which separates a marker from the Latin words beside
+% it.
+\makeatletter
+\newcommand{\scholarnonlatin}[1]{\scholar@nl@test#1\@nil{#1}}%
+\def\scholar@nl@test#1#2\@nil#3{%
+  \expandafter\ifx\csname scholar@nl@two\endcsname#1%
+    {\fontencoding{T2A}\selectfont #3}%
+  \else
+    \iflanguage{swedish}{[icke-latinsk text]}{[non-Latin text]}%
+  \fi}%
+\begingroup\lccode`\~=`^^d0 \lowercase{\endgroup\let\scholar@nl@two~}%
+\makeatother
 \begin{onlyin}{english} % sync english=669266 swedish=f33544
 \input{litteratursokning/hpc-cli-full}
 \end{onlyin}
