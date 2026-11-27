@@ -746,7 +746,7 @@ bredvid orden i T2:s andra block, i T1:s andra block eller desktop.
     {Frågor och träffar per databas, 18 november 2026, med verktyget
     \texttt{scholar}.  S = stödfråga, C = motfråga, T = fråga bara i
     titlar.  En källa hämtades som känd titel, utanför de här frågorna: den
-    kriminaltekniska omanalys som citeras för felen i gensignaturer,
+    forensiska omanalys som citeras för felen i gensignaturer,
     primärstudien bakom en kommentar som S7 gav; den finns inte i
     träfftabellen.  S9 lägger till två
     fraser hämtade från en studie som den måste ge (se texten).  Blocken
@@ -766,7 +766,7 @@ bredvid orden i T2:s andra block, i T1:s andra block eller desktop.
     (hastighetsgräns), IEEE svarade på C7 vid det andra (tidsgräns).
     Semantic Scholar, som inte står i tabellen, svarade på S1 med 0
     träffar: dess sökning tar inga booleska operatorer, så den användes
-    inte vidare.}% % sync english=115e63 swedish=278792
+    inte vidare.}% % sync english=115e63 swedish=688c71
   }[tab:cli-efficiency-queries]
     \centering\footnotesize
     \begin{tabular}{@{}llrrrrr@{}}
@@ -938,7 +938,7 @@ få tag på någon av dem.
 \end{onlyin}
 
 \paragraph{\ensv{Screening.}{Gallring.}} % sync english=156955 swedish=fe7361
-\begin{onlyin}{english} % sync english=a8b234 swedish=03426e
+\begin{onlyin}{english} % sync english=1171e3 swedish=b0ba6a
 The searches returned 10\,405 records, 9\,744 after records of the same
 work from different databases were merged.  The hits in
 \cref{tab:cli-efficiency-queries} add up to 18\,372, more than the
@@ -950,7 +950,9 @@ then looked up by DOI in further databases, in two runs, after which
 worked
 for the agent from a written brief and a written statement of the
 research question, read the title and abstract of each of the
-10\,405 records.  For each they gave a verdict, one of four categories
+10\,405 records, in 105 batches of at most 100 records with one blind
+screener each, at most four running at a time.  For each they gave a verdict,
+one of four categories
 (supporting the claim, qualifying it, an adjacent subject or off topic),
 for an excluded record one of the criteria below, a confidence and a
 reason drawn from the abstract.  A record without an abstract was always
@@ -970,10 +972,13 @@ abstract that the first screen had excluded with a confidence below 0.7:
 it agreed on the verdict for 742, and the agent read the 124 records on
 which the two screens differed in verdict or in whether the record bears
 on the claim, kept 11 more and corrected the category of 33 excluded
-records.  Every decision is the agent's, and the author has not yet
+records.  On 27 November 2026 a further blind screen re-read 53 excluded
+records whose reasons had been written from a template: all 53 stayed
+excluded, and six changed category; the counts below are after it.  Every
+decision is the agent's, and the author has not yet
 reviewed them.  Of the 10\,405 records, 361 were kept (205 supporting
-the claim, 156 qualifying it) and 10\,044 excluded: 3\,989 as \emph{not
-interfaces}, 2\,347 as \emph{tool only}, 1\,276 as \emph{other
+the claim, 156 qualifying it) and 10\,044 excluded: 3\,985 as \emph{not
+interfaces}, 2\,348 as \emph{tool only}, 1\,279 as \emph{other
 question}, 865 as \emph{no evidence}, 802 as \emph{no abstract} and 765
 as \emph{dataset record}.  The 802 include ten records whose abstract
 field held only other text, such as affiliations; the other 24 records
@@ -1016,7 +1021,9 @@ saknade 816 fortfarande en.  Gallringsagenter, språkmodeller (Claude Sonnet)
 som arbetade åt
 agenten utifrån en skriven instruktion och en skriven formulering av
 forskningsfrågan, läste titeln och sammanfattningen på var och en av de
-10\,405 posterna.  För varje post gav de ett beslut, en av fyra
+10\,405 posterna, i 105 omgångar om högst 100 poster med en blind
+gallringsagent var, högst fyra åt gången.  För varje post gav de ett beslut, en
+av fyra
 kategorier (stödjande, kvalificerande, angränsande ämne eller utanför
 ämnet), för en utesluten post ett av kriterierna nedan, en konfidens och
 ett skäl hämtat ur sammanfattningen.  En post utan sammanfattning
@@ -1036,10 +1043,13 @@ alla 759 poster med sammanfattning som den första gallringen hade
 uteslutit med en konfidens under 0,7: den gav samma beslut för 742, och
 agenten läste de 124 poster där de två gallringarna skilde sig i beslut
 eller i om posten rör påståendet, behöll 11 till och rättade kategorin för
-33 uteslutna poster.  Varje beslut är agentens, och författaren har ännu
+33 uteslutna poster.  Den 27 november 2026 läste ytterligare en blind
+gallring om 53 uteslutna poster vars skäl hade skrivits efter en mall:
+alla 53 förblev uteslutna, och sex bytte kategori; talen nedan gäller
+efter den.  Varje beslut är agentens, och författaren har ännu
 inte granskat dem.  Av de 10\,405 posterna behölls 361 (205 stödjande,
-156 kvalificerande) och 10\,044 uteslöts: 3\,989 som \emph{inte
-gränssnitt}, 2\,347 som \emph{bara verktyg}, 1\,276 som \emph{annan
+156 kvalificerande) och 10\,044 uteslöts: 3\,985 som \emph{inte
+gränssnitt}, 2\,348 som \emph{bara verktyg}, 1\,279 som \emph{annan
 fråga}, 865 som \emph{inga belägg}, 802 som \emph{ingen sammanfattning}
 och 765 som \emph{datamängdspost}.  De 802 omfattar tio poster vars fält
 för sammanfattning bara innehöll annan text, som författarnas
@@ -1119,7 +1129,7 @@ sammanfattning.
 \label{sec:cli-efficiency-results}
 
 \paragraph{\ensv{Efficiency.}{Effektivitet.}} % sync english=e29307 swedish=05a6b6
-\begin{onlyin}{english} % sync english=fddc9f swedish=9932de
+\begin{onlyin}{english} % sync english=bd3170 swedish=722674
 The experiments that compare command interfaces with menu, iconic or
 direct-manipulation interfaces do not show a general advantage for
 either side.  The broadest of them measured 76 users with seven systems
@@ -1233,8 +1243,9 @@ achieved with CLI-based workflows}, but its abstract gives neither
 sample nor numbers.  What comes nearest to a measurement are case
 studies and small user studies of automation, and they compare a script
 with the same work done by hand, not a command line with a graphical
-interface.  Monthly quality assurance of a linear accelerator took
-30~minutes instead of five hours once scripts drove the vendor's graphical
+interface.  Twenty of the 26 monthly quality-assurance tests of a linear
+accelerator took 30~minutes, where the earlier methods took five hours
+for the monthly tests, once scripts drove the vendor's graphical
 program\autocite{Skinner2019Factor}; Python in a GIS cut the processing
 time of 48 flood scenarios by about 85~per~cent
 \autocite{Mandal2025Semi}, and a scripted GIS workflow did in about an
@@ -1406,9 +1417,10 @@ and repeatability are more likely to be achieved with CLI-based
 workflows}, men dess sammanfattning ger varken urval eller siffror.  Det
 som kommer närmast en mätning är fallstudier och små användarstudier av
 automatisering, och de jämför ett skript med samma arbete gjort för hand,
-inte en kommandorad med ett grafiskt gränssnitt.  Den månatliga
-kvalitetskontrollen av en linjäraccelerator tog 30~minuter i stället för
-fem timmar sedan skript fått styra leverantörens grafiska program
+inte en kommandorad med ett grafiskt gränssnitt.  Tjugo av de 26
+månatliga kvalitetskontrollerna av en linjäraccelerator tog 30~minuter,
+där de tidigare metoderna tog fem timmar för de månatliga kontrollerna,
+sedan skript fått styra leverantörens grafiska program
 \autocite{Skinner2019Factor}; Python i ett GIS minskade
 bearbetningstiden för 48 översvämningsscenarier med omkring 85~procent
 \autocite{Mandal2025Semi}, och ett skriptat GIS-flöde gjorde på ungefär
@@ -1461,7 +1473,7 @@ analys ta en minut där manuell analys tar en expert timmar
 \end{onlyin}
 
 \paragraph{\ensv{Reproducibility.}{Reproducerbarhet.}} % sync english=32663b swedish=3a7076
-\begin{onlyin}{english} % sync english=35068c swedish=88815d
+\begin{onlyin}{english} % sync english=35068c swedish=7a915b
 The advice is clear and widely repeated.  Among rules for reproducible
 computational research, \textcquote[2]{Sandve2013Ten}{\textins*{w}henever
 possible, rely on the execution of programs instead of manual
@@ -1637,7 +1649,7 @@ med skript eller för hand i ett grafiskt program.
 
 Ytterligare studier pekar åt båda hållen även här.  Excels förvanskning
 av bilagedata fortsätter år efter år \autocite{DeRijk2018Opentsv}, en
-kriminalteknisk omanalys av publicerade gensignaturer fann att felen var
+forensisk omanalys av publicerade gensignaturer fann att felen var
 enkla, som förskjutna rader eller kolumner, och enligt författarna lätta
 att göra, särskilt i Excel\autocite[avsnitt~7.1]{Baggerly2009Deriving},
 och ingen av tio
@@ -1958,7 +1970,7 @@ titel.
 \section{\ensv{Conclusion}{Slutsats}} % sync english=89db2a swedish=c3cc6f
 \label{sec:cli-efficiency-conclusion}
 
-\begin{onlyin}{english} % sync english=3c1f86 swedish=7b634a
+\begin{onlyin}{english} % sync english=1cff82 swedish=fa76dd
 No, not as a general rule: the evidence supports a weaker claim than
 the one we tested.  For single tasks, the 33 studies in
 \cref{sec:cli-efficiency-results} that compare command interfaces with
@@ -1977,9 +1989,10 @@ measure automation against manual work, not a command line against a
 graphical interface; one preliminary experiment with 10 participants
 measured a shorter median time with a cloud platform's command line than
 with its web interface; and
-system administrators consistently report that bulk changes need a
-command line, with many of them (64 of 309 coded remarks on its
-strengths) naming automation.  That
+in one survey of 300 firewall administrators the authors find that bulk
+changes on several computers require a command line, with automation
+named in 64 of 309 remarks on its strengths, although 60~per~cent of the
+respondents preferred graphical interfaces for managing firewalls.  That
 scripted work is easier to
 reproduce is advice, resting on experience, beside evidence that manual
 work in a spreadsheet corrupts data at scale and that most published
@@ -1990,9 +2003,10 @@ not as a measured size.
 For the deck this means that the main text may show what the reports
 task shows, that a line of commands can be written down and run again
 on any number of files while the clicks in a file manager are gone,
-since that is a fact about the tools.  It may say that people who do
-bulk work, such as system administrators, report that bulk changes need
-a command line, and that guides for research computing advise scripts
+since that is a fact about the tools.  It may say that in a survey of firewall
+administrators bulk changes on several computers were found to require a
+command line, though most of them preferred graphical interfaces, and that
+guides for research computing advise scripts
 instead of manual steps because manual steps are error-prone and hard
 to redo.  It may not say that a command line is faster or more
 efficient than a graphical interface, for experts or in general, nor
@@ -2018,9 +2032,10 @@ automatisering mot manuellt arbete, inte en kommandorad mot ett grafiskt
 gränssnitt; ett preliminärt experiment med tio deltagare mätte en kortare
 mediantid med en molnplattforms kommandorad än med dess webbgränssnitt;
 och
-systemadministratörerna rapporterar samstämmigt att massändringar kräver
-en kommandorad, där många av dem (64 av 309 kodade kommentarer om dess
-styrkor) nämnde automatisering.  Att
+i en enkät med 300 administratörer av brandväggar finner författarna att
+massändringar på flera datorer kräver en kommandorad, och automatisering
+nämndes i 64 av 309 kommentarer om dess styrkor, fastän 60~procent av de
+svarande föredrog grafiska gränssnitt för att sköta brandväggar.  Att
 skriptat arbete är lättare att reproducera är ett råd,
 som vilar på erfarenhet, bredvid belägg för att manuellt arbete i ett
 kalkylblad förvanskar data i stor skala och att de flesta publicerade
@@ -2031,9 +2046,11 @@ alla, och inte som en uppmätt storlek.
 För föreläsningen betyder det att huvudtexten får visa det som
 rapportuppgiften visar, att en rad kommandon kan skrivas ner och köras
 igen på hur många filer som helst medan klicken i en filhanterare är
-borta, eftersom det är ett faktum om verktygen.  Den får säga att de
-som gör massarbete, som systemadministratörer, rapporterar att
-massändringar kräver en kommandorad, och att guider för
+borta, eftersom det är ett faktum om verktygen.  Den får säga att massändringar
+på
+flera datorer i en enkät med administratörer av brandväggar bedömdes
+kräva en kommandorad, fastän de flesta föredrog grafiska gränssnitt, och att
+guider för
 datoranvändning i forskning råder till skript i stället för manuella
 steg eftersom manuella steg är felbenägna och svåra att göra om.  Den får
 inte säga att en kommandorad är snabbare eller effektivare än ett
@@ -2574,7 +2591,7 @@ saknade sammanfattning fick den beslutet från den kopia som hade en.
 \end{onlyin}
 
 \paragraph{\ensv{Screening.}{Gallring.}} % sync english=156955 swedish=fe7361
-\begin{onlyin}{english} % sync english=57888e swedish=86d17f
+\begin{onlyin}{english} % sync english=724824 swedish=484082
 The searches returned 10\,449 unique works in 11\,162 records.  A
 language-model classifier in the search tool first decided the records
 from title and abstract (4\,824 of its calls record the model, Claude
@@ -2597,13 +2614,19 @@ their kept twin's decision, 107 records stay excluded for lack of an
 abstract while bearing on the claim.
 
 A blind second screen of 100 seeded excluded records with abstracts (34
-with a confidence below 0.7, 33 at or above it and 33 without one) found
-about 11 misses among the first and third groups and none in the second
-(0 of 33, where the 95~per~cent upper bound is about 9~per~cent).  All
+with a confidence below 0.7, 33 at or above it and 33 without one): the
+blind screener would have kept 10 of the 34, 1 of the 33 at or above
+0.7 and 7 of the 33 without a confidence.  An agent then judged 11 of
+these 18 to be wrong exclusions under the line used at the time (6 in
+the first group, none in the second, 5 in the third), 3 borderline and 4
+not wrong; under the author's later line 3 of the 18 are kept (1 in the
+first group, 2 in the third).  For the second group, 0 wrong exclusions
+in 33 put the 95~per~cent upper bound at 9~per~cent.  All
 1\,619 records of the first and third groups were then screened again by
 blind screening agents.
 
-During the review the author decided that a paper describing only its
+During the review the author decided (20 November 2026) that a paper describing
+only its
 own portal, gateway, graphical interface or Jupyter service does not bear
 on the claim; only usage data, a survey, a statement of typical practice,
 the command line as a barrier, or a statement covering a whole centre
@@ -2663,12 +2686,19 @@ fastän de rör påståendet.
 
 En blind andra gallring av 100 slumpvis valda uteslutna poster med
 sammanfattning (34 med en konfidens under 0,7, 33 på eller över den och
-33 utan någon) fann ungefär 11 missar bland den första och den tredje
-gruppen och ingen i den andra (0 av 33, där den övre gränsen på
-95~procent är ungefär 9~procent).  Alla 1\,619 posterna i den första och
+33 utan någon): den blinda gallringsagenten skulle ha behållit 10 av de
+34, 1 av de 33 på eller över 0,7 och 7 av de 33 utan konfidens.  En agent
+bedömde sedan 11 av dessa 18 som felaktiga uteslutningar enligt den
+gräns som gällde då (6 i den första gruppen, ingen i den andra, 5 i den
+tredje), 3 som gränsfall och 4 som inte felaktiga; enligt författarens
+senare gräns behålls 3 av de 18 (1 i den första gruppen, 2 i den
+tredje).  För den andra gruppen ger 0 felaktiga uteslutningar av 33 en
+övre gräns på 9~procent med 95~procents säkerhet.  Alla 1\,619 posterna i den
+första och
 den tredje gruppen gallrades sedan om av blinda gallringsagenter.
 
-Under granskningen beslutade författaren att en artikel som bara beskriver
+Under granskningen beslutade författaren (20 november 2026) att en artikel som
+bara beskriver
 sin egen portal, gateway, sitt grafiska gränssnitt eller sin
 Jupyter-tjänst inte rör påståendet; bara användningsdata, en enkät, en
 beskrivning av vanlig praxis, kommandoraden som ett hinder eller ett
@@ -3086,7 +3116,7 @@ delivered core hours}.
 \paragraph{\ensv{Can HPC be reached without a command line, and is the
   command line a barrier?}%
   {Kan HPC nås utan kommandorad, och är kommandoraden ett hinder?}} % sync english=4beb40 swedish=b85eb8
-\begin{onlyin}{english} % sync english=82e5e7 swedish=376af7
+\begin{onlyin}{english} % sync english=53615e swedish=3496f2
 Yes to the first; to the second, mostly in the words of those who build
 the alternatives.  Web interfaces to HPC go back to Java applets in the
 1990s\autocite{Calegari2019Portals}.  Through the CIPRES gateway
@@ -3110,8 +3140,10 @@ into a system before submitting jobs to a batch scheduler}.  Two
 laboratory reports, which are grey literature, add that at NERSC Jupyter
 tools \textcquote{Paine2020Jupyter}{are being adopted and incorporated
 into High Performance Computing (HPC) and scientific user facilities}
-and that NERSC is moving automated access from SSH to its own
-programming interfaces (APIs)\autocite{Majumder2026HEPCloud}.  Nearly 5\,000
+and that NERSC is moving automated access from SSH to
+programming interfaces, NERSC's Superfacility API and the DOE's
+Integrated Research Infrastructure APIs\autocite{Majumder2026HEPCloud}.  Nearly
+5\,000
 researchers in a
 survey on science gateways mostly rated such online resources important
 to their work\autocite{Lawrence2015Gateways}, though the abstract does not
@@ -3163,8 +3195,10 @@ batch scheduler}.  Två laboratorierapporter, som är grå litteratur,
 tillägger att Jupyter-verktyg vid NERSC håller på att tas in i HPC och i
 vetenskapliga användaranläggningar\autocite{Paine2020Jupyter} och att
 NERSC flyttar automatiserad åtkomst från
-SSH till sina egna programmeringsgränssnitt
-(API:er)\autocite{Majumder2026HEPCloud}.  Nästan 5\,000
+SSH till
+programmeringsgränssnitt, NERSC:s Superfacility API och DOE:s API:er för
+Integrated Research Infrastructure\autocite{Majumder2026HEPCloud}.  Nästan
+5\,000
 forskare i en enkät om vetenskapliga gatewayer bedömde mestadels sådana
 nätresurser som viktiga för sitt arbete\autocite{Lawrence2015Gateways},
 fast sammanfattningen inte säger hur många av dem som använder en
@@ -3193,30 +3227,36 @@ hur snabbt nya användare kommer i gång med och utan en kommandorad.
 \end{onlyin}
 
 \paragraph{\ensv{The Linköping anecdote.}{Anekdoten från Linköping.}} % sync english=452497 swedish=eccfdc
-\begin{onlyin}{english} % sync english=210d46 swedish=387db5
-The earlier version of these notes told of two KTH students who got
-computer time at the HPC centre in Linköping for simulating the Tor
-network and had only SSH, command-line access.  NSC's pages do not say
-when ThinLinc was introduced.  The oldest copy of its graphics page in
+\begin{onlyin}{english} % sync english=8c830d swedish=164135
+The notes tell of two KTH students who got computer time in Linköping
+for simulating the Tor network.  It is the author's account
+(2026-11-20): the students computed through SNIC, now part of NAISS,
+around 2020 to 2022, and SNIC offered them only SSH, command-line
+access.  NSC's pages do not say when ThinLinc was introduced.  The oldest copy
+of its graphics page in
 the Internet Archive, from July 2014, already recommends ThinLinc, then
 on the cluster Triolith only\autocite{NSCGraphics2014}.  So a remote
-desktop existed by 2014 at the latest, but the anecdote itself cannot be
-dated from any source: it is the author's own experience.
+desktop existed at the centre by 2014 at the latest; what SNIC offered
+these students differs from that, and no source dates or confirms it
+beyond the author's account.
 \end{onlyin}
 \begin{onlyin}{swedish}
-Den tidigare versionen av det här materialet berättade om två studenter
-vid KTH som fick datortid vid HPC-centret i Linköping för att simulera
-Tornätverket och bara hade SSH, åtkomst via kommandorad.  NSC:s sidor
-säger inte när ThinLinc infördes.  Den äldsta kopian av dess grafiksida i
+Anteckningarna berättar om två studenter vid KTH som fick datortid i
+Linköping för att simulera Tornätverket.  Det är författarens berättelse
+(2026-11-20): studenterna räknade genom SNIC, som nu är en del av NAISS,
+omkring 2020--2022, och SNIC erbjöd dem bara SSH, åtkomst via
+kommandorad.  NSC:s sidor säger inte när ThinLinc infördes.  Den äldsta kopian
+av dess grafiksida i
 Internet Archive, från juli 2014, rekommenderar redan ThinLinc, då bara
-på klustret Triolith\autocite{NSCGraphics2014}.  Ett fjärrskrivbord
-fanns alltså senast 2014, men själva anekdoten kan inte dateras från
-någon källa: den är författarens egen erfarenhet.
+på klustret Triolith\autocite{NSCGraphics2014}.  Ett
+fjärrskrivbord fanns alltså vid centret senast 2014; det som SNIC erbjöd
+de här studenterna skiljer sig från det, och ingen källa daterar eller
+bekräftar det utöver författarens berättelse.
 \end{onlyin}
 
 \section{\ensv{Discussion and limitations}{Diskussion och begränsningar}} % sync english=634094 swedish=5d16d0
 
-\begin{onlyin}{english} % sync english=e4bdd2 swedish=b1b614
+\begin{onlyin}{english} % sync english=f9c829 swedish=2b4933
 The first part of the claim rests on the TOP500, which counts by
 submission: it is a census of the 500 fastest systems someone chose to
 submit, not of all HPC systems.  Smaller clusters may run other systems,
@@ -3242,8 +3282,10 @@ grey-literature work indexed without an abstract is missed unless a query
 on titles or the search by meaning brought it up.  The decisions were
 made by a language model and by AI agents from titles and abstracts; the
 author has not reviewed them, and no person has checked a sample: the
-blind second screen measured how often agents disagree, not how often
-they are wrong, so the rate of wrong exclusions is unknown.  And most sources
+blind second screen measured how often agents disagree, and an agent
+then judged which disagreements were wrong exclusions, so the rate of
+wrong exclusions rests on an agent's judgement, never checked by a
+person.  And most sources
 were read only in their
 abstracts, because the publishers' pages stopped automated downloads (ACM,
 Wiley, IEEE) or we have no subscription (Apress): of the sources we cite,
@@ -3286,7 +3328,9 @@ titlar eller sökningen efter betydelse fick fram det.  Besluten fattades
 av en språkmodell och av AI-agenter utifrån titlar och sammanfattningar;
 författaren har inte granskat dem, och ingen människa har kontrollerat
 ett urval: den blinda andra gallringen mätte hur ofta agenter är oeniga,
-inte hur ofta de har fel, så andelen felaktiga uteslutningar är okänd.  Och de
+och en agent bedömde sedan vilka oenigheter som var felaktiga
+uteslutningar, så andelen felaktiga uteslutningar vilar på en agents
+bedömning, som ingen människa har kontrollerat.  Och de
 flesta källorna lästes
 bara i sina sammanfattningar, eftersom förlagens sidor stoppade
 automatiska nedladdningar (ACM, Wiley, IEEE) eller vi saknar prenumeration
@@ -3886,7 +3930,7 @@ begreppsorden; det är skälet till att de är kända titlar.
 
 \paragraph{\ensv{Screening and exclusion criteria.}%
   {Gallring och uteslutningskriterier.}} % sync english=c0d3d3 swedish=e2519b
-\begin{onlyin}{english} % sync english=007010 swedish=7f4e27
+\begin{onlyin}{english} % sync english=7a6e46 swedish=93292a
 The searches returned 1437 records, 1267 of them distinct.
 Screening subagents, language models (Claude Sonnet) that worked for
 the agent from a written brief and a written statement of the research
@@ -3918,7 +3962,7 @@ yet reviewed them.  A record is excluded if it is one of the following.
     environment, platform or tool of the study (429 records).
   \item[App level only] It studies applications, malware, permissions or
     security on one of these systems and says nothing about how the
-    system relates to Unix or Linux (99 records).
+    system relates to Unix or Linux (98 records).
   \item[Kernel internals] It studies one mechanism inside a kernel
     (scheduling, drivers, memory, file systems) and says nothing about
     lineage or classification (214 records).
@@ -3940,7 +3984,7 @@ abstract}, two have an abstract field that holds only other text; of
 the five records without an abstract that were not, one was decided as
 a copy of a record of the same work that has one, and four from an
 abstract or a full text found on the publisher's or an archive's page.
-Of the 1437 records the agent kept 71 (65 supporting the claim, six
+Of the 1437 records the agent kept 72 (66 supporting the claim, six
 qualifying it); \cref{tab:sok-unix-lineage} lists them as 63 works, and
 marks those that the text cites.  Six
 records that bear on the claim
@@ -3984,7 +4028,7 @@ med en kappa på 0,62.  Varje beslut är agentens, och författaren har
     som studiens miljö, plattform eller verktyg (429 poster).
   \item[Bara appnivå] Den studerar program, skadlig kod, behörigheter
     eller säkerhet i ett av systemen och säger inget om hur systemet
-    förhåller sig till Unix eller Linux (99 poster).
+    förhåller sig till Unix eller Linux (98 poster).
   \item[Kärnans inre] Den studerar en mekanism inuti en kärna
     (schemaläggning, drivrutiner, minne, filsystem) och säger inget om
     släktlinje eller klassificering (214 poster).
@@ -4007,8 +4051,8 @@ Sammanlagt saknar 140 poster sammanfattning.  Av de 137 som uteslöts som
 innehåller annan text; av de fem poster utan sammanfattning som inte
 uteslöts så avgjordes en som kopia av en post för samma verk som har en,
 och fyra utifrån en sammanfattning eller en fulltext som hittades på
-förlagets eller ett arkivs sida.  Av de 1437 posterna behöll agenten 71
-(65 stödjande, sex kvalificerande); \cref{tab:sok-unix-lineage} listar
+förlagets eller ett arkivs sida.  Av de 1437 posterna behöll agenten 72
+(66 stödjande, sex kvalificerande); \cref{tab:sok-unix-lineage} listar
 dem som 63 verk, och markerar dem som texten citerar.  Sex poster som rör
 påståendet uteslöts: fem utan sammanfattning, de flesta från 1980-talet,
 och Unix History Repository som \emph{datamängdspost}.  Ett verk
@@ -4554,7 +4598,7 @@ innan påståendet om Linux upprepas.
 
 \section{\ensv{Conclusion}{Slutsats}} % sync english=89db2a swedish=c3cc6f
 
-\begin{onlyin}{english} % sync english=ad5b3b swedish=56a76e
+\begin{onlyin}{english} % sync english=0fe1a9 swedish=c5a542
 Of today's systems, the BSD systems, and macOS through them, descend from
 Unix; Linux does not, but imitates it; and Android is built on Linux's
 kernel.
@@ -4574,13 +4618,13 @@ not find in its register.
 Android uses a modified Linux kernel (a study from 2012 found that
 only 0.7\% of the kernel's files were modified) and a user space of its
 own, so it is built on Linux's kernel but is not a Linux desktop system.
-The main text of the notes may therefore say that Linux, macOS and the
-BSD systems work much the same way and share a history and a standard:
-the BSD systems and macOS descend from Unix, Linux imitates it and aims
-at POSIX and the Single UNIX Specification, and macOS is certified to
-the latter; and that Android builds on the Linux kernel.  It should not
-say that the shared history alone makes them alike, which no source that
-we found tests, nor that Linux descends from Unix, that the BSD systems
+The main text of the notes may therefore say that the BSD systems and
+macOS descend from Unix and Linux imitates it, that Linux aims at POSIX
+and the Single UNIX Specification and macOS is certified to the latter,
+and that Android builds on the Linux kernel.  It should not say that
+these systems work alike, or that their history makes them alike, which
+no source that we found tests, nor that Linux descends from Unix, that the BSD
+systems
 are certified UNIX systems, or that you can expect the same command line
 on Android: no source that we found says so.
 \end{onlyin}
@@ -4605,13 +4649,12 @@ Android använder en modifierad Linuxkärna (en studie från 2012 fann att
 bara 0,7 procent av kärnans filer var ändrade) och en egen
 användarmiljö, så det är byggt på Linux kärna men är inte ett
 Linuxskrivbordssystem.
-Huvudtexten får därför säga att Linux, macOS och BSD-systemen fungerar
-på nästan samma sätt och har en gemensam historia och en gemensam
-standard: BSD-systemen och macOS härstammar från Unix, Linux efterliknar
-det och siktar mot POSIX och Single UNIX Specification, och macOS är
-certifierat enligt den senare; och att Android bygger på Linuxkärnan.
-Den bör inte säga att den gemensamma historien ensam gör dem lika, vilket
-ingen källa som vi hittade prövar, och inte heller att Linux härstammar
+Huvudtexten får därför säga att BSD-systemen och macOS härstammar från
+Unix och att Linux efterliknar det, att Linux siktar mot POSIX och Single
+UNIX Specification och att macOS är certifierat enligt den senare, och
+att Android bygger på Linuxkärnan.  Den bör inte säga att systemen
+fungerar lika, eller att deras historia gör dem lika, vilket ingen källa
+som vi hittade prövar, och inte heller att Linux härstammar
 från Unix, att BSD-systemen är
 certifierade UNIX-system, eller att du kan räkna med samma kommandorad
 på Android: ingen källa som vi hittade säger det.
@@ -4728,9 +4771,11 @@ som relevanta för påståendet.
 %                     --track "Claim D"|"Påstående D" --theme ...
 %                     --cited-from ltnotes.bib -o
 %                     litteratursokning/unix-lineage-full(-sv) (not
-%                     hand-edited; 71 kept, 63 works listed, 17 cited;
+%                     hand-edited; 72 kept, 63 works listed, 17 cited;
 %                     final export of 2026-11-27, scholarcli 1.29, which
 %                     matches titles without chapter numbers, #272)
+%                     Nafees2013POSIX's two records reconciled 2026-11-27
+%                     (one work, both kept; D re-exported with its CSV).
 %   provenance      : ltnotes.bib (CLAIM/FOUND-VIA/QUOTE/VERIFIED)
 \begin{onlyin}{english} % sync english=2a400c swedish=2d84d4
 \input{litteratursokning/unix-lineage-full}

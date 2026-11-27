@@ -117,11 +117,11 @@ ink only once its comments are fully addressed in a newer version (the
 - The reports task (put the summer reports of 2005--2008 into one file)
   is posed in *Interfaces* and solved in *Scripts* (author, 2026-11-18).
   The reports, one file per day of 2001--2009 (3287), are made at build
-  time by the chunk `generate-reports.sh` in *Interfaces* and never
-  committed. *Scripts* is not converted yet; when it is, it must reuse
-  that chunk rather than a copy
-  (`didactic-decks/references/build-and-gotchas.md`, "Reusing a program
-  another deck tangles").
+  time by `slides-interfaces/generate-reports.sh`, a tracked script that
+  *Interfaces* runs but does not show (author, 2026-11-20), and are never
+  committed.  *Scripts* is to show that script when it is converted, and
+  use this version rather than its own `code/generate.sh`, which differs
+  (see `slides-interfaces/README.md`).
 - Every backed-claim appendix chapter (B onwards; not the method chapter A;
   author, 2026-11-02) opens with the verbatim
   `\chapterprecis{The author has not yet reviewed the results in this

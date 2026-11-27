@@ -1375,11 +1375,13 @@ fast listan utelämnar mindre kluster, och att en kommandorad över SSH är
 den vanliga vägen in, men inte den enda.}
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=33244b swedish=694221
+\begin{onlyin}{english} % sync english=4d5faa swedish=cdd1c9
 \leavevmode\ltnote{%
-  \Cref{ex:tor} is the author's first-hand account (author, 2026-11-19);
-  on 2026-11-20 the author confirmed: \enquote{It was in Linköping,
-  through SNIC which only offered SSH}, around 2020 to 2022.  What SNIC
+  \Cref{ex:tor} is the author's first-hand account (author, 2026-11-19).
+  Its details are the author's words of 2026-11-20: \enquote{My students
+  used SNIC as part of NAISS}, \enquote{It must have been around
+  2020--2022} and \enquote{It was in Linköping, through SNIC which only
+  offered SSH}.  What SNIC
   offered these students differs from what the centres themselves had:
   \cref{app:hpc-cli} finds remote desktops at the Swedish centres.  The
   students are not named.  It
@@ -1392,9 +1394,11 @@ One example comes from KTH.
 \begin{onlyin}{swedish}
 \leavevmode\ltnote{%
   \Cref{ex:tor} är författarens egen berättelse (författaren,
-  2026-11-19); den 2026-11-20 bekräftade författaren:
-  \enquote{\foreignlanguage{english}{It was in Linköping, through SNIC
-  which only offered SSH}}, omkring 2020--2022.  Det som SNIC erbjöd de här
+  2026-11-19).  Detaljerna är författarens ord den 2026-11-20:
+  \enquote{\foreignlanguage{english}{My students used SNIC as part of
+  NAISS}}, \enquote{\foreignlanguage{english}{It must have been around
+  2020--2022}} och \enquote{\foreignlanguage{english}{It was in
+  Linköping, through SNIC which only offered SSH}}.  Det som SNIC erbjöd de här
   studenterna skiljer sig från vad centren själva hade: \cref{app:hpc-cli}
   finner fjärrskrivbord vid de svenska centren.  Studenterna namnges
   inte.  Den
@@ -1517,51 +1521,55 @@ i effektivitet, och att det rekommenderas att köra stegen som skript för
 reproducerbarhetens skull, men att det inte har mätts.}
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=9b6259 swedish=28599b
-The command line you meet in these lectures runs on Linux, and on macOS
-and the BSD systems you meet one that works much the same way; the
-systems share a history and a standard: the BSD systems, and macOS through
-them,
-descend from Unix, the system that Ritchie and Thompson described at
+\begin{onlyin}{english} % sync english=698b9a swedish=58ce44
+The command line you meet in these lectures runs on Linux, and macOS
+and the BSD systems are related to it by history: the BSD systems, and
+macOS through them, descend from Unix, the system that Ritchie and Thompson
+described at
 Bell Laboratories in 1974, while Linux was written from scratch to
-imitate it.\footnote{The scientific basis is in \cref{app:unix-lineage}:
-it asks which of today's systems descend from Unix, and finds that the
-BSD systems and macOS do, that Linux imitates it, and that Android is
-built on the Linux kernel; the answer differs from one system to the
-next.}  Android, a system for mobile phones, is built on the Linux
+imitate it; Linux also aims at, and macOS is certified to, the standard
+for Unix systems.\footnote{The scientific basis is in
+\cref{app:unix-lineage}: it asks which of today's systems descend from
+Unix, and finds that the BSD systems and macOS do, that Linux imitates it
+and aims at POSIX and the Single UNIX Specification, that macOS is
+certified to the latter, and that Android is built on the Linux kernel.
+It does not test how alike their command lines are.}  Android, a system for
+mobile phones, is built on the Linux
 kernel, but the rest of it is not that of a Linux computer, so you
 cannot expect the same command line there.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Den kommandorad som du möter i de här föreläsningarna körs på Linux, och
-på macOS och BSD-systemen möter du en som fungerar på nästan samma sätt;
-systemen har en gemensam historia och en gemensam standard: BSD-systemen, och
-macOS genom
-dem, härstammar från Unix, det system som Ritchie och Thompson beskrev
+macOS och BSD-systemen är släkt med den genom sin historia: BSD-systemen,
+och macOS genom dem, härstammar från Unix, det system som Ritchie och Thompson
+beskrev
 vid Bell Laboratories 1974, medan Linux skrevs från grunden för att
-efterlikna det.\footnote{Det vetenskapliga underlaget finns i
+efterlikna det; Linux siktar också mot, och macOS är certifierat enligt,
+standarden för Unixsystem.\footnote{Det vetenskapliga underlaget finns i
 \cref{app:unix-lineage}: den frågar vilka av dagens system som
 härstammar från Unix, och finner att BSD-systemen och macOS gör det, att
-Linux efterliknar det och att Android är byggt på Linuxkärnan; svaret är
-olika för olika system.}  Android, ett system för mobiltelefoner, är byggt
+Linux efterliknar det och siktar mot POSIX och Single UNIX Specification,
+att macOS är certifierat enligt den senare och att Android är byggt på
+Linuxkärnan.  Den prövar inte hur lika deras kommandorader är.}  Android, ett
+system för mobiltelefoner, är byggt
 på Linuxkärnan, men resten av systemet är inte som på en Linuxdator, så
 du kan inte räkna med samma kommandorad där.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=c2b19a swedish=c775e2
+\begin{onlyin}{english} % sync english=931ad8 swedish=644055
 You will meet the terminal on your own computer too, whenever you
 program.  If you run a Python program in the editor VS Code, the editor
 runs it in its integrated terminal\autocite{VSCodeTerminalBasics}: the
 button for running a Python file \textcquote{VSCodePythonTutorial}{opens
 a terminal panel in which your Python interpreter is automatically
-activated, then runs python3 hello.py}.  And when you look for help with
-a programming task, on Stack Overflow or from an AI assistant, a fair
-share of the answers are commands to type in a terminal.  In two large
-collections of programming conversations with AI assistants, 16 and 23
-per cent of the code blocks were Bash, that is, shell commands or
+activated, then runs \texttt{python3 hello.py}}.  And when you look for
+help with a programming task, on Stack Overflow or from an AI assistant,
+many answers contain commands to type in a terminal: in two large
+collections of conversations with AI assistants, 16 and 23 per cent of
+the code blocks were shell commands or
 scripts\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, and for questions
-about using packages from npm, about two in five accepted answers on
-Stack Overflow contain a command to run\autocite{Islam2022Npm}.
+about npm packages, about two in five accepted answers on Stack Overflow
+contain one\autocite{Islam2022Npm}.
 \end{onlyin}
 \begin{onlyin}{swedish}
 Du möter terminalen på din egen dator också, så snart du programmerar.
@@ -1569,14 +1577,14 @@ Kör du ett Pythonprogram i redigeraren VS Code kör redigeraren det i sin
 inbyggda terminal\autocite{VSCodeTerminalBasics}: knappen för att köra en
 Pythonfil \foreigntextcquote{english}{VSCodePythonTutorial}{opens a
 terminal panel in which your Python interpreter is automatically
-activated, then runs python3 hello.py}.  Och när du söker hjälp med en
-programmeringsuppgift, på Stack Overflow eller hos en AI-assistent, är en
-hel del av svaren kommandon som du ska skriva i en terminal.  I två stora
-samlingar av programmeringssamtal med AI-assistenter var 16 och 23 procent
-av kodblocken Bash, alltså skalkommandon eller
+activated, then runs \texttt{python3 hello.py}}.  Och när du söker hjälp
+med en programmeringsuppgift, på Stack Overflow eller hos en
+AI-assistent, innehåller många svar kommandon som du ska skriva i en
+terminal: i två stora samlingar av samtal med AI-assistenter var 16 och
+23 procent av kodblocken skalkommandon eller
 skalskript\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, och på frågor om
-att använda paket från npm innehåller ungefär två av fem accepterade svar
-på Stack Overflow ett kommando att köra\autocite{Islam2022Npm}.
+paket från npm innehåller ungefär två av fem accepterade svar på Stack
+Overflow ett sådant kommando\autocite{Islam2022Npm}.
 \end{onlyin}
 
 \mode<all>
@@ -1624,9 +1632,12 @@ ett program, genom funktioner och data.
 
 \begin{frame}[fragile]
   \begin{summary}
-\begin{onlyin}{english} % sync english=923b03 swedish=30c9d8
+\begin{onlyin}{english} % sync english=4934e2 swedish=410452
 You will meet a command line:
 \begin{itemize}
+  \item on your own computer, when you program: VS Code runs a Python
+    program in its integrated
+    terminal\notesonlycite{VSCodeTerminalBasics,VSCodePythonTutorial};
   \item on remote servers, such as KTH's [[student-shell]], which you
     reach with [[ssh]];
   \item on high-performance computers, which run Linux and are usually,
@@ -1640,6 +1651,9 @@ You will meet a command line:
 \begin{onlyin}{swedish}
 Du kommer att möta en kommandorad:
 \begin{itemize}
+  \item på din egen dator, när du programmerar: VS Code kör ett
+    Pythonprogram i sin inbyggda
+    terminal\notesonlycite{VSCodeTerminalBasics,VSCodePythonTutorial};
   \item på fjärrservrar, som KTH:s [[student-shell]], som du når med
     [[ssh]];
   \item på högpresterande datorer, som kör Linux och vanligen, men inte
