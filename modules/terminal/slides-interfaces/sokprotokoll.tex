@@ -2574,7 +2574,7 @@ saknade sammanfattning fick den beslutet från den kopia som hade en.
 \end{onlyin}
 
 \paragraph{\ensv{Screening.}{Gallring.}} % sync english=156955 swedish=fe7361
-\begin{onlyin}{english} % sync english=88db9e swedish=0d725d
+\begin{onlyin}{english} % sync english=57888e swedish=86d17f
 The searches returned 10\,449 unique works in 11\,162 records.  A
 language-model classifier in the search tool first decided the records
 from title and abstract (4\,824 of its calls record the model, Claude
@@ -2591,8 +2591,10 @@ an abstract.  A first round in batches of 365 came back with rows left at
 their defaults and was discarded; the round that counts had batches of
 at most 97, each checked for a reason and a confidence per record.
 Look-ups in Crossref, DataCite, HAL and OpenAlex found abstracts for 14
-more records, which were stored with their source and screened; for 111
-they found none, and those stay excluded for lack of an abstract.
+more records, which were stored with their source and screened.  For 111
+titles no abstract was found in any source; after copies were given
+their kept twin's decision, 107 records stay excluded for lack of an
+abstract while bearing on the claim.
 
 A blind second screen of 100 seeded excluded records with abstracts (34
 with a confidence below 0.7, 33 at or above it and 33 without one) found
@@ -2654,8 +2656,10 @@ kom tillbaka med rader som lämnats med sina förval och kastades; den
 runda som räknas hade omgångar om högst 97, var och en kontrollerad så
 att varje post hade ett skäl och en konfidens.  Uppslagningar i Crossref,
 DataCite, HAL och OpenAlex hittade sammanfattningar för 14 poster till,
-som sparades med sin källa och gallrades; för 111 hittade de ingen, och
-de förblir uteslutna i brist på sammanfattning.
+som sparades med sin källa och gallrades.  För 111 titlar hittades
+ingen sammanfattning i någon källa; sedan kopior fått sin behållna
+tvillings beslut förblir 107 poster uteslutna i brist på sammanfattning,
+fastän de rör påståendet.
 
 En blind andra gallring av 100 slumpvis valda uteslutna poster med
 sammanfattning (34 med en konfidens under 0,7, 33 på eller över den och
