@@ -13,8 +13,17 @@
 % To print it under pdfLaTeX too, define the command before the
 % \input, e.g. for Cyrillic with \usepackage[T2A,T1]{fontenc}:
 %   \newcommand{\scholarnonlatin}[1]{{\fontencoding{T2A}\selectfont #1}}
+% Where such text touches a letter, \scholarnonlatinsep{}
+% stands between them: a space under pdfLaTeX, nothing under
+% XeLaTeX and LuaLaTeX. If your \scholarnonlatin prints the
+% text, define the separator as empty beside it:
+%   \newcommand{\scholarnonlatinsep}{}
+% otherwise you get a space where the scripts touch.
 % ----------------------------------------------------------------------
 
+\ifdefined\XeTeXversion\providecommand{\scholarnonlatinsep}{}\fi
+\ifdefined\directlua\providecommand{\scholarnonlatinsep}{}\fi
+\providecommand{\scholarnonlatinsep}{\ }
 \ifdefined\XeTeXversion\providecommand{\scholarnonlatin}[1]{#1}\fi
 \ifdefined\directlua\providecommand{\scholarnonlatin}[1]{#1}\fi
 \providecommand{\scholarnonlatin}[1]{[non-Latin text]}
@@ -23,20 +32,21 @@
   >{\raggedright\arraybackslash}p{0.44\textwidth}c%
   >{\raggedright\arraybackslash}p{0.13\textwidth}%
   >{\raggedright\arraybackslash}p{0.26\textwidth}@{}}
-\caption{Records bearing on the claim, Claim D (16 cited, 44 supporting and 3 qualifying or contradicting it, out of 1267 unique hits; the 693 adjacent and 505 false hits, 6 excluded although classified as bearing on the claim are not listed). The last column gives the reason for each inclusion; for machine-classified rows the model's confidence is given. A row is cited when the text cites the work, whoever decided on its records. Databases: OpenAlex (OA; not open access), IEEE Xplore (IEEE), Web of Science (WoS), Scopus.}\label{tab:sok-unix-lineage}\\
+\caption{Records bearing on the claim, Claim D (17 cited, 44 supporting and 2 qualifying or contradicting it, out of 1,267 unique hits; the 693 adjacent hits, the 505 false hits and 6 excluded although classified as bearing on the claim are not listed). The last column gives the reason for each inclusion; for rows decided by an agent the agent's confidence is given. A row is cited when the text cites the work, whoever decided on its records. Databases searched: OpenAlex (OA; not open access), IEEE Xplore (IEEE), Web of Science (WoS), Scopus.}\label{tab:sok-unix-lineage}\\
 \toprule
-Title & Year & Provider & Reason \\
+Title & Year & Database & Reason \\
 \midrule
 \endfirsthead
 \multicolumn{4}{@{}l}{\emph{\tablename~\thetable{} (cont.)}}\\
 \toprule
-Title & Year & Provider & Reason \\
+Title & Year & Database & Reason \\
 \midrule
 \endhead
 \midrule \multicolumn{4}{r@{}}{\emph{continued on next page}}\\
 \endfoot
 \bottomrule
 \endlastfoot
+13 SOURCE CODE ISN'T & 2021 & IEEE & \emph{cited}: Loose talk of descent (0.55) \\
 A repository of Unix history and evolution & 2016 & OA, WoS, Scopus & \emph{cited}: BSD lineage from Unix (0.75) \\
 A Repository with 44 Years of Unix Evolution & 2015 & OA, WoS, Scopus, IEEE & \emph{cited}: BSD lineage from Unix (0.80) \\
 Adapting Linux for Mobile Platforms: An Empirical Study of Android & 2012 & WoS, OA, Scopus & \emph{cited}: Android and the Linux kernel (0.80) \\
@@ -54,7 +64,7 @@ Trend analysis and Classification of Linux distributions & 2017 & OA & \emph{cit
 Unix and POSIX in a Few Words & 2021 & OA & \emph{cited}: Unix-like defined (0.60) \\
 UNIX License Makes Linux the Last Major Piece of the Puzzle & 2013 & OA & \emph{cited}: Linux origin and status (0.85) \\
 35 Years of Linux: The Open Source Engine of Global Infrastructure and Innovation & 2026 & OA & supports the claim (0.50) \\
-\scholarnonlatin{図解で明解}Mac OS X\scholarnonlatin{のしくみ} & 2003 & OA & supports the claim (0.50) \\
+\scholarnonlatin{図解で明解}\scholarnonlatinsep{}Mac OS X\scholarnonlatinsep{}\scholarnonlatin{のしくみ} & 2003 & OA & supports the claim (0.50) \\
 Advanced synchronization in Mac OS X: Extending Unix to SMP and real-time & 2002 & WoS, OA, Scopus & supports the claim (0.80) \\
 An Investigation of Patch Porting Practices of the Linux Kernel Ecosystem & 2024 & OA, WoS, Scopus & supports the claim (0.55) \\
 Analysis of Android Kernel & 2009 & OA & supports the claim (0.60) \\
@@ -97,7 +107,6 @@ THE LINUX OPERATING SYSTEM: AN INTRODUCTION & 1995 & OA & supports the claim (0.
 The LiteOS Operating System: Towards Unix-Like Abstractions for Wireless Sensor Networks & 2008 & IEEE & supports the claim (0.50) \\
 Unix for Mac OS X & 2002 & OA & supports the claim (0.60) \\
 UNIX Forensic Analysis & 2010 & OA, Scopus & supports the claim (0.60) \\
-13 SOURCE CODE ISN'T & 2021 & IEEE & qualifies or contradicts the claim (0.55) \\
 Absolute freebsd, 2nd edition & 2007 & OA & qualifies or contradicts the claim (0.50) \\
 The Open Source Alternative: Understanding Risks and Leveraging Opportunities & 2008 & OA & qualifies or contradicts the claim (0.45) \\
 \end{longtable}
