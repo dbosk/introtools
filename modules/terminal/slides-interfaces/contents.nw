@@ -1579,37 +1579,6 @@ att använda paket från npm innehåller ungefär två av fem accepterade svar
 på Stack Overflow ett kommando att köra\autocite{Islam2022Npm}.
 \end{onlyin}
 
-\begin{frame}[fragile]
-  \frametitle{\ensv{Where you will meet a command line}%
-    {Där du kommer att möta en kommandorad}} % sync english=7e2f61 swedish=cb23b7
-\begin{onlyin}{english} % sync english=15cbb5 swedish=87b6af
-\begin{itemize}
-  \item On remote servers, such as KTH's [[student-shell]], which you
-    reach with [[ssh]].
-  \item On high-performance computers: they run Linux, and a command
-    line over SSH is the usual way in, though not the only
-    one\mode<article>{\autocite{Top500OSFamily2026,Lafayette2022SSH,%
-      NSCGettingStarted2026}}.
-  \item When you process research data, which guides advise doing with
-    scripts rather than by
-    hand\mode<article>{\autocite{Sandve2013Ten,Wilson2017Good}}.
-\end{itemize}
-\end{onlyin}
-\begin{onlyin}{swedish}
-\begin{itemize}
-  \item På fjärrservrar, som KTH:s [[student-shell]], som du når med
-    [[ssh]].
-  \item På högpresterande datorer: de kör Linux, och en kommandorad över
-    SSH är den vanliga vägen in, men inte den
-    enda\mode<article>{\autocite{Top500OSFamily2026,Lafayette2022SSH,%
-      NSCGettingStarted2026}}.
-  \item När du bearbetar forskningsdata, vilket guider råder dig att göra
-    med skript i stället för för
-    hand\mode<article>{\autocite{Sandve2013Ten,Wilson2017Good}}.
-\end{itemize}
-\end{onlyin}
-\end{frame}
-
 \mode<all>
 \section{\ensv{Summary}{Sammanfattning}} % sync english=8e76a9 swedish=c40567
 \mode*
@@ -1650,5 +1619,37 @@ a program, through functions and data.
 ett program, genom funktioner och data.
 \end{onlyin}
     \end{description}
+  \end{summary}
+\end{frame}
+
+\begin{frame}[fragile]
+  \begin{summary}
+\begin{onlyin}{english} % sync english=923b03 swedish=30c9d8
+You will meet a command line:
+\begin{itemize}
+  \item on remote servers, such as KTH's [[student-shell]], which you
+    reach with [[ssh]];
+  \item on high-performance computers, which run Linux and are usually,
+    though not only, reached over
+    SSH\notesonlycite{Top500OSFamily2026,Lafayette2022SSH,%
+      NSCGettingStarted2026};
+  \item when you process research data, which guides advise doing with
+    scripts rather than by hand\notesonlycite{Sandve2013Ten,Wilson2017Good}.
+\end{itemize}
+\end{onlyin}
+\begin{onlyin}{swedish}
+Du kommer att möta en kommandorad:
+\begin{itemize}
+  \item på fjärrservrar, som KTH:s [[student-shell]], som du når med
+    [[ssh]];
+  \item på högpresterande datorer, som kör Linux och vanligen, men inte
+    bara, nås över
+    SSH\notesonlycite{Top500OSFamily2026,Lafayette2022SSH,%
+      NSCGettingStarted2026};
+  \item när du bearbetar forskningsdata, vilket guider råder dig att göra
+    med skript i stället för för
+    hand\notesonlycite{Sandve2013Ten,Wilson2017Good}.
+\end{itemize}
+\end{onlyin}
   \end{summary}
 \end{frame}

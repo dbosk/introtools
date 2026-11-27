@@ -25,6 +25,15 @@
 % must still show where and when they were read (Appendix A.2 says their
 % footnotes do), so the type option turns it back on for them.
 \ExecuteBibliographyOptions[inreference]{url=true}
+% \notesonlycite: a citation that prints in the notes only.  A slide that
+% states a backed claim leaves the citation to the notes, where the full
+% references fit; unlike \mode<article>{...}, it ends no paragraph, so a
+% full stop after it stays on its line.
+\makeatletter
+\@ifclassloaded{beamer}
+  {\newcommand{\notesonlycite}[2][]{}}
+  {\newcommand{\notesonlycite}{\autocite}}
+\makeatother
 % The web pages the appendices cite have long URLs; let biblatex break
 % them between letters rather than run them into the margin.
 \setcounter{biburllcpenalty}{7000}
