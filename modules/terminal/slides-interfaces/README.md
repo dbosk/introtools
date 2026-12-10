@@ -37,14 +37,19 @@ later):
   3240 files in `tmp-reports/`, `echo -n`); *Scripts* should take this
   version when it is converted, so that its counts match (368 summer
   reports of 2005--2008).
-- `litteratursokning/` holds the exports of the three claim searches,
+- `litteratursokning/` holds the exports of the four claim searches,
   copied in as exported, never hand-edited:
   - `cli-efficiency-full.tex` and `-full-sv.tex`, the hit lists of
     Appendix B, and `cli-efficiency.csv`, every record of the session
     `cli-efficiency` with its decision (abstract column dropped for size);
   - `hpc-cli-full.tex`, `-full-sv.tex` (Appendix C) and `hpc-cli.csv`;
   - `unix-lineage-full.tex`, `-full-sv.tex` (Appendix D) and
-    `unix-lineage.csv`.
+    `unix-lineage.csv`;
+  - `help-answers-terminal-full.tex`, `-full-sv.tex` (Appendix E) and
+    `help-answers-terminal.csv`.  Appendix E's table has a caption so
+    long (scholar lists the agreement of every pair of named screeners)
+    that the appendix switches off the caption package's single-line
+    check for it.
   The tables come from `scholar sessions export <session> -f table
   --bearing-only --lang en|sv --cited-from ltnotes.bib`; each appendix's
   author's note (a `%` block above its `\input`) gives the full command.

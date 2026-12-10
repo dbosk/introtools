@@ -1556,7 +1556,7 @@ på Linuxkärnan, men resten av systemet är inte som på en Linuxdator, så
 du kan inte räkna med samma kommandorad där.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=931ad8 swedish=644055
+\begin{onlyin}{english} % sync english=930df9 swedish=1a6d35
 You will meet the terminal on your own computer too, whenever you
 program.  If you run a Python program in the editor VS Code, the editor
 runs it in its integrated terminal\autocite{VSCodeTerminalBasics}: the
@@ -1569,7 +1569,14 @@ collections of conversations with AI assistants, 16 and 23 per cent of
 the code blocks were shell commands or
 scripts\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, and for questions
 about npm packages, about two in five accepted answers on Stack Overflow
-contain one\autocite{Islam2022Npm}.
+contain one\autocite{Islam2022Npm}.\footnote{The scientific basis is in
+\cref{app:help-answers}: it asks how common commands to type in a
+terminal are in the answers that programmers get, and finds shell code
+at 16 to 23 per cent of the code in AI assistants' answers and install
+commands in about a quarter of the conversations about libraries; on
+Stack Overflow it finds a measure only for questions about packages, and
+for package-manager problems the answers more often give links.  No
+study measures it for novices.}
 \end{onlyin}
 \begin{onlyin}{swedish}
 Du möter terminalen på din egen dator också, så snart du programmerar.
@@ -1584,7 +1591,14 @@ terminal: i två stora samlingar av samtal med AI-assistenter var 16 och
 23 procent av kodblocken skalkommandon eller
 skalskript\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, och på frågor om
 paket från npm innehåller ungefär två av fem accepterade svar på Stack
-Overflow ett sådant kommando\autocite{Islam2022Npm}.
+Overflow ett sådant kommando\autocite{Islam2022Npm}.\footnote{Det
+vetenskapliga underlaget finns i \cref{app:help-answers}: den frågar hur
+vanliga kommandon att skriva i en terminal är i de svar som programmerare
+får, och finner skalkod i 16 till 23 procent av koden i AI-assistenters
+svar och installationskommandon i ungefär en fjärdedel av samtalen om
+bibliotek; på Stack Overflow finner den ett mått bara för frågor om
+paket, och för problem med pakethanterare ger svaren oftare länkar.
+Ingen studie mäter det för nybörjare.}
 \end{onlyin}
 
 \mode<all>

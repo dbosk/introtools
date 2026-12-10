@@ -289,22 +289,22 @@ den sökningen lämnade ogjort, och vad som skulle behöva studeras för ett
 säkrare svar.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=75c567 swedish=321a19
-\Cref{tab:three-claims} gives the three questions of these appendices
+\begin{onlyin}{english} % sync english=469022 swedish=151c3a
+\Cref{tab:three-claims} gives the four questions of these appendices
 with their answers, each at the strength its appendix supports.
 \end{onlyin}
 \begin{onlyin}{swedish}
-\Cref{tab:three-claims} ger bilagornas tre frågor med deras svar, vart
+\Cref{tab:three-claims} ger bilagornas fyra frågor med deras svar, vart
 och ett med den styrka som dess bilaga bär.
 \end{onlyin}
 
 \begin{table}[tbp]
-  \begin{sidecaption}{\ensv{The three questions of the appendices, where
+  \begin{sidecaption}{\ensv{The four questions of the appendices, where
     each is answered and what the answer is, at the strength the appendix
     supports.  The main text states each claim no stronger than this.}%
-    {Bilagornas tre frågor, var vart och ett besvaras och vad svaret är,
+    {Bilagornas fyra frågor, var vart och ett besvaras och vad svaret är,
     med den styrka som bilagan bär.  Huvudtexten anger inget påstående
-    starkare än så.}}[tab:three-claims] % sync english=c57a6f swedish=ff3bfc
+    starkare än så.}}[tab:three-claims] % sync english=da47b7 swedish=9c5e7d
     \footnotesize
     \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X
         l>{\raggedright\arraybackslash}X@{}}
@@ -346,6 +346,21 @@ och ett med den styrka som dess bilaga bär.
         Linux imitates it; Android is built on the Linux kernel.}%
         {BSD-systemen, och macOS genom dem, härstammar från Unix; Linux
         efterliknar det; Android är byggt på Linuxkärnan.} \\ % sync english=42475c swedish=18a7c3
+      \addlinespace
+      \ensv{How common are commands to type in a terminal in the answers
+        that programmers get?}%
+        {Hur vanliga är kommandon att skriva i en terminal i de svar som
+        programmerare får?} % sync english=e43764 swedish=8ada26
+        & \cref{app:help-answers} &
+        \ensv{Common in AI assistants' code: shell is 16 to 23\,\% of the
+        code blocks in two collections, and a quarter of conversations
+        about libraries recommend an install command.  On Stack Overflow
+        measured only for package questions; not measured for novices.}%
+        {Vanliga i AI-assistenters kod: skal är 16 till 23 procent av
+        kodblocken i två samlingar, och en fjärdedel av samtalen om
+        bibliotek rekommenderar ett installationskommando.  På Stack
+        Overflow uppmätt bara för frågor om paket; inte uppmätt för
+        nybörjare.} \\ % sync english=e0610d swedish=5c6ce0
       \bottomrule
     \end{tabularx}
   \end{sidecaption}
@@ -4783,3 +4798,955 @@ som relevanta för påståendet.
 \begin{onlyin}{swedish}
 \input{litteratursokning/unix-lineage-full-sv}
 \end{onlyin}
+
+\chapter[\ensv{How common are commands to type in a terminal in the answers
+  that programmers get?}%
+  {Hur vanliga är kommandon att skriva i en terminal i de svar som
+  programmerare får?}]% % sync english=e43764 swedish=8ada26
+  [\ensv{Commands in the answers programmers get}%
+  {Kommandon i svaren som programmerare får}]% % sync english=12b6d3 swedish=6c1155
+  {\ensv{How common are commands to type in a terminal in the answers
+  that programmers get?}%
+  {Hur vanliga är kommandon att skriva i en terminal i de svar som
+  programmerare får?}} % sync english=e43764 swedish=8ada26
+\label{app:help-answers}
+
+\chapterprecis{\ensv{The author has not yet reviewed the results in this
+  appendix in full.}%
+  {Författaren har ännu inte granskat resultaten i den här bilagan i sin
+  helhet.}} % sync english=21ea16 swedish=60ed7a
+
+\begin{onlyin}{english} % sync english=9771ff swedish=a58521
+In \cref{sec:where-cli} we say that you meet the terminal on your own
+computer too: when you look for help with a programming task, on Stack
+Overflow or from an AI assistant, many answers contain commands to type
+in a terminal.
+The sentence makes an empirical claim about the answers that
+programmers get.
+\begin{quote}
+  Among the answers to programming questions, on question-and-answer
+  sites such as Stack Overflow and from AI assistants such as ChatGPT, a
+  considerable share contain commands to type in a terminal.
+\end{quote}
+\enquote{Many} is not \enquote{most}: the claim holds if such answers
+are common enough that a student who seeks help will meet them, and it
+fails if they are rare.
+The question of this chapter is therefore: \emph{how common are commands
+to type in a terminal in the answers that programmers get, on
+question-and-answer sites and from AI assistants?}
+We describe the search and the screening in
+\cref{sec:help-answers-method}, report what the sources measured in
+\cref{sec:help-answers-results}, discuss the limits in
+\cref{sec:help-answers-discussion}, answer the question in
+\cref{sec:help-answers-conclusion} and list what remains to be done in
+\cref{sec:help-answers-further}.
+The records that bear on the claim are listed at the end, in
+\cref{sec:help-answers-hits}.
+\end{onlyin}
+\begin{onlyin}{swedish}
+I \cref{sec:where-cli} säger vi att du möter terminalen på din egen dator
+också: när du söker hjälp med en programmeringsuppgift, på Stack Overflow
+eller hos en AI-assistent, innehåller många svar kommandon som du ska
+skriva i en terminal.
+Meningen gör ett empiriskt påstående om de svar som programmerare får.
+\begin{quote}
+  Bland svaren på programmeringsfrågor, på frågesajter som Stack
+  Overflow och från AI-assistenter som ChatGPT, innehåller en betydande
+  andel kommandon som ska skrivas i en terminal.
+\end{quote}
+\enquote{Många} är inte \enquote{de flesta}: påståendet håller om sådana
+svar är så vanliga att en student som söker hjälp möter dem, och det
+faller om de är sällsynta.
+Frågan i det här kapitlet är därför: \emph{hur vanliga är kommandon att
+skriva i en terminal i de svar som programmerare får, på frågesajter och
+från AI-assistenter?}
+Vi beskriver sökningen och gallringen i \cref{sec:help-answers-method},
+redovisar vad källorna mätte i \cref{sec:help-answers-results},
+diskuterar gränserna i \cref{sec:help-answers-discussion}, besvarar
+frågan i \cref{sec:help-answers-conclusion} och listar vad som återstår i
+\cref{sec:help-answers-further}.
+De poster som rör påståendet listas sist, i
+\cref{sec:help-answers-hits}.
+\end{onlyin}
+
+\section{\ensv{Method}{Metod}} % sync english=52a0f9 swedish=f41b92
+\label{sec:help-answers-method}
+
+\begin{onlyin}{english} % sync english=46d2fb swedish=920a55
+An AI agent, a language model (Claude Opus) working for the author,
+carried out the search, organized the screening, read the records that
+bear on the claim and wrote every decision; where this appendix says
+\emph{we}, it is that agent's work, which the author has not yet
+reviewed.
+\end{onlyin}
+\begin{onlyin}{swedish}
+En AI-agent, en språkmodell (Claude Opus) som arbetade åt författaren,
+gjorde sökningen, organiserade gallringen, läste de poster som rör
+påståendet och registrerade varje beslut; där bilagan säger \emph{vi} är
+det agentens arbete, som författaren ännu inte har granskat.
+\end{onlyin}
+
+\paragraph{\ensv{Literature search.}{Litteratursökning.}} % sync english=e81424 swedish=5ed9eb
+\begin{onlyin}{english} % sync english=011931 swedish=005497
+We searched with the tool \texttt{scholar} in five databases: OpenAlex
+(OA; not open access), arXiv, Semantic Scholar (S2), Web of Science (WoS)
+and Scopus.
+DBLP answers automated clients with a page that stops them, and IEEE
+Xplore was not among the databases of this search, so neither was
+searched.
+OpenAlex was searched on title and abstract, as Web of Science and
+Scopus are; arXiv searches its own default fields.
+We built the queries from the concepts of the claim, each in several
+wordings, and ran every query with the same keywords in every database:
+eleven support queries (S1 to S11) and five counter queries (C1 to C5),
+listed with their hits in \cref{tab:help-answers-queries}.
+The counter queries look for what would refute or narrow the claim:
+answers that are mostly code in other languages, prose, links or
+graphical instructions, and words such as \emph{rare}, \emph{minority} or
+\emph{proportion}.
+Three of them (C1, C4, C5) thereby require words of a finding, as
+\cref{app:checking} suggests for a counter-search; since such words also
+hide studies that report a finding in other words, the plain queries S1,
+S8 and S9, which require only the subject, cover the same ground.
+No search had an upper limit.
+
+The searches were first run on 20 November 2026.
+To screen in tiers (below), we need each record's place in a database's
+answer ordered by relevance, which the tool did not yet record then.
+We therefore ran the sixteen queries again without a limit on
+10 December 2026 in OpenAlex, arXiv, Web of Science and Scopus, through
+the university's network (Scopus gives abstracts only there).
+The 64 cells of those four databases in \cref{tab:help-answers-queries}
+are that day's searches with that day's counts, which differ little from
+those of 20 November (OpenAlex S3, the largest, from 901 to 954); the
+Semantic Scholar cells are those of 20 November, because its bulk search,
+which answers Boolean queries, returns no order by relevance.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Vi sökte med verktyget \texttt{scholar} i fem databaser: OpenAlex (OA;
+inte \foreignlanguage{english}{open access}), arXiv, Semantic Scholar
+(S2), Web of Science (WoS) och Scopus.
+DBLP svarar automatiska klienter med en sida som stoppar dem, och IEEE
+Xplore hörde inte till sökningens databaser, så ingen av dem genomsöktes.
+OpenAlex söktes på titel och sammanfattning, som Web of Science och
+Scopus; arXiv söker i sina egna standardfält.
+Vi byggde frågorna av påståendets begrepp, vart och ett i flera
+formuleringar, och körde varje fråga med samma nyckelord i varje
+databas: elva stödfrågor (S1 till S11) och fem motfrågor (M1 till M5),
+som listas med sina träffar i \cref{tab:help-answers-queries}.
+Motfrågorna letar efter det som skulle motsäga eller begränsa
+påståendet: svar som mest är kod i andra språk, prosa, länkar eller
+grafiska instruktioner, och ord som \foreignlanguage{english}{rare},
+\foreignlanguage{english}{minority} eller
+\foreignlanguage{english}{proportion}.
+Tre av dem (M1, M4, M5) kräver därmed ord för ett resultat, som
+\cref{app:checking} föreslår för en motsökning; eftersom sådana ord också
+döljer studier som anger ett resultat med andra ord, täcker de enkla
+frågorna S1, S8 och S9, som bara kräver ämnet, samma område.
+Ingen sökning hade någon övre gräns.
+
+Sökningarna kördes först den 20 november 2026.
+För att gallra i nivåer (nedan) behöver vi varje posts plats i en
+databas svar ordnat efter relevans, vilket verktyget då ännu inte
+registrerade.
+Vi körde därför de sexton frågorna igen utan gräns den 10 december 2026
+i OpenAlex, arXiv, Web of Science och Scopus, genom universitetets
+nätverk (Scopus ger sammanfattningar bara där).
+De 64 cellerna för de fyra databaserna i \cref{tab:help-answers-queries}
+är den dagens sökningar med den dagens antal, som skiljer sig lite från
+dem den 20 november (OpenAlex S3, den största, från 901 till 954);
+cellerna för Semantic Scholar är dem från den 20 november, eftersom dess
+masssökning, som besvarar booleska frågor, inte ger någon ordning efter
+relevans.
+\end{onlyin}
+
+\begin{table}[tbp]
+  % Author's note (verification and reproduction): see the block above
+  % the hit-list \input at the end of the chapter.
+  \begin{sidecaption}{\ensv{Queries and number of hits per database, tool
+    \texttt{scholar}.
+    S = support query, C = counter query, R = repair query after the
+    search by meaning.
+    Databases: OpenAlex (OA; not open access), arXiv, Semantic Scholar
+    (S2), Web of Science (WoS), Scopus.
+    The searches have no upper limit: the numbers are all hits.
+    OA, arXiv, WoS and Scopus were searched on 10 December 2026, S2 on
+    20 November 2026 (S1 to S11, C1 to C5) and on 10 December (R1, R2).
+    S2 stopped up to ten records short of its own estimate for S3, S7,
+    S11, R1 and R2, and Scopus at 364 of 375 for S3.}%
+    {Frågor och antal träffar per databas, verktyget \texttt{scholar}.
+    S = stödfråga, M = motfråga, R = reparerande fråga efter sökningen
+    efter betydelse.
+    Databaser: OpenAlex (OA; inte \foreignlanguage{english}{open
+    access}), arXiv, Semantic Scholar (S2), Web of Science (WoS), Scopus.
+    Sökningarna har ingen övre gräns: talen är alla träffar.
+    OA, arXiv, WoS och Scopus genomsöktes den 10 december 2026, S2 den
+    20 november 2026 (S1 till S11, M1 till M5) och den 10 december (R1,
+    R2).
+    S2 stannade upp till tio poster före sin egen uppskattning för S3,
+    S7, S11, R1 och R2, och Scopus vid 364 av 375 för S3.}% % sync english=72d579 swedish=a8591c
+  }[tab:help-answers-queries]
+    \centering\footnotesize
+    \begin{tabular}{@{}lp{0.46\linewidth}rrrrr@{}}
+      \toprule
+      & \ensv{Query concept}{Frågans begrepp} & OA & arXiv & S2 & WoS % sync english=beb164 swedish=80790f
+      & Scopus \\
+      \midrule
+      S1 & \ensv{Stack Overflow with shell, Bash, command line,
+           terminal}{Stack Overflow med shell, Bash, command line,
+           terminal} & 32 & 4 & 20 & 9 & 18 \\ % sync english=2ff4cc swedish=704ce9
+      S2 & \ensv{Stack Overflow or an AI assistant with install, package
+           manager, pip, npm, apt-get, command-line tool; answer or
+           command}{Stack Overflow eller en AI-assistent med install,
+           package manager, pip, npm, apt-get, command-line tool; answer
+           eller command} & 503 & 63 & 111 & 32 & 34 \\ % sync english=10308c swedish=63adab
+      S3 & \ensv{AI assistant with conversations or chat logs of
+           developers or students; topics, taxonomy, content,
+           commands}{AI-assistent med conversations eller chat logs från
+           utvecklare eller studenter; topics, taxonomy, content,
+           commands} & 954 & 474 & 482 & 211 & 364 \\ % sync english=51c72f swedish=47d699
+      S4 & \ensv{Stack Overflow with code snippets or blocks and
+           programming language}{Stack Overflow med code snippets eller
+           blocks och programming language} & 42 & 24 & 38 & 24 & 67 \\ % sync english=a7bd5e swedish=0cc625
+      S5 & \ensv{AI assistant with code snippets or blocks, developers,
+           conversations or answers}{AI-assistent med code snippets
+           eller blocks, developers, conversations eller answers} % sync english=8c2e05 swedish=198544
+           & 125 & 39 & 74 & 41 & 56 \\
+      S6 & \ensv{Novices or students with an AI assistant or Stack
+           Overflow and shell, command line, terminal}{Novices eller
+           students med en AI-assistent eller Stack Overflow och shell,
+           command line, terminal} & 106 & 21 & 42 & 6 & 26 \\ % sync english=9f441e swedish=070bea
+      S7 & \ensv{Stack Exchange, Ask Ubuntu, Super User, Unix \& Linux,
+           Server Fault, forums with shell or command line}{Stack
+           Exchange, Ask Ubuntu, Super User, Unix \& Linux, Server
+           Fault, forum med shell eller command line} & 320 & 5 & 161 & % sync english=d3d2ec swedish=21a07c
+           18 & 57 \\
+      S8 & \ensv{AI assistant with shell, command line, terminal; answers,
+           questions, help}{AI-assistent med shell, command line,
+           terminal; answers, questions, help} & 613 & 233 & 210 & 56 & % sync english=36ebc1 swedish=a75ae6
+           97 \\
+      S9 & \ensv{AI assistant with Stack Overflow; answers or
+           questions}{AI-assistent med Stack Overflow; answers eller
+           questions} & 164 & 55 & 109 & 68 & 88 \\ % sync english=e628ea swedish=9d96a0
+      S10 & \ensv{Shell or command line with natural language, commands,
+           datasets}{Shell eller command line med natural language,
+           commands, datasets} & 95 & 23 & 59 & 25 & 51 \\ % sync english=00e1f3 swedish=5c4289
+      S11 & \ensv{Stack Overflow with code snippets, fragments, examples
+           in answers or posts}{Stack Overflow med code snippets,
+           fragments, examples i answers eller posts} & 227 & 71 & 199 & % sync english=9748a5 swedish=fac415
+           134 & 154 \\
+      \midrule
+      \ensv{C1}{M1} & \ensv{As S2 with shell, and rare, minority, few, % sync english=ab861d swedish=2d214c
+           proportion, prevalence, GUI}{Som S2 med shell, och rare,
+           minority, few, proportion, prevalence, GUI} & 142 & 31 & 48 % sync english=7f71a2 swedish=2a68f8
+           & 11 & 19 \\
+      \ensv{C2}{M2} & \ensv{As S5 with shell, Python, Java, JavaScript, % sync english=9685eb swedish=0892a1
+           programming languages}{Som S5 med shell, Python, Java,
+           JavaScript, programming languages} & 56 & 17 & 30 & 17 & 30 % sync english=f3c831 swedish=5192b9
+           \\
+      \ensv{C3}{M3} & \ensv{Stack Overflow or an AI assistant with shell % sync english=8a214c swedish=67629a
+           and GUI, screenshots, step-by-step instructions}{Stack Overflow
+           eller en AI-assistent med shell och GUI, screenshots,
+           step-by-step instructions} & 307 & 123 & 97 & 29 & 55 \\ % sync english=072d91 swedish=5b3447
+      \ensv{C4}{M4} & \ensv{AI assistant with Stack Overflow answers; % sync english=08d162 swedish=449a90
+           code, non-code, text; content, proportion, answer
+           types}{AI-assistent med svar på Stack Overflow; code, non-code,
+           text; content, proportion, answer types} & 19 & 5 & 11 & 10 & % sync english=9b9455 swedish=e590d7
+           12 \\
+      \ensv{C5}{M5} & \ensv{Stack Overflow snippets or answers with shell % sync english=1d9668 swedish=25efb2
+           or programming languages; distribution, share, rare, most
+           common}{Stack Overflow snippets eller answers med shell eller
+           programming languages; distribution, share, rare, most
+           common} & 21 & 9 & 17 & 13 & 16 \\ % sync english=7cf9d2 swedish=3794ad
+      \midrule
+      R1 & \ensv{Stack Overflow answers with presentation, structure,
+           categories, taxonomy, solution snippets}{Svar på Stack
+           Overflow med presentation, structure, categories, taxonomy,
+           solution snippets} & 421 & 86 & 344 & 274 & 159 \\ % sync english=fde4c9 swedish=c4d8ae
+      R2 & \ensv{AI assistant with developer--ChatGPT, DevGPT, DevChat,
+           shared conversations, ChatGPT-generated code}{AI-assistent med
+           developer--ChatGPT, DevGPT, DevChat, shared conversations,
+           ChatGPT-generated code} & 107 & 44 & 74 & 40 & 58 \\ % sync english=61cfce swedish=f59442
+      \bottomrule
+    \end{tabular}
+  \end{sidecaption}
+\end{table}
+
+\paragraph{\ensv{The search by meaning, and the studies the queries had to
+  return.}{Sökningen efter betydelse, och studierna som frågorna måste
+  ge.}} % sync english=cdef5d swedish=947de0
+\begin{onlyin}{english} % sync english=bce3ca swedish=dc1f4e
+After the keyword search we asked a search by meaning, OpenAlex's
+semantic search, five questions in plain language, two of them phrased
+as the counter-claim, and looked up each of the 250 works it returned in
+our records.
+Fifty-nine were in the session.
+Among those that were not, a study that classifies how solution
+snippets are presented in Stack Overflow answers and a study of
+developers' conversations with ChatGPT on GitHub belonged to two
+concepts that the first wordings had missed, so we added the repair
+queries R1 and R2 by concept, on all five databases, on 10 December.
+Before relying on the search we named four studies that we knew to bear
+on the claim: the DevGPT paper\autocite{Xiao2024DevGPT}, the CodeChat
+paper\autocite{Zhong2025CodeChat}, the study of npm answers on Stack
+Overflow\autocite{Islam2022Npm} and a study of the languages in
+developers' conversations with ChatGPT\autocite{Aguiar2024MultiLanguage}.
+All four came back: DevGPT from S5 and R2 in all five databases,
+CodeChat from S3, S5 and C2, the npm study from S2 in all five, and the
+fourth from S5, C2 and R2.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Efter nyckelordssökningen ställde vi fem frågor på vanligt språk till en
+sökning efter betydelse, OpenAlex semantiska sökning, två av dem
+formulerade som motpåståendet, och slog upp vart och ett av de 250 verk
+som den gav i våra poster.
+Av dem fanns 59 i sessionen.
+Bland dem som inte fanns hörde en studie som klassar hur lösningssnuttar
+presenteras i svar på Stack Overflow och en studie av utvecklares samtal
+med ChatGPT på GitHub till två begrepp som de första formuleringarna
+hade missat, så vi lade till de reparerande frågorna R1 och R2 efter
+begrepp, i alla fem databaserna, den 10 december.
+Innan vi litade på sökningen namngav vi fyra studier som vi visste rör
+påståendet: artikeln om DevGPT\autocite{Xiao2024DevGPT}, artikeln om
+CodeChat\autocite{Zhong2025CodeChat}, studien av svar om npm på Stack
+Overflow\autocite{Islam2022Npm} och en studie av språken i utvecklares
+samtal med ChatGPT\autocite{Aguiar2024MultiLanguage}.
+Alla fyra kom tillbaka: DevGPT från S5 och R2 i alla fem databaserna,
+CodeChat från S3, S5 och M2, npm-studien från S2 i alla fem, och den
+fjärde från S5, M2 och R2.
+\end{onlyin}
+
+\paragraph{\ensv{Screening in tiers.}{Gallring i nivåer.}} % sync english=addfeb swedish=c858ab
+\begin{onlyin}{english} % sync english=e9faff swedish=8cab4c
+The searches returned 10,086 hits, 5,268 distinct records, which
+\texttt{scholar} counts as 4,826 works once it has folded copies of one
+work.
+We did not screen them all.
+The first tier, which was screened, is every record at a place of at most
+100 in a database's answer ordered by relevance: 2,210 records from the
+answers of OpenAlex, arXiv, Web of Science and Scopus.
+Every list of a counter query in Web of Science and Scopus has at most
+100 records, so those lists lie wholly in the tier.
+Records returned by three or more databases were not added to the tier,
+because the first hundred places were not thin.
+The tier included the 54 records of the search by meaning that were in
+it; the other five such records were read and decided by the
+coordinating agent.
+Before the screen we looked up the abstracts of the tier's 33 records
+without one, by DOI and title in OpenAlex, Crossref and Semantic Scholar
+and on the publishers' pages; 14 were found, and 19 records stayed
+without an abstract.
+The counter queries returned 722 records, 424 of them also returned by a
+support query.
+We screened all 230 of them that lie outside the first tier, a census
+rather than a sample, since a statement that nothing speaks against the
+claim rests on them.
+Of the 2,823 records that were then left, a seeded random sample of 60
+(seed 20261210) was screened as the tier was.
+The 2,763 other records were not screened.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Sökningarna gav 10\,086 träffar, 5\,268 olika poster, som
+\texttt{scholar} räknar som 4\,826 verk när kopior av samma verk har
+slagits ihop.
+Vi gallrade inte alla.
+Den första nivån, som gallrades, är varje post som har en plats på högst
+100 i en databas svar ordnat efter relevans: 2\,210 poster ur svaren från
+OpenAlex, arXiv, Web of Science och Scopus.
+Varje lista för en motfråga i Web of Science och Scopus har högst 100
+poster, så de listorna ligger helt i nivån.
+Poster som tre eller fler databaser gav lades inte till nivån, eftersom
+de hundra första platserna inte var tunna.
+Nivån innehöll de 54 poster från sökningen efter betydelse som fanns i
+den; de fem andra sådana posterna lästes och avgjordes av den samordnande
+agenten.
+Före gallringen sökte vi upp sammanfattningarna för nivåns 33 poster
+som saknade en, via DOI och titel i OpenAlex, Crossref och Semantic
+Scholar och på förlagens sidor; 14 hittades, och 19 poster förblev utan
+sammanfattning.
+Motfrågorna gav 722 poster, varav 424 också gavs av en stödfråga.
+Vi gallrade alla 230 av dem som ligger utanför den första nivån, en
+totalundersökning snarare än ett urval, eftersom ett påstående om att
+inget talar emot påståendet vilar på dem.
+Av de 2\,823 poster som då återstod gallrades ett slumpmässigt urval på
+60 med fröet 20261210 på samma sätt som nivån.
+De 2\,763 andra posterna gallrades inte.
+\end{onlyin}
+
+\paragraph{\ensv{Screening and exclusion criteria.}%
+  {Gallring och uteslutningskriterier.}} % sync english=c0d3d3 swedish=e2519b
+\begin{onlyin}{english} % sync english=cb7135 swedish=033728
+Screening subagents, language models (Claude Sonnet) that worked for the
+agent from a written brief and the session's written research question,
+read the title and abstract of each record, at most 100 records each and
+four at a time: 27 of them for the first tier, the census and the
+sample, and two more that screened single rows again.
+For each record they gave a verdict, one of four categories (supports the
+claim, qualifies it, adjacent subtopic, or off-topic false hit), for an
+excluded record one of the criteria below, a confidence and a reason that
+quotes the abstract.
+A study whose abstract shows that it describes the content or the code
+languages of real answers, but does not give the share of commands, was
+kept with the note \emph{full text needed} rather than excluded for the
+abstract's silence.
+The tool checked each screener's file against its sheet before anything
+was written: every record answered once and in order, every quotation
+in the record's own title or abstract, no reason shared by many records,
+and no single confidence throughout.
+Nine quotations that were paraphrases lost their quotation marks, and
+three rows whose quotation was not in the record were screened again by
+a fresh screener.
+The coordinating agent then read every record that a screener kept or
+judged to bear on the claim, 13 in all, and the one named study that a
+screener had excluded, with the full text where it could be had, and
+decided them again where the full text settled what the abstract left
+open.
+A record is excluded if it is one of the following.
+\begin{description}
+  \item[No frequency] It concerns answers on question-and-answer sites
+    or from AI assistants, shell questions or the code in answers, but
+    reports no share or count of commands in answers (817 records).
+  \item[No data] It is an opinion, a tutorial, a tool or a demonstration
+    with no data of its own on what answers contain (182 records).
+  \item[Other sense] It uses the words in another sense (stack overflow
+    as a memory error, a terminal in electronics, a chatbot in
+    medicine) or belongs to another field (1,310 records).
+  \item[Dataset record] It is a dataset, a replication package, a
+    supplementary file or proceedings front matter, not an article (172
+    records, 13 of them also of another sense).
+  \item[No abstract] It has no abstract, and its title does not place it
+    in another field (28 records).
+\end{description}
+Every decision is the agents', and the author has not yet reviewed them.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Gallringsagenter, språkmodeller (Claude Sonnet) som arbetade åt agenten
+utifrån en skriven instruktion och sessionens skrivna forskningsfråga,
+läste titeln och sammanfattningen på varje post, högst 100 poster var och
+fyra åt gången: 27 sådana för den första nivån, totalundersökningen och
+urvalet, och två till som gallrade enstaka rader på nytt.
+För varje post gav de ett beslut, en av fyra kategorier (stöder
+påståendet, kvalificerar det, angränsande delämne eller felträff utanför
+ämnet), för en utesluten post ett av kriterierna nedan, en konfidens och
+ett skäl som citerar sammanfattningen.
+En studie vars sammanfattning visar att den beskriver innehållet i eller
+kodspråken i verkliga svar, men inte anger andelen kommandon, behölls med
+anteckningen \emph{fulltext behövs} i stället för att uteslutas för att
+sammanfattningen tiger.
+Verktyget kontrollerade varje gallringsagents fil mot dess lista innan
+något registrerades: varje post besvarad en gång och i ordning, varje
+citat i postens egen titel eller sammanfattning, inget skäl som delas av
+många poster och inte en enda konfidens rakt igenom.
+Nio citat som var omskrivningar miste sina citattecken, och tre rader
+vars citat inte fanns i posten gallrades om av en ny gallringsagent.
+Den samordnande agenten läste sedan varje post som en gallringsagent
+behöll eller bedömde rör påståendet, 13 sammanlagt, och den enda
+namngivna studie som en gallringsagent hade uteslutit, med fulltexten där
+den gick att få, och avgjorde dem på nytt där fulltexten avgjorde det som
+sammanfattningen lämnade öppet.
+En post utesluts om den är något av följande.
+\begin{description}
+  \item[Ingen frekvens] Den gäller svar på frågesajter eller från
+    AI-assistenter, frågor om skal eller koden i svar, men anger ingen
+    andel eller något antal kommandon i svar (817 poster).
+  \item[Inga data] Den är en åsikt, en handledning, ett verktyg eller en
+    demonstration utan egna data om vad svar innehåller (182 poster).
+  \item[Annan betydelse] Den använder orden i en annan betydelse
+    (\foreignlanguage{english}{stack overflow} som minnesfel, en terminal
+    i elektronik, en chattbot inom medicin) eller hör till ett annat
+    område (1\,310 poster).
+  \item[Datamängdspost] Den är en datamängd, ett replikationspaket, en
+    bilagefil eller en konferensvolyms titelsidor, inte en artikel (172
+    poster, varav 13 också med annan betydelse).
+  \item[Ingen sammanfattning] Den saknar sammanfattning, och dess titel
+    placerar den inte i ett annat område (28 poster).
+\end{description}
+Varje beslut är agenternas, och författaren har ännu inte granskat dem.
+\end{onlyin}
+
+\paragraph{\ensv{The second screen.}{Den andra gallringen.}} % sync english=6a7890 swedish=1164b3
+\begin{onlyin}{english} % sync english=caffd7 swedish=158b33
+To check the screening, a second screen, blind to the first verdicts,
+read 129 records with the same brief: every kept record (nine), and a
+stratified random sample of the excluded ones (seed 20261211): all 20
+excluded with a confidence below 0.7, 50 of the 499 between 0.7 and 0.9
+and 50 of the 1,977 at 0.9 or above.
+The two screens gave the same verdict for 125 of the 129 records
+(96.9\,\%; Cohen's kappa 0.73) and the same category for 106 of the 116
+that both placed in one (91.4\,\%; kappa 0.84).
+Three of the four differing verdicts were kept records that the second
+screen excluded from their abstracts; the full texts settled two of them
+for keeping (the DevGPT paper and the MSR version of the study of
+library versions), and the third, whose full text could not be had,
+stayed kept with \emph{full text needed}.
+The fourth was an excluded study of students' chats with a language
+model\autocite{Isa2026StudentLLM}, which the second screen kept with
+\emph{full text needed}; its abstract names three kinds of exchange,
+generating code, debugging and explaining, and no kind about commands,
+so it stayed excluded, and its full text, which was refused, is listed
+in \cref{sec:help-answers-further}.
+\end{onlyin}
+\begin{onlyin}{swedish}
+För att kontrollera gallringen läste en andra gallring, blind för de
+första besluten, 129 poster med samma instruktion: varje behållen post
+(nio), och ett stratifierat slumpmässigt urval av de uteslutna (frö
+20261211): alla 20 som uteslöts med en konfidens under 0,7, 50 av de 499
+mellan 0,7 och 0,9 och 50 av de 1\,977 på 0,9 eller mer.
+De två gallringarna gav samma beslut för 125 av de 129 posterna
+(96,9\,\%; Cohens kappa 0,73) och samma kategori för 106 av de 116 som
+båda placerade i en (91,4\,\%; kappa 0,84).
+Tre av de fyra avvikande besluten gällde behållna poster som den andra
+gallringen uteslöt utifrån sammanfattningen; fulltexterna avgjorde två av
+dem till förmån för att behålla dem (artikeln om DevGPT och MSR-versionen
+av studien om biblioteksversioner), och den tredje, vars fulltext inte
+gick att få, förblev behållen med \emph{fulltext behövs}.
+Den fjärde var en utesluten studie av studenters chattar med en
+språkmodell\autocite{Isa2026StudentLLM}, som den andra gallringen behöll
+med \emph{fulltext behövs}; dess sammanfattning nämner tre slags utbyten,
+att generera kod, att felsöka och att förklara, och inget slag som gäller
+kommandon, så den förblev utesluten, och dess fulltext, som nekades,
+listas i \cref{sec:help-answers-further}.
+\end{onlyin}
+
+\paragraph{\ensv{The screen it replaces.}{Gallringen som den ersätter.}} % sync english=e313ca swedish=cfdc4d
+\begin{onlyin}{english} % sync english=0c7d5b swedish=bc3e8e
+On 20 November 2026 a language model (Claude Sonnet 5.5) had classified
+the 4,242 records then in the session from their titles and abstracts:
+it kept 23, all as adjacent, and excluded 4,219 (3,431 as off-topic and
+788 as adjacent), and an agent later decided 17 of them again (11 kept,
+6 excluded).
+The three studies that the main text cited until now were among the
+records that the agent kept.
+On 27 November all its decisions were set back to pending, each kept in
+the record's history, so that the screening could be redone in tiers,
+and the screen described above replaces it.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Den 20 november 2026 hade en språkmodell (Claude Sonnet 5.5) klassat de
+4\,242 poster som då fanns i sessionen utifrån titlar och
+sammanfattningar: den behöll 23, alla som angränsande, och uteslöt 4\,219
+(3\,431 som utanför ämnet och 788 som angränsande), och en agent avgjorde
+senare 17 av dem på nytt (elva behållna, sex uteslutna).
+De tre studier som huvudtexten citerade hittills fanns bland de poster
+som agenten behöll.
+Den 27 november sattes alla dess beslut tillbaka till obeslutade, vart
+och ett bevarat i postens historik, så att gallringen kunde göras om i
+nivåer, och den gallring som beskrivs ovan ersätter den.
+\end{onlyin}
+
+\section{\ensv{Results}{Resultat}} % sync english=219c4a swedish=6e45f9
+\label{sec:help-answers-results}
+
+\begin{onlyin}{english} % sync english=4b3308 swedish=7ed8c9
+Of the 2,505 records screened, nine were kept, eight works.
+Seven of them support the claim and one qualifies it; two of the seven
+are kept only because their abstracts point to what the full text may
+show, and we could not read either.
+One more record that bears on the claim was excluded as a dataset record.
+Neither the census of the counter queries nor the sample of the rest
+held a record that bears on the claim: in the sample none of the 58
+records with an abstract did (95\,\% modified Wilson interval 0 to
+6.2\,\%\autocite{BrownCaiDasGupta2001}).
+\end{onlyin}
+\begin{onlyin}{swedish}
+Av de 2\,505 poster som gallrades behölls nio, åtta verk.
+Sju av dem stöder påståendet och ett kvalificerar det; två av de sju är
+behållna bara för att deras sammanfattningar pekar på vad fulltexten kan
+visa, och ingen av dem kunde vi läsa.
+Ytterligare en post som rör påståendet uteslöts som datamängdspost.
+Varken totalundersökningen av motfrågorna eller urvalet av resten
+innehöll någon post som rör påståendet: i urvalet gjorde ingen av de 58
+posterna med sammanfattning det (95-procentigt modifierat
+Wilsonintervall 0 till 6,2\,\%\autocite{BrownCaiDasGupta2001}).
+\end{onlyin}
+
+\paragraph{\ensv{AI assistants: shell code is 16 to 23 per cent of the
+  code.}{AI-assistenter: skalkod är 16 till 23 procent av koden.}} % sync english=49728c swedish=89e32b
+\begin{onlyin}{english} % sync english=53ea25 swedish=673c25
+Three studies count the languages of the code blocks in AI assistants'
+answers to developers' real requests.
+The DevGPT collection of conversations with ChatGPT that developers
+shared on GitHub and Hacker News holds
+\textcquote{Xiao2024DevGPT}{19,106 code snippets, with Python (6,084),
+JavaScript (4,802), and Bash (4,332) as the top three programming
+languages}, so Bash is 23\,\% of the code.
+A second study of the same collection counts Bash and the label
+\texttt{shell} apart, because \textcquote{Nachuma2025ChatGPT}{when
+ChatGPT responds to developers, it distinguishes between Bash and
+Shell}; in its figure Bash is 13.61\,\% and Shell 6.03\,\% of the
+12,031 snippets, together about one in five\autocite{Nachuma2025ChatGPT}.
+CodeChat, 1.7 million code snippets from real conversations with several
+language models collected by WildChat, finds that
+\textcquote{Zhong2025CodeChat}{\textins*{t}he most frequent are JSON
+(20\%), Python (20\%), and Bash (16\%), followed by JavaScript (7\%)}.
+A fourth study counts commands of one kind: in the DevGPT conversations
+about Java, JavaScript, TypeScript and Python code that uses external
+libraries, \textcquote{Raj2024LibraryVersions}{from 486 library-related
+conversations, 129 (26.5\%) have explicit mentions of installing new
+dependencies}, found by searching for commands such as
+\texttt{pip install} and \texttt{npm install}.
+A fifth study counts the languages of 18,862 code snippets in DevGPT
+conversations\autocite{Aguiar2024MultiLanguage}, but its abstract does
+not say whether shell code is among them, and we could not read its full
+text.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Tre studier räknar språken i kodblocken i AI-assistenters svar på
+utvecklares verkliga förfrågningar.
+Samlingen DevGPT av samtal med ChatGPT som utvecklare delade på GitHub och
+Hacker News innehåller
+\foreigntextcquote{english}{Xiao2024DevGPT}{19,106 code snippets, with
+Python (6,084), JavaScript (4,802), and Bash (4,332) as the top three
+programming languages}, så Bash är 23 procent av koden.
+En andra studie av samma samling räknar Bash och etiketten
+\texttt{shell} var för sig, eftersom
+\foreigntextcquote{english}{Nachuma2025ChatGPT}{when ChatGPT responds to
+developers, it distinguishes between Bash and Shell}; i dess figur är Bash
+13,61 procent och Shell 6,03 procent av de 12\,031 snuttarna, tillsammans
+ungefär en av fem\autocite{Nachuma2025ChatGPT}.
+CodeChat, 1,7 miljoner kodsnuttar ur verkliga samtal med flera
+språkmodeller insamlade av WildChat, finner att
+\foreigntextcquote{english}{Zhong2025CodeChat}{\textins*{t}he most
+frequent are JSON (20\%), Python (20\%), and Bash (16\%), followed by
+JavaScript (7\%)}.
+En fjärde studie räknar kommandon av ett slag: i de samtal i DevGPT om
+kod i Java, JavaScript, TypeScript och Python som använder externa
+bibliotek skriver studien att
+\foreigntextcquote{english}{Raj2024LibraryVersions}{from 486
+library-related conversations, 129 (26.5\%) have explicit mentions of
+installing new dependencies}, som hittades genom att söka efter
+kommandon som \texttt{pip install} och \texttt{npm install}.
+En femte studie räknar språken i 18\,862 kodsnuttar i samtal i
+DevGPT\autocite{Aguiar2024MultiLanguage}, men dess sammanfattning säger
+inte om skalkod finns bland dem, och dess fulltext kunde vi inte läsa.
+\end{onlyin}
+
+\paragraph{\ensv{Question-and-answer sites: measured only for package
+  managers.}{Frågesajter: uppmätt bara för pakethanterare.}} % sync english=d8c638 swedish=1677a4
+\begin{onlyin}{english} % sync english=dfbec5 swedish=8003ca
+For Stack Overflow we found no study that counts commands in answers in
+general.
+One study codes a random sample of 286 accepted answers to questions on
+using npm packages; in its figure an answer that
+\textcquote{Islam2022Npm}{explicitly mentions executing commands} is
+19.58\,\% of the answers when the command stands alone, and 24.12\,\% more
+when it comes with a usage example or step-by-step instructions, about
+44\,\% in all\autocite{Islam2022Npm}.
+A companion study by the same group qualifies this: in accepted answers
+to 1,131 questions on the package managers Maven, npm and NuGet,
+\textcquote{Islam2023PackageManagement}{external links (i.e., Maven:
+45.09\%, npm: 44.37\%, and NuGet: 42.86\%) are the most frequent
+attributes in the accepted answers}; its coding has no category for a
+command to type, and the category that holds commands together with logs
+and program output is in roughly 6 to 15\,\% of those answers, read off
+its figure\autocite{Islam2023PackageManagement}.
+A recent study codes the answers to 50,000 Stack Overflow questions for
+\textcquote{Kia2026StackOverflow}{length, code usage, images, and external
+references}, but its abstract does not say whether commands are among
+the code, and we could not read its full text.
+\end{onlyin}
+\begin{onlyin}{swedish}
+För Stack Overflow hittade vi ingen studie som räknar kommandon i svar
+generellt.
+En studie kodar ett slumpmässigt urval av 286 accepterade svar på frågor
+om att använda paket från npm; i dess figur är ett svar som
+\foreigntextcquote{english}{Islam2022Npm}{explicitly mentions executing
+commands} 19,58 procent av svaren när kommandot står ensamt, och
+24,12 procent till när det kommer med ett användningsexempel eller
+steg-för-steg-instruktioner, ungefär 44 procent
+sammanlagt\autocite{Islam2022Npm}.
+En följestudie från samma grupp kvalificerar detta: i accepterade svar på
+1\,131 frågor om pakethanterarna Maven, npm och NuGet finner den att
+\foreigntextcquote{english}{Islam2023PackageManagement}{external links
+(i.e., Maven: 45.09\%, npm: 44.37\%, and NuGet: 42.86\%) are the most
+frequent attributes in the accepted answers}; dess kodning har
+ingen kategori för ett kommando att skriva, och den kategori som rymmer
+kommandon tillsammans med loggar och programutdata finns i ungefär 6 till
+15 procent av de svaren, avläst i dess
+figur\autocite{Islam2023PackageManagement}.
+En ny studie kodar svaren på 50\,000 frågor på Stack Overflow för
+\foreigntextcquote{english}{Kia2026StackOverflow}{length, code usage,
+images, and external references}, men dess sammanfattning säger inte om
+kommandon finns bland koden, och dess fulltext kunde vi inte läsa.
+\end{onlyin}
+
+\paragraph{\ensv{What speaks against the claim.}{Det som talar emot
+  påståendet.}} % sync english=25017c swedish=2a920e
+\begin{onlyin}{english} % sync english=2611e5 swedish=2ab590
+We found no study that reports commands as rare in answers.
+What qualifies the claim is the size of the share and what it is a share
+of.
+Shell code comes after Python, and in CodeChat after JSON as well; the
+shares are of code blocks, not of answers, and DevGPT's 4,332 Bash
+blocks among 29,778 prompts and answers mean that at most one answer in
+seven holds one (our arithmetic); and on Stack Overflow, answers to
+package-manager questions point to links more often than they give
+anything else.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Vi hittade ingen studie som rapporterar att kommandon är sällsynta i svar.
+Det som kvalificerar påståendet är andelens storlek och vad den är en
+andel av.
+Skalkod kommer efter Python, och i CodeChat också efter JSON; andelarna
+gäller kodblock, inte svar, och DevGPT:s 4\,332 Bashblock bland 29\,778
+frågor och svar innebär att högst ett svar av sju innehåller ett (vår
+uträkning); och på Stack Overflow hänvisar svar på frågor om
+pakethanterare oftare till länkar än de ger något annat.
+\end{onlyin}
+
+\section{\ensv{Discussion and limitations}{Diskussion och begränsningar}} % sync english=634094 swedish=5d16d0
+\label{sec:help-answers-discussion}
+
+\begin{onlyin}{english} % sync english=a24a4a swedish=9cdd6f
+The evidence for AI assistants is three counts of code languages and
+one count of install commands, all from conversations that developers
+had for their own work.
+Two of the counts use the same DevGPT conversations, collected in 2023
+with ChatGPT of that time, so they are not independent; CodeChat adds a
+larger and later sample with several models.
+In all three the language is the label that the model wrote on its own
+code block, so a block labelled Bash may be one command or a whole
+script, and none of them says how many answers hold a command to run.
+The evidence for Stack Overflow is narrower: two studies, by one group,
+of questions about package managers, where commands are to be expected,
+and they point in different directions because they code different
+things.
+None of the studies concerns novices or students in a first course, and
+the one study of students' chats that we found names no category for
+commands.
+
+The limits of the method are facts about our data and tools.
+The screening was done by language models from titles and abstracts; the
+agent read only the records kept or judged to bear on the claim, and the
+second screen covered the keeps and a sample of the exclusions, so a
+relevant study whose abstract hides its bearing may have been excluded.
+Of the 5,268 records, 2,763 were not screened; a sample of 60 of the
+rest held none that bears on the claim, which bounds their share at about
+6\,\% but cannot show that none of them does.
+Semantic Scholar's lists have no order by relevance and so are not in the
+first tier; DBLP and IEEE Xplore were not searched, so conference papers
+that only they index may be missing.
+The coordinating agent read in full the DevGPT paper, the CodeChat
+preprint, the chapter that counts Bash and Shell apart, the study of
+library versions (its arXiv version), and both studies of npm and
+package managers; the study of multi-language development with ChatGPT,
+the study of 50,000 Stack Overflow answers and the study of students'
+chats were read in abstract only, because their publishers refused the
+full text.
+Some of the numbers above are read off figures, not printed in the text
+(the shares of Bash and Shell, and the shares of commands in the two
+studies of packages), and the study of library versions gives 129 in its
+text and 131 in its table.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Beläggen för AI-assistenter är tre räkningar av kodspråk och en räkning
+av installationskommandon, alla från samtal som utvecklare förde för sitt
+eget arbete.
+Två av räkningarna använder samma samtal i DevGPT, insamlade 2023 med den
+tidens ChatGPT, så de är inte oberoende; CodeChat tillför ett större och
+senare urval med flera modeller.
+I alla tre är språket den etikett som modellen skrev på sitt eget
+kodblock, så ett block märkt Bash kan vara ett kommando eller ett helt
+skript, och ingen av dem säger hur många svar som innehåller ett kommando
+att köra.
+Beläggen för Stack Overflow är smalare: två studier, från en grupp, av
+frågor om pakethanterare, där kommandon är att vänta, och de pekar åt
+olika håll eftersom de kodar olika saker.
+Ingen av studierna gäller nybörjare eller studenter i en första kurs, och
+den enda studie av studenters chattar som vi hittade nämner ingen
+kategori för kommandon.
+
+Metodens gränser är fakta om våra data och verktyg.
+Gallringen gjordes av språkmodeller utifrån titlar och sammanfattningar;
+agenten läste bara de poster som behölls eller bedömdes röra påståendet,
+och den andra gallringen omfattade de behållna och ett urval av de
+uteslutna, så en relevant studie vars sammanfattning döljer att den rör
+påståendet kan ha uteslutits.
+Av de 5\,268 posterna gallrades 2\,763 inte; ett urval på 60 av resten
+innehöll ingen som rör påståendet, vilket begränsar deras andel till
+ungefär 6 procent men inte kan visa att ingen av dem gör det.
+Semantic Scholars listor har ingen ordning efter relevans och ligger
+därför inte i den första nivån; DBLP och IEEE Xplore genomsöktes inte, så
+konferensbidrag som bara de indexerar kan saknas.
+Den samordnande agenten läste i sin helhet artikeln om DevGPT,
+förtrycket om CodeChat, kapitlet som räknar Bash och Shell var för sig,
+studien om biblioteksversioner (dess arXiv-version) och båda studierna
+om npm och pakethanterare; studien av utveckling i flera språk med
+ChatGPT, studien av 50\,000 svar på Stack Overflow och studien av
+studenters chattar lästes bara i sammanfattning, eftersom förlagen nekade
+fulltexten.
+En del av talen ovan är avlästa i figurer, inte tryckta i texten
+(andelarna Bash och Shell, och andelarna kommandon i de två studierna om
+paket), och studien om biblioteksversioner anger 129 i texten och 131 i
+sin tabell.
+\end{onlyin}
+
+\section{\ensv{Conclusion}{Slutsats}} % sync english=89db2a swedish=c3cc6f
+\label{sec:help-answers-conclusion}
+
+\begin{onlyin}{english} % sync english=d0db01 swedish=f495d7
+Shell commands and scripts make up a sixth to almost a quarter of the
+code that AI assistants give developers, and on Stack Overflow they have
+been measured only for questions about packages.
+In the code that AI assistants give developers, shell code is the second
+or third most frequent language, 16 to 23\,\% of the code blocks in two
+large collections, and about a quarter of the conversations about code
+that uses libraries recommend an install command.
+On Stack Overflow, about two in five accepted answers to questions on
+using npm packages contain a command to run, while answers to
+package-manager problems more often give links.
+No study that we found measures this for Stack Overflow as a whole, or
+for novices.
+The main text may therefore say that many answers contain commands to
+type in a terminal, with these figures: shares of the code in AI
+assistants' answers and of the answers to one kind of Stack Overflow
+question.
+It should not say that most answers do, nor give a share for Stack
+Overflow in general or for the answers that a first-year student gets:
+no source that we found measures it.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Skalkommandon och skalskript utgör en sjättedel till nästan en
+fjärdedel av den kod som AI-assistenter ger utvecklare, och på Stack
+Overflow har de bara mätts för frågor om paket.
+I den kod som AI-assistenter ger utvecklare är skalkod det näst eller
+tredje vanligaste språket, 16 till 23 procent av kodblocken i två stora
+samlingar, och ungefär en fjärdedel av samtalen om kod som använder
+bibliotek rekommenderar ett installationskommando.
+På Stack Overflow innehåller ungefär två av fem accepterade svar på
+frågor om att använda paket från npm ett kommando att köra, medan svar
+på problem med pakethanterare oftare ger länkar.
+Ingen studie som vi hittade mäter detta för Stack Overflow som helhet,
+eller för nybörjare.
+Huvudtexten får därför säga att många svar innehåller kommandon att
+skriva i en terminal, med dessa tal: andelar av koden i AI-assistenters
+svar och av svaren på ett slags fråga på Stack Overflow.
+Den bör inte säga att de flesta svar gör det, och inte heller ange en
+andel för Stack Overflow generellt eller för de svar som en student i
+första året får: ingen källa som vi hittade mäter det.
+\end{onlyin}
+
+\section{\ensv{Further work}{Fortsatt arbete}} % sync english=a44494 swedish=969e69
+\label{sec:help-answers-further}
+
+\begin{onlyin}{english} % sync english=333863 swedish=5eec5d
+This search left some things undone.
+The 2,763 records outside the first tier, the census and the sample
+were not screened.
+Three full texts were refused and should be read: the study of
+multi-language development with ChatGPT, to learn whether shell code is
+among its languages; the study of 50,000 Stack Overflow answers, to
+learn whether it
+counts commands; and the study of students' chats with a language model,
+to learn whether any kind of exchange is about commands.
+DBLP and IEEE Xplore should be searched when they can be.
+
+What the field lacks is as follows.
+No study that we found counts the answers, rather than the code blocks,
+that hold a command to type, either on Stack Overflow as a whole or from an AI
+assistant, and none separates a one-line command from a script.
+None looks at the help that novices get: what a first-year student
+who asks Stack Overflow or an AI assistant is told to do, and how often
+that is to type something in a terminal.
+If such a study found commands rare in the answers that students get,
+the sentence in \cref{sec:where-cli} would have to say that you meet the
+terminal mostly in the tools you use, not in the help you get; if it
+found them common, the sentence would stand with a figure of its own.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Sökningen lämnade en del ogjort.
+De 2\,763 posterna utanför den första nivån, totalundersökningen och
+urvalet gallrades inte.
+Tre fulltexter nekades och bör läsas: studien av utveckling i flera
+språk med ChatGPT, för att få veta om skalkod finns bland dess språk;
+studien av 50\,000
+svar på Stack Overflow, för att få veta om den räknar kommandon; och
+studien av studenters chattar med en språkmodell, för att få veta om
+något slag av utbyte gäller kommandon.
+DBLP och IEEE Xplore bör genomsökas när det går.
+
+Det här är vad forskningsfältet saknar.
+Ingen studie som vi hittade räknar de svar, snarare än de kodblock, som
+innehåller ett kommando att skriva, varken på Stack Overflow som helhet
+eller från en
+AI-assistent, och ingen skiljer ett enradskommando från ett skript.
+Ingen tittar på den hjälp som nybörjare får: vad en student i
+första året som frågar Stack Overflow eller en AI-assistent blir tillsagd
+att göra, och hur ofta det är att skriva något i en terminal.
+Fann en sådan studie att kommandon är sällsynta i de svar som studenter
+får, skulle meningen i \cref{sec:where-cli} behöva säga att du möter
+terminalen mest i de verktyg du använder, inte i den hjälp du får; fann
+den dem vanliga, skulle meningen stå kvar med ett eget tal.
+\end{onlyin}
+
+\section{\ensv{Hits bearing on the claim}{Träffar som rör påståendet}} % sync english=b678a6 swedish=eaf510
+\label{sec:help-answers-hits}
+
+\begin{onlyin}{english} % sync english=56ba9d swedish=1b9458
+\Cref{tab:sok-help-answers} lists the records that the agents kept as
+bearing on the claim.
+\end{onlyin}
+\begin{onlyin}{swedish}
+\Cref{tab:sok-help-answers} listar de poster som agenterna behöll som
+relevanta för påståendet.
+\end{onlyin}
+
+% Author's note (verification and reproduction):
+%   scholar session : help-answers-terminal (the companion
+%                     help-answers-terminal-top, the ranked re-run of
+%                     2026-11-27, is superseded and left unused)
+%   exports         : litteratursokning/help-answers-terminal.csv (the
+%                     session, every record and its decision; the abstract
+%                     column is dropped for size, every record keeps its
+%                     DOI and URL) and the -full hit-list tables
+%   searched        : 2026-11-20, 16 queries on openalex (title and
+%                     abstract), arxiv, s2 (bulk), wos, scopus; re-run
+%                     2026-12-10 with -l 0 on openalex, arxiv, wos, scopus
+%                     through the KTH tunnel to record places (s2 cells
+%                     stay 2026-11-20); repair queries R1, R2 on all five,
+%                     2026-12-10 (s2 retried after HTTP 429, answered);
+%                     dblp: anti-bot page; ieee: not in this search
+%   query labels    : S1..S11, C1..C5 in the order of first appearance in
+%                     the session's search records (S1, C1-C5, S2-S11);
+%                     verbatim queries in `scholar sessions show`
+%   tier 1          : sessions export -f screen-sheet --pending --top 100
+%                     --batch-size 100 (2,210 records, 23 sheets, batch
+%                     85f0ce58-NNN); no --min-providers (first 100 not
+%                     thin); census of C1-C5 records outside the tier
+%                     (230, sheets 393469ce and per query); rest sample
+%                     --rest-sample 60 --seed 20261210 (draw recorded in
+%                     the session; tier-sample --report: 0 of 58, 0.0 to
+%                     6.2 %)
+%   screening       : sonnet screener subagents from a written brief
+%                     (backing-claims agent-screening.md, rules 1-7,
+%                     4a), every batch through sessions decide --dry-run
+%                     --strict, written by one writer (appendix-e,
+%                     Claude Opus 5.5) and checked record by record;
+%                     check-batches: no reason shared by 10 or more
+%                     titles; the briefs, sheets, verdict files and
+%                     repair log were kept outside the repository
+%   second screen   : llm sample census of keeps + stratified sample of
+%                     discards (bands 0.7, 0.9; n 50; seed 20261211),
+%                     recorded with sessions screen --blind
+%   hit-list tables : scholar sessions export help-answers-terminal -f
+%                     table --bearing-only --lang en|sv --label
+%                     sok-help-answers --track "Claim E"|"Påstående E"
+%                     --theme ... --cited-from ltnotes.bib -o
+%                     litteratursokning/help-answers-terminal-full(-sv)
+%                     (not hand-edited)
+%   provenance      : ltnotes.bib (CLAIM/FOUND-VIA/QUOTE/VERIFIED)
+%   caption         : scholar's caption reports the agreement of every
+%                     pair of named screeners (30 first screeners times 3
+%                     second ones), which makes it too wide for the
+%                     caption package's single-line check ("Dimension too
+%                     large"); the check is switched off for this table
+%                     only, until scholar pools the pairs.
+\begingroup
+\captionsetup{singlelinecheck=false}
+\begin{onlyin}{english} % sync english=4bd22c swedish=676974
+\input{litteratursokning/help-answers-terminal-full}
+\end{onlyin}
+\begin{onlyin}{swedish}
+\input{litteratursokning/help-answers-terminal-full-sv}
+\end{onlyin}
+\endgroup

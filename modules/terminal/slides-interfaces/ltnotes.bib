@@ -6543,6 +6543,9 @@
 %   place 3 in `scholar sessions check -s "Which
 %   programming languages do code snippets in ChatGPT or LLM answers to
 %   developers use, including bash and shell commands?"`.
+% FOUND-VIA (Appendix E, 2026-12-10): session help-answers-terminal,
+%   queries S5 (all five providers) and R2; tier 1, kept by the reading
+%   agent from the full text (the screener had read it as a dataset record).
 % PICKED: the only peer-reviewed paper found in this search (MSR 2024,
 %   4-page dataset paper) that reports the language mix of code in real
 %   ChatGPT answers to developers; primary source of the count. CodeChat (Zhong2025CodeChat) corroborates
@@ -6599,6 +6602,9 @@
 %   (distribution OR proportion OR percentage)" -n
 %   help-answers-terminal-fulltext -l 0 -p openalex); place 8 in the
 %   `sessions check` question on LLM answer languages.
+% FOUND-VIA (Appendix E, 2026-12-10): session help-answers-terminal,
+%   queries S3, S5 and C2 (openalex, arxiv, s2); tier 1, kept from the
+%   full text.
 % PICKED: largest sample of real (not benchmark) developer-LLM
 %   conversations with a reported language distribution of LLM-generated
 %   code; several models (GPT-3.5 to o1). Preprint (arXiv v2, 2026), not
@@ -6646,6 +6652,8 @@
 %   -p scopus -p arxiv --in title-abstract (query Q11; returned by
 %   openalex, wos, scopus, arxiv); kept by `scholar llm classify` as
 %   supports-claim (confidence 0.6).
+% FOUND-VIA (Appendix E, 2026-12-10): session help-answers-terminal,
+%   query S2 (all five providers); tier 1, kept from the full text.
 % PICKED: the only study in the session that codes Stack Overflow answers
 %   for whether they contain a command to execute and reports the share;
 %   refereed journal; representative random sample. Its scope (answers to
@@ -6689,6 +6697,291 @@
   pages   = {11--18},
   year    = {2022},
   doi     = {10.1587/transinf.2021mpp0003}
+}
+
+% === provenance: Nachuma2025ChatGPT ===
+% CLAIM: In the DevGPT conversations, Bash is the second most frequent
+%   language of the code snippets in ChatGPT's answers (13.61 %), and Shell,
+%   which ChatGPT labels separately, the fifth (6.03 %); together about one
+%   snippet in five.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   query S5 "(ChatGPT OR \"large language model\" OR LLM OR LLMs OR Copilot
+%   OR \"AI assistant\" OR chatbot) AND (\"code snippet\" OR \"code
+%   snippets\" OR \"code block\" OR \"code blocks\") AND (developer OR
+%   developers OR programming OR programmer OR programmers) AND
+%   (conversation OR conversations OR answer OR answers OR response OR
+%   responses)" -p openalex --in title-abstract -l 0 (2026-12-10), also C2
+%   and the repair query R2; screened in tier 1 (batch 85f0ce58-009). The
+%   abstract was missing in the session and was taken from the Springer
+%   chapter page (sessions set-abstract, 2026-12-10).
+% PICKED: the only study besides the DevGPT paper that reports the
+%   language shares of the code in ChatGPT's answers to developers, and the
+%   only one that counts Bash and Shell apart; a book chapter (Springer
+%   Studies in Computational Intelligence), not a journal. It reuses the
+%   DevGPT data, so it corroborates Xiao2024DevGPT on the same
+%   conversations, not on a new sample.
+% QUOTE (p. 207, Sect. 3.2): "Python, Bash, and JavaScript are the top three
+%   languages, collectively constituting a substantial 40.68% of the 12,031
+%   code snippets in the dataset." (p. 207): "when ChatGPT responds to
+%   developers, it distinguishes between Bash and Shell. Therefore, in the
+%   dataset, these two are treated as distinct languages"
+% VERIFIED: full-text PDF read (Springer content PDF, fetched through the
+%   KTH network, 2026-12-10, imported into scholar's cache); Fig. 2 read as
+%   an image: Others 32.74, Python 14.6, Bash 13.61, JavaScript 12.47,
+%   Shell 6.03 per cent of the snippets. Scope: DevGPT as the authors
+%   downloaded it (17,622 prompts, 12,031 snippets), GPT-3.5 era, the
+%   language is ChatGPT's own code-fence label; a share of snippets, not
+%   of answers.
+% COUNTER: scholar search "(ChatGPT OR \"large language model\" OR LLM OR LLMs OR
+%   Copilot OR \"AI assistant\" OR chatbot) AND (\"code snippet\" OR \"code
+%   snippets\" OR \"code block\" OR \"code blocks\") AND (conversation OR
+%   conversations OR answer OR answers OR response OR responses) AND (shell
+%   OR bash OR \"command line\" OR terminal OR Python OR Java OR JavaScript
+%   OR \"programming language\" OR \"programming languages\")" -n
+%   help-answers-terminal -l 0 (query C2; with C1, C3, C4 and C5 of the same
+%   session, all screened in tier 1 or in a census, 2026-12-10) -- nothing found that reports shell code as rare in AI
+%   answers; qualifying: Python is ahead of Bash here too.
+% DATE: 2026-12-10
+@incollection{Nachuma2025ChatGPT,
+  author    = {Nachuma, Costain and Rabbi, Md. Fazle and Champa, Arifa I. and Zibran, Minhaz F.},
+  title     = {Analyzing {ChatGPT} Assistance in Programming},
+  booktitle = {Software Engineering and Management: Theory and Applications},
+  series    = {Studies in Computational Intelligence},
+  publisher = {Springer},
+  pages     = {203--215},
+  year      = {2025},
+  doi       = {10.1007/978-3-031-82610-8_13}
+}
+
+% === provenance: Raj2024LibraryVersions ===
+% CLAIM: In the DevGPT conversations about Java, JavaScript, TypeScript and
+%   Python code that use external libraries, about a quarter have ChatGPT
+%   explicitly recommend installing a library with a command such as pip
+%   install or npm install.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   query S5 (verbatim as for Nachuma2025ChatGPT) on all five providers and
+%   the repair query R2 "(ChatGPT OR LLM OR \"large language model\") AND
+%   (\"developer-ChatGPT\" OR \"developer–ChatGPT\" OR DevGPT OR DevChat OR
+%   \"shared conversations\" OR \"conversation links\" OR
+%   \"ChatGPT-generated code\" OR \"ChatGPT generated code\")" -p openalex
+%   -p arxiv -p s2 -p scopus -p wos --in title-abstract -l 0 (2026-12-10);
+%   kept in tier 1 with "full text needed", decided from the full text.
+% PICKED: the only study found that counts install commands in an AI
+%   assistant's answers to developers; refereed (MSR 2024 mining
+%   challenge, 5 pages). The arXiv version (2401.16340) is the same paper.
+% QUOTE (Sect. 3.2): "we filtered ChatGPT conversations that
+%   explicitly recommend users to install libraries, by searching for
+%   commands such as: “pip install”, “conda install”, “npm install”, or
+%   “mvn install”, as these are the de facto methods for installing
+%   libraries in the targeted programming languages. We show in Table 1
+%   that from 486 library-related conversations, 129 (26.5%) have explicit
+%   mentions of installing new dependencies."
+% VERIFIED: full-text PDF read (arXiv 2401.16340, the paper as accepted at
+%   MSR 2024, 5 pp.). Table 1 gives 131 conversations with a download
+%   suggestion where the text says 129 (an internal inconsistency; both
+%   round to about a quarter). Scope: DevGPT, only conversations whose code
+%   imports an external library in four languages (486 of 4,116); a share
+%   of conversations, not of answers or code blocks.
+% COUNTER: scholar search "(ChatGPT OR \"large language model\" OR LLM OR LLMs OR
+%   Copilot OR \"AI assistant\" OR chatbot) AND (\"code snippet\" OR \"code
+%   snippets\" OR \"code block\" OR \"code blocks\") AND (conversation OR
+%   conversations OR answer OR answers OR response OR responses) AND (shell
+%   OR bash OR \"command line\" OR terminal OR Python OR Java OR JavaScript
+%   OR \"programming language\" OR \"programming languages\")" -n
+%   help-answers-terminal -l 0 (query C2; with C1, C3, C4 and C5 of the same
+%   session, all screened in tier 1 or in a census, 2026-12-10) -- nothing refuting; qualifying: the share is of a
+%   subpopulation chosen for using libraries.
+% DATE: 2026-12-10
+@inproceedings{Raj2024LibraryVersions,
+  author    = {Raj, Rachna and Costa, Diego Elias},
+  title     = {The Role of Library Versions in Developer-{ChatGPT} Conversations},
+  booktitle = {Proceedings of the 21st International Conference on Mining Software Repositories},
+  series    = {MSR '24},
+  pages     = {172--176},
+  publisher = {ACM},
+  year      = {2024},
+  doi       = {10.1145/3643991.3645075}
+}
+
+% === provenance: Islam2023PackageManagement ===
+% CLAIM: In accepted Stack Overflow answers to package-manager issues
+%   (Maven, npm, NuGet), external links are the most frequent attribute,
+%   in over two in five answers; commands are not coded apart, and the
+%   attribute that holds them with logs and output is far rarer.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   query S2 "(\"Stack Overflow\" OR StackOverflow OR ChatGPT OR LLM OR \"AI
+%   assistant\") AND (installation OR install OR \"package manager\" OR pip
+%   OR npm OR \"apt-get\" OR \"command-line tool\" OR \"command-line
+%   tools\") AND (answer OR answers OR command OR commands)" -p openalex
+%   -p arxiv -p s2 -p scopus -p wos --in title-abstract -l 0; kept in tier 1
+%   (batch 85f0ce58-007) as qualifying.
+% PICKED: the companion study of Islam2022Npm by the same group, coding
+%   accepted answers in a command-heavy area; refereed journal.
+% QUOTE (p. 144): "Fig. 4 (b) shows that the external links
+%   (i.e., Maven: 45.09%, npm: 44.37%, and NuGet: 42.86%) are the most
+%   frequent attributes in the accepted answers." (p. 143): "cmd/log/output
+%   file: The post includes log files or output from the program."
+% VERIFIED: full-text PDF read (J-STAGE copy, 10 pp.); Fig. 4 (b) read as
+%   an image: cmd/log/output file in about 6 (Maven), 14 (npm) and 15
+%   (NuGet) per cent of the accepted answers (read off the bars, not
+%   printed). The coding scheme has no category for a command to type, so
+%   the study bears on the claim only by showing what else answers hold.
+%   Scope: 1,131 questions with accepted answers on three package managers.
+% COUNTER: scholar search "(\"Stack Overflow\" OR StackOverflow OR ChatGPT OR LLM
+%   OR \"AI assistant\") AND (installation OR install OR \"package manager\"
+%   OR pip OR npm OR \"apt-get\" OR shell OR bash OR \"command line\" OR
+%   terminal) AND (answer OR answers OR command OR commands) AND (rare OR
+%   minority OR \"small share\" OR few OR proportion OR prevalence OR GUI OR
+%   \"graphical user interface\")" -n help-answers-terminal -l 0 (query C1;
+%   with C2 to C5, 2026-12-10) -- this study is itself the qualifying source for the
+%   Stack Overflow side; nothing else found that codes commands in answers.
+% DATE: 2026-12-10
+@article{Islam2023PackageManagement,
+  author  = {Islam, Syful and Gaikovina Kula, Raula and Treude, Christoph and Chinthanet, Bodin and Ishio, Takashi and Matsumoto, Kenichi},
+  title   = {An Empirical Study of Package Management Issues via {Stack Overflow}},
+  journal = {IEICE Transactions on Information and Systems},
+  volume  = {E106.D},
+  number  = {2},
+  pages   = {138--147},
+  year    = {2023},
+  doi     = {10.1587/transinf.2022mpp0001}
+}
+
+% === provenance: Aguiar2024MultiLanguage ===
+% CLAIM: A study of the languages of the 18,862 code snippets in 3,584
+%   DevGPT conversations exists; its abstract does not say how many are
+%   shell code.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   query S5 (verbatim as for Nachuma2025ChatGPT), also C2 and R2, on
+%   openalex, s2, scopus, wos (2026-12-10); kept in tier 1 (batch
+%   85f0ce58-010) with "full text needed".
+% PICKED: cited as an unresolved study on the subject: it counts the
+%   languages of ChatGPT's code, which is what the question asks, but the
+%   full text could not be read.
+% QUOTE (abstract): "In total, we studied data from 3,584 conversations,
+%   comprising a total of 18,862 code snippets. Our analyses show that only
+%   18.33% of the code snippets suggested by ChatGPT are written in the same
+%   programming language as the primary language in the repository where
+%   the conversation was shared."
+% VERIFIED: abstract only (Crossref and OpenAlex, 2026-12-10); the ACM
+%   full text refused the request through the KTH network (HTTP 403) and
+%   no open copy was found. Whether shell is among its languages is not
+%   known.
+% COUNTER: as for Nachuma2025ChatGPT.
+% DATE: 2026-12-10
+@inproceedings{Aguiar2024MultiLanguage,
+  author    = {Aguiar, Lucas and Paixao, Matheus and Carmo, Rafael and Soares, Edson and Leal, Antonio and Freitas, Matheus and Gama, Eliakim},
+  title     = {Multi-language Software Development in the {LLM} Era: Insights from Practitioners' Conversations with {ChatGPT}},
+  booktitle = {Proceedings of the 18th ACM/IEEE International Symposium on Empirical Software Engineering and Measurement},
+  series    = {ESEM '24},
+  pages     = {489--495},
+  publisher = {ACM},
+  year      = {2024},
+  doi       = {10.1145/3674805.3690755}
+}
+
+% === provenance: Kia2026StackOverflow ===
+% CLAIM: A study of the characteristics of answers to 50,000 Stack Overflow
+%   questions, code usage among them, exists; its abstract does not say
+%   how many answers hold commands.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   query S9 "(ChatGPT OR \"large language model\" OR \"large language
+%   models\" OR LLM OR LLMs OR Copilot OR \"AI assistant\" OR chatbot) AND
+%   (\"Stack Overflow\" OR StackOverflow) AND (answer OR answers OR question
+%   OR questions)" -p openalex -p s2 -p scopus --in title-abstract -l 0,
+%   also C4 and the repair query R1 (2026-12-10); kept in tier 1 (batch
+%   85f0ce58-017) with "full text needed".
+% PICKED: cited as an unresolved study on the subject: the only recent
+%   study found that codes the content of Stack Overflow answers at scale.
+% QUOTE (abstract): "We analyze 50,000 high-engagement Stack Overflow
+%   questions from 2020–2024 ... For each category, we examine answer
+%   characteristics including length, code usage, images, and external
+%   references."
+% VERIFIED: abstract only (Crossref, OpenAlex, 2026-12-10); IEEE Xplore
+%   refused the full text through the KTH network (HTTP 418) and no open
+%   copy was found.
+% COUNTER: as for Islam2023PackageManagement.
+% DATE: 2026-12-10
+@inproceedings{Kia2026StackOverflow,
+  author    = {Kia, Omid Mohammadi and Neshati, Mahmood},
+  title     = {Analyzing {Stack Overflow} Question Types and Answer Characteristics: Implications for Designing and Benchmarking Coding Assistant {LLMs}},
+  booktitle = {2026 International Interdisciplinary Conference on Artificial Intelligence: Engineering, Health, Finance and Humanities (IICAI)},
+  pages     = {1--6},
+  publisher = {IEEE},
+  year      = {2026},
+  doi       = {10.1109/IICAI70155.2026.11621026}
+}
+
+% === provenance: Isa2026StudentLLM ===
+% CLAIM: A study of real chat logs between students and an LLM in a
+%   programming course codes the kinds of prompt and response; its
+%   abstract names no category for commands.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   query S3 "(ChatGPT OR LLM OR LLMs OR \"large language model\" OR Copilot
+%   OR \"AI assistant\" OR chatbot) AND (conversation OR conversations OR
+%   \"chat protocols\" OR \"chat logs\" OR \"shared links\") AND (developer
+%   OR developers OR programmer OR programmers OR novice OR novices OR
+%   student OR students) AND (topics OR taxonomy OR content OR types OR
+%   commands)" -p openalex -p s2 -p scopus -p wos --in title-abstract -l 0
+%   (2026-12-10); discarded in tier 1 as adjacent, kept by the blind second
+%   screen with "full text needed"; adjudicated from the abstract.
+% PICKED: the only study found of students' own chats with an LLM in a
+%   course; cited in Further work as the closest study of the claim's
+%   population.
+% QUOTE (abstract): "We analyze 448 LLM chat logs from 147 students across
+%   two offerings of a senior-level web programming course at a large U.S.
+%   research university. Through open coding, we identified 14 distinct
+%   prompt–response pair types that cluster into three categories: to
+%   generate code, debug code, and explain programming concepts."
+% VERIFIED: abstract only (Crossref, OpenAlex, 2026-12-10); the ACM full
+%   text is behind a Cloudflare challenge (HTTP 403). Senior students, not
+%   first-year ones.
+% COUNTER: see Islam2023PackageManagement -- the study reports no finding on
+%   commands, so there is no claim of its own to counter.
+% DATE: 2026-12-10
+@inproceedings{Isa2026StudentLLM,
+  author    = {Isa, Hajara-Yasmin and Weston, Matthew and Wellyanto, Muhammad Rizky and Karna, Ishita and Talton, Jerry O. and Kumar, Ranjitha},
+  title     = {From Code Generation to Conceptual Learning: Student Use of {LLMs} in a Web Programming Course},
+  booktitle = {Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems},
+  pages     = {1--13},
+  publisher = {ACM},
+  year      = {2026},
+  doi       = {10.1145/3772318.3793207}
+}
+
+% === provenance: BrownCaiDasGupta2001 ===
+% CLAIM: The Wilson interval is a recommended interval for a binomial
+%   proportion with a small sample (the source of the interval that
+%   scholar reports for a screened sample).
+% FOUND-VIA: known item, named by the backing-claims skill
+%   (references/appendix-guide.md, "Who screened") as the source of
+%   scholar's modified Wilson interval; retrieved by DOI from Crossref and
+%   OpenAlex, 2026-12-10.
+% PICKED: the paper that scholar's interval cites; primary source of the
+%   recommendation.
+% QUOTE (abstract): "Based on this analysis, we recommend the Wilson
+%   interval or the equal-tailed Jeffreys prior interval for small n and the
+%   interval suggested in Agresti and Coull for larger n."
+% VERIFIED: abstract only; the full text refused the request through the
+%   KTH network (Project Euclid's bot check) and no open copy was found.
+%   The modification at the boundaries that scholar applies is described in
+%   the paper's body, which was not read.
+% COUNTER: scholar search '("Wilson interval" OR "Wilson score interval")
+%   AND binomial AND (coverage OR comparison)' -p openalex --in
+%   title-abstract -l 0 -n wilson-interval-counter (2026-12-10) -- 32
+%   records; their titles (scanned, not screened) are comparisons and
+%   refinements of binomial intervals; the interval is a reporting device
+%   here, not a claim of the notes.
+% DATE: 2026-12-10
+@article{BrownCaiDasGupta2001,
+  author  = {Brown, Lawrence D. and Cai, T. Tony and DasGupta, Anirban},
+  title   = {Interval Estimation for a Binomial Proportion},
+  journal = {Statistical Science},
+  volume  = {16},
+  number  = {2},
+  pages   = {101--133},
+  year    = {2001},
+  doi     = {10.1214/ss/1009213286}
 }
 
 % === provenance: VSCodePythonTutorial ===
