@@ -6966,9 +6966,10 @@
 %   OR developers OR programmer OR programmers OR novice OR novices OR
 %   student OR students) AND (topics OR taxonomy OR content OR types OR
 %   commands)" -p openalex -p scopus -p s2 --in title-abstract -l 0
-%   (2026-12-10); kept by the screen of 2026-11-20, discarded as adjacent
-%   (no-frequency) in the census of 2026-12-11; full text read by
-%   appendix-e, the discard stands.
+%   (2026-12-10); kept by the screen of 2026-11-20; the session records
+%   its discard as adjacent (no-frequency) by screener-combo-001 in the
+%   census of 2026-12-11; appendix-e read the full text afterwards and
+%   left that decision unchanged (no decision of its own recorded).
 % PICKED: the only study found of first-year students' real chats with an
 %   AI assistant; cited for what it codes, as evidence that the claim is
 %   unmeasured for novices.
@@ -6998,6 +6999,74 @@
   year      = {2026},
   note      = {Paper 223},
   doi       = {10.24908/pceea.2026.21646}
+}
+
+% === provenance: Champa2024ChatGPT ===
+% CLAIM: A study of the DevGPT conversations analyses the kinds of task for
+%   which developers asked ChatGPT for help; whether it counts shell code in
+%   the answers is not in its abstract, and its full text is unread.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   repair query R2 "(ChatGPT OR LLM OR \"large language model\") AND
+%   (\"developer-ChatGPT\" OR \"developer–ChatGPT\" OR DevGPT OR DevChat OR
+%   \"shared conversations\" OR \"conversation links\" OR
+%   \"ChatGPT-generated code\" OR \"ChatGPT generated code\")" -p openalex
+%   -p scopus -p wos -p s2 --in title-abstract -l 0 (2026-12-10); excluded
+%   from its abstract as adjacent (no-frequency); named as using the
+%   languages per task by Yigin2024DeveloperPrompts (p. 8), read in full;
+%   kept by appendix-e (2026-12-11) with "full text needed", counted on
+%   neither side until the full text is read.
+% PICKED: cited only as an unread study that may bear on the claim, in the
+%   Discussion and Further work of Appendix E.
+% QUOTE (abstract): "Using the DevGPT dataset, we conduct quantitative
+%   analyses of the tasks developers seek assistance from ChatGPT and how
+%   effectively ChatGPT addresses them."
+% VERIFIED: abstract only (Crossref, the session's record, 2026-12-11); the
+%   ACM full text is behind a bot check, so it is unread.
+% COUNTER: see Islam2023PackageManagement -- cited for no finding of its
+%   own, so there is no claim to counter.
+% DATE: 2026-12-11
+@inproceedings{Champa2024ChatGPT,
+  author    = {Champa, Arifa Islam and Rabbi, Md Fazle and Nachuma, Costain and Zibran, Minhaz F.},
+  title     = {{ChatGPT} in Action: Analyzing Its Use in Software Development},
+  booktitle = {Proceedings of the 21st International Conference on Mining Software Repositories},
+  pages     = {182--186},
+  publisher = {ACM},
+  year      = {2024},
+  doi       = {10.1145/3643991.3645077}
+}
+
+% === provenance: Yigin2024DeveloperPrompts ===
+% CLAIM: A bachelor's thesis that studies DevGPT reports that Champa et al.
+%   (2024) found Python the commonest language for two kinds of task and
+%   Shell for another.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   queries S3, S5 and the repair query R2 -p s2 --in title-abstract -l 0
+%   (verbatim queries in `scholar sessions show`); kept by the screen of
+%   2026-11-20; its abstract set by hand from the thesis PDF
+%   (https://www.cs.ru.nl/bachelors-theses/2024/, the author's thesis
+%   page), then excluded by appendix-e from the full text as adjacent
+%   (no-frequency): it counts code blocks in developers' prompts, not in
+%   ChatGPT's answers.
+% PICKED: the only source found that says what Champa2024ChatGPT reports on
+%   languages; cited for that report only, not for a finding of its own.
+% QUOTE (p. 8, Sect. 3): "Python was the most common language for the first
+%   two types of tasks, while for the last it was Shell."
+% QUOTE (abstract): "Our results reveal that 43% of pull request
+%   conversations contain code blocks, this ratio is 29% for issue
+%   conversations."
+% VERIFIED: full-text (the thesis PDF from the Radboud bachelor's theses
+%   page, in scholar's cache), 2026-12-11. A bachelor's thesis, not
+%   peer reviewed; it reports Champa et al. second-hand.
+% COUNTER: see Islam2023PackageManagement -- cited for a report of another
+%   study, not for a claim of its own.
+% DATE: 2026-12-11
+@thesis{Yigin2024DeveloperPrompts,
+  author      = {Yiğin, Yiğit Batuhan},
+  title       = {Developer-{ChatGPT} Conversations: Analyzing Developer Prompts},
+  type        = {Bachelor's thesis},
+  institution = {Radboud University Nijmegen},
+  date        = {2024-10-22},
+  url         = {https://www.cs.ru.nl/bachelors-theses/2024/Yi%C4%9Fit_Batuhan_Yi%C4%9Fin___1082159___Developer-ChatGPT_Conversations_-_Analyzing_Developer_Prompts.pdf}
 }
 
 % === provenance: BrownCaiDasGupta2001 ===

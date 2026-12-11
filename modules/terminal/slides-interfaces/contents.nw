@@ -1556,7 +1556,7 @@ på Linuxkärnan, men resten av systemet är inte som på en Linuxdator, så
 du kan inte räkna med samma kommandorad där.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=5beb79 swedish=16df62
+\begin{onlyin}{english} % sync english=b9099a swedish=4b81d8
 You will meet the terminal on your own computer too, whenever you
 program.  If you run a Python program in the editor VS Code, the editor
 runs it in its integrated terminal\autocite{VSCodeTerminalBasics}: the
@@ -1564,13 +1564,12 @@ button for running a Python file \textcquote{VSCodePythonTutorial}{opens
 a terminal panel in which your Python interpreter is automatically
 activated, then runs \texttt{python3 hello.py}}.  And when you look for
 help with a programming task, on Stack Overflow or from an AI assistant,
-the answers often contain commands to type in a terminal: in two large
-collections of conversations with AI assistants, 16 and 23 per cent of
-the code blocks were shell commands or
-scripts\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, which in the
-collection with 23 per cent means at most one answer in seven, and for
-questions about npm packages, about two in five accepted answers on
-Stack Overflow contain one\autocite{Islam2022Npm}.\footnote{The
+the code in the answers is often shell code, to be run in a terminal: in
+two large collections of conversations with AI assistants, 16 and 23 per
+cent of the code blocks were shell commands or
+scripts\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, and for questions
+about npm packages, about two in five accepted answers on Stack Overflow
+contain a command\autocite{Islam2022Npm}.\footnote{The
 scientific basis is in \cref{app:help-answers}: it asks how common
 commands to type in a terminal are in the answers that programmers get,
 and finds shell code at 16 to 23 per cent of the code in AI assistants'
@@ -1591,13 +1590,12 @@ Pythonfil \foreigntextcquote{english}{VSCodePythonTutorial}{opens a
 terminal panel in which your Python interpreter is automatically
 activated, then runs \texttt{python3 hello.py}}.  Och när du söker hjälp
 med en programmeringsuppgift, på Stack Overflow eller hos en
-AI-assistent, innehåller svaren ofta kommandon som du ska skriva i en
+AI-assistent, är koden i svaren ofta skalkod, som ska köras i en
 terminal: i två stora samlingar av samtal med AI-assistenter var 16 och
 23 procent av kodblocken skalkommandon eller
-skalskript\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, vilket i
-samlingen med 23 procent innebär högst ett svar av sju, och på frågor om
+skalskript\autocite{Zhong2025CodeChat,Xiao2024DevGPT}, och på frågor om
 paket från npm innehåller ungefär två av fem accepterade svar på Stack
-Overflow ett sådant kommando\autocite{Islam2022Npm}.\footnote{Det
+Overflow ett kommando\autocite{Islam2022Npm}.\footnote{Det
 vetenskapliga underlaget finns i \cref{app:help-answers}: den frågar hur
 vanliga kommandon att skriva i en terminal är i de svar som programmerare
 får, och finner skalkod i 16 till 23 procent av koden i AI-assistenters
