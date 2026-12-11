@@ -46,10 +46,9 @@ later):
   - `unix-lineage-full.tex`, `-full-sv.tex` (Appendix D) and
     `unix-lineage.csv`;
   - `help-answers-terminal-full.tex`, `-full-sv.tex` (Appendix E) and
-    `help-answers-terminal.csv`.  Appendix E's table has a caption so
-    long (scholar lists the agreement of every pair of named screeners)
-    that the appendix switches off the caption package's single-line
-    check for it.
+    `help-answers-terminal.csv`.  In Appendix E's table a row's year
+    and notes may come from another copy of the work than the one kept
+    (scholarcli #664); the appendix says so beside the table.
   The tables come from `scholar sessions export <session> -f table
   --bearing-only --lang en|sv --cited-from ltnotes.bib`; each appendix's
   author's note (a `%` block above its `\input`) gives the full command.

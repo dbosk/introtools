@@ -6806,8 +6806,9 @@
 % === provenance: Islam2023PackageManagement ===
 % CLAIM: In accepted Stack Overflow answers to package-manager issues
 %   (Maven, npm, NuGet), external links are the most frequent attribute,
-%   in over two in five answers; commands are not coded apart, and the
-%   attribute that holds them with logs and output is far rarer.
+%   in over two in five answers; commands are not coded at all: the
+%   attribute named cmd/log/output is defined as logs or program output,
+%   and commands appear only in its label.
 % FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
 %   query S2 "(\"Stack Overflow\" OR StackOverflow OR ChatGPT OR LLM OR \"AI
 %   assistant\") AND (installation OR install OR \"package manager\" OR pip
@@ -6824,9 +6825,11 @@
 % VERIFIED: full-text PDF read (J-STAGE copy, 10 pp.); Fig. 4 (b) read as
 %   an image: cmd/log/output file in about 6 (Maven), 14 (npm) and 15
 %   (NuGet) per cent of the accepted answers (read off the bars, not
-%   printed). The coding scheme has no category for a command to type, so
-%   the study bears on the claim only by showing what else answers hold.
-%   Scope: 1,131 questions with accepted answers on three package managers.
+%   printed). The coding scheme has no category for a command to type
+%   (cmd/log/output is defined as "log files or output from the program"),
+%   so the study bears on the claim only by showing what else answers hold.
+%   Scope: 1,131 sampled questions and their 506 accepted answers (Table 2,
+%   Maven 173, npm 151, NuGet 182) on three package managers.
 % COUNTER: scholar search "(\"Stack Overflow\" OR StackOverflow OR ChatGPT OR LLM
 %   OR \"AI assistant\") AND (installation OR install OR \"package manager\"
 %   OR pip OR npm OR \"apt-get\" OR shell OR bash OR \"command line\" OR
@@ -6924,10 +6927,11 @@
 %   student OR students) AND (topics OR taxonomy OR content OR types OR
 %   commands)" -p openalex -p s2 -p scopus -p wos --in title-abstract -l 0
 %   (2026-12-10); discarded in tier 1 as adjacent, kept by the blind second
-%   screen with "full text needed"; adjudicated from the abstract.
-% PICKED: the only study found of students' own chats with an LLM in a
-%   course; cited in Further work as the closest study of the claim's
-%   population.
+%   screen with "full text needed"; kept by appendix-e (2026-12-11) with
+%   "full text needed", counted on neither side until the full text is read.
+% PICKED: one of the two studies found of students' own chats with an LLM
+%   in a course (with Khan2026Chatbots); cited in the Results, Discussion
+%   and Further work as the closest study of the claim's population.
 % QUOTE (abstract): "We analyze 448 LLM chat logs from 147 students across
 %   two offerings of a senior-level web programming course at a large U.S.
 %   research university. Through open coding, we identified 14 distinct
@@ -6947,6 +6951,53 @@
   publisher = {ACM},
   year      = {2026},
   doi       = {10.1145/3772318.3793207}
+}
+
+% === provenance: Khan2026Chatbots ===
+% CLAIM: A study of 198 first-year (CS1) students' conversation logs with a
+%   course chatbot codes the kind of response (a direct solution, hints or
+%   steps, a Socratic explanation), not whether the answers hold commands;
+%   the chatbot was told by its system prompt not to give code that
+%   answers the question.
+% FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
+%   query S3 "(ChatGPT OR LLM OR LLMs OR \"large language model\" OR Copilot
+%   OR \"AI assistant\" OR chatbot) AND (conversation OR conversations OR
+%   \"chat protocols\" OR \"chat logs\" OR \"shared links\") AND (developer
+%   OR developers OR programmer OR programmers OR novice OR novices OR
+%   student OR students) AND (topics OR taxonomy OR content OR types OR
+%   commands)" -p openalex -p scopus -p s2 --in title-abstract -l 0
+%   (2026-12-10); kept by the screen of 2026-11-20, discarded as adjacent
+%   (no-frequency) in the census of 2026-12-11; full text read by
+%   appendix-e, the discard stands.
+% PICKED: the only study found of first-year students' real chats with an
+%   AI assistant; cited for what it codes, as evidence that the claim is
+%   unmeasured for novices.
+% QUOTE (abstract): "we analyzed 198 CS1 student–chatbot conversation logs
+%   using a five-dimensional coding scheme: query type, response
+%   relevance, response type, dialogue outcome, and effectiveness marker."
+% QUOTE (Sect. 3.3): "Response Type (RT): Classified as RT-Direct
+%   (explicit solution), RT-Scaffolded (hints/steps), or RT-Conceptual
+%   (Socratic explanation)."
+% QUOTE (Sect. 3.1, the system message): "NEVER give out the exact code to
+%   answer their question, instead give hints at how to write the answer
+%   themselves"
+% QUOTE (Sect. 5.4): "the data originate from a single first-year
+%   engineering programming course at one Canadian institution"
+% VERIFIED: full-text (CEEA 2026 proceedings PDF, open access, in
+%   scholar's cache), 2026-12-11. One course, one chatbot (GPT-4.1 mini
+%   with retrieval over the course material) told not to give solutions,
+%   so it is weak evidence even about the kind of help novices get.
+% COUNTER: see Islam2023PackageManagement -- the study reports no finding on
+%   commands, so there is no claim of its own to counter.
+% DATE: 2026-12-11
+@inproceedings{Khan2026Chatbots,
+  author    = {Khan, Rubaina and Siderius, Joshua and Ross, Kyle James and Sari, Yuksel and Frank, Brian},
+  title     = {Understanding Student Effectiveness with {AI} Chatbots in Introductory Programming Education: An Interaction Analysis Study},
+  booktitle = {Proceedings of the Canadian Engineering Education Association (CEEA)},
+  publisher = {Queen's University Library},
+  year      = {2026},
+  note      = {Paper 223},
+  doi       = {10.24908/pceea.2026.21646}
 }
 
 % === provenance: BrownCaiDasGupta2001 ===
