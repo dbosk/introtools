@@ -21,6 +21,12 @@
   maxbibnames=99,
 ]{biblatex}
 \addbibresource{ltnotes.bib}
+% biblatex has no key for a bachelor's thesis: this one prints the type
+% in the edition's language (type = {bathesis} in ltnotes.bib).
+\NewBibliographyString{bathesis}
+\DefineBibliographyStrings{english}{bathesis={Bachelor's thesis}}
+\DefineBibliographyStrings{british}{bathesis={Bachelor's thesis}}
+\DefineBibliographyStrings{swedish}{bathesis={kandidatuppsats}}
 % didactic turns url off globally; the dictionary entries (@inreference)
 % must still show where and when they were read (Appendix A.2 says their
 % footnotes do), so the type option turns it back on for them.

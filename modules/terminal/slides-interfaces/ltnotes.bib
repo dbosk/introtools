@@ -7011,8 +7011,10 @@
 %   \"shared conversations\" OR \"conversation links\" OR
 %   \"ChatGPT-generated code\" OR \"ChatGPT generated code\")" -p openalex
 %   -p scopus -p wos -p s2 --in title-abstract -l 0 (2026-12-10); excluded
-%   from its abstract as adjacent (no-frequency); named as using the
-%   languages per task by Yigin2024DeveloperPrompts (p. 8), read in full;
+%   from its abstract as adjacent (no-frequency); named as giving the
+%   commonest language for three kinds of task, Shell for one, by
+%   Yigin2024DeveloperPrompts (p. 8), read in full, which does not say
+%   whether that is the language of the code in the answers;
 %   kept by appendix-e (2026-12-11) with "full text needed", counted on
 %   neither side until the full text is read.
 % PICKED: cited only as an unread study that may bear on the claim, in the
@@ -7020,7 +7022,8 @@
 % QUOTE (abstract): "Using the DevGPT dataset, we conduct quantitative
 %   analyses of the tasks developers seek assistance from ChatGPT and how
 %   effectively ChatGPT addresses them."
-% VERIFIED: abstract only (Crossref, the session's record, 2026-12-11); the
+% VERIFIED: abstract only (OpenAlex W4401543527, as in the session's
+%   record, 2026-12-11; Crossref holds no abstract for this DOI); the
 %   ACM full text is behind a bot check, so it is unread.
 % COUNTER: see Islam2023PackageManagement -- cited for no finding of its
 %   own, so there is no claim to counter.
@@ -7038,7 +7041,8 @@
 % === provenance: Yigin2024DeveloperPrompts ===
 % CLAIM: A bachelor's thesis that studies DevGPT reports that Champa et al.
 %   (2024) found Python the commonest language for two kinds of task and
-%   Shell for another.
+%   Shell for a third, without saying whether that is the language of the
+%   code in ChatGPT's answers.
 % FOUND-VIA: scholar search, session help-answers-terminal (Appendix E):
 %   queries S3, S5 and the repair query R2 -p s2 --in title-abstract -l 0
 %   (verbatim queries in `scholar sessions show`); kept by the screen of
@@ -7063,7 +7067,7 @@
 @thesis{Yigin2024DeveloperPrompts,
   author      = {Yiğin, Yiğit Batuhan},
   title       = {Developer-{ChatGPT} Conversations: Analyzing Developer Prompts},
-  type        = {Bachelor's thesis},
+  type        = {bathesis},
   institution = {Radboud University Nijmegen},
   date        = {2024-10-22},
   url         = {https://www.cs.ru.nl/bachelors-theses/2024/Yi%C4%9Fit_Batuhan_Yi%C4%9Fin___1082159___Developer-ChatGPT_Conversations_-_Analyzing_Developer_Prompts.pdf}
