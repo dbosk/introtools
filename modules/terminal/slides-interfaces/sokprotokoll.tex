@@ -5325,7 +5325,7 @@ Varje beslut är agenternas, och författaren har ännu inte granskat dem.
 \end{onlyin}
 
 \paragraph{\ensv{The second screen.}{Den andra gallringen.}} % sync english=6a7890 swedish=1164b3
-\begin{onlyin}{english} % sync english=fea135 swedish=f7ffd2
+\begin{onlyin}{english} % sync english=f006db swedish=219157
 To check the screening, a second screen, blind to the first verdicts,
 read 129 records with the same brief: every record kept when the sample
 was drawn (nine), and a stratified random sample of the excluded ones
@@ -5333,18 +5333,25 @@ was drawn (nine), and a stratified random sample of the excluded ones
 499 between 0.7 and 0.9 and 50 of the 1,977 at 0.9 or above.
 Compared with the first screen, the screeners' own verdicts before any
 full text was read, the two screens gave the same verdict for 125 of the
-129 records (96.9\,\%; Cohen's kappa 0.73) and the same category for 106
-of the 116 that both placed in one (91.4\,\%; kappa 0.84).
-The caption of \cref{tab:sok-help-answers} gives the same agreement on
-the verdict for another comparison, with the decisions as they stood
-when the second screen was recorded, after six of these records had
-been decided again from their full texts: there the DevGPT paper is a
-differing verdict and the Zenodo record named below an agreeing one,
-here the reverse.
-Three of the four differing verdicts were records that the first screen
-kept and the second excluded: the full text settled one for keeping (the
-MSR version of the study of library versions) and one for excluding (a
-Zenodo record of a study of solution snippets, which holds only data),
+129 records (96.9\,\%; kappa 0.73) and the same category for 106 of the
+116 that both placed in one (91.4\,\%; kappa 0.84).
+Since different agents screened different records, these kappas are not
+Cohen's, which suits two coders only\autocite[27]{Hallgren2012}, nor one
+of the variants for more coders that the same source names, but the
+kappa formula applied to the table of all pairs of verdicts, each record
+one pair.
+The caption of \cref{tab:sok-help-answers} pools 141 such pairs on the
+same 129 records, 133 of them agreeing (94.3\,\%; kappa 0.73): the 129
+above and 12 in which the coordinating agent's decision from the full
+text is compared with a screener's verdict from the abstract, eight of
+them agreeing.
+Each pair counts there as a comparison of its own, although the pairs
+of one record are not independent.
+Among the 129 records, the two screens differed on four.
+Three of them the first screen kept and the second excluded: the full
+text settled one for keeping (the MSR version of the study of library
+versions) and one for excluding (a Zenodo record of a study of solution
+snippets, which holds only data),
 and the third (the study of the answers to 50,000 Stack Overflow
 questions) could not be read, so it is counted on neither side.
 The fourth was a study of students' chats with a language
@@ -5365,20 +5372,27 @@ under 0,7, 50 av de 499 mellan 0,7 och 0,9 och 50 av de 1\,977 på 0,9
 eller mer.
 Jämfört med den första gallringen, gallringsagenternas egna beslut innan
 någon fulltext lästes, gav de två gallringarna samma beslut för 125 av de
-129 posterna (96,9 procent; Cohens kappa 0,73) och samma kategori för 106
-av de 116 som båda placerade i en (91,4 procent; kappa 0,84).
-Bildtexten till \cref{tab:sok-help-answers} ger samma överensstämmelse i
-beslutet för en annan jämförelse, med besluten som de var när den andra
-gallringen registrerades, sedan sex av posterna hade avgjorts på nytt
-utifrån fulltexten: där är artikeln om DevGPT ett avvikande beslut och
-posten i Zenodo som nämns nedan ett samstämmigt, här tvärtom.
-Tre av de fyra avvikande besluten gällde poster som den första gallringen
-behöll och den andra uteslöt: fulltexten avgjorde en till förmån för att
-behålla den (MSR-versionen av studien om biblioteksversioner) och en till
-förmån för att utesluta den (en post i Zenodo för en studie av
-lösningssnuttar, som bara innehåller data), och den tredje (studien av
-svaren på 50\,000 frågor på Stack Overflow) gick inte att läsa, så den
-räknas inte till någon sida.
+129 posterna (96,9 procent; kappa 0,73) och samma kategori för 106 av de
+116 som båda placerade i en (91,4 procent; kappa 0,84).
+Eftersom olika agenter gallrade olika poster är dessa kappavärden inte
+Cohens, som bara passar för två bedömare\autocite[27]{Hallgren2012}, och
+inte heller någon av de varianter för fler bedömare som samma källa
+nämner, utan kappaformeln tillämpad på tabellen över alla par av
+beslut, ett par per post.
+Bildtexten till \cref{tab:sok-help-answers} räknar samman 141 sådana par
+på samma 129 poster, varav 133 samstämmiga (94,3 procent; kappa 0,73):
+de 129 ovan och 12 där den samordnande agentens beslut utifrån
+fulltexten jämförs med en gallringsagents beslut utifrån
+sammanfattningen, varav åtta samstämmiga.
+Varje par räknas där som en egen jämförelse, fast paren på en post inte
+är oberoende av varandra.
+Bland de 129 posterna skilde sig de två gallringarna åt för fyra.
+Tre av dem behöll den första gallringen och uteslöt den andra: fulltexten
+avgjorde en till förmån för att behålla den (MSR-versionen av studien om
+biblioteksversioner) och en till förmån för att utesluta den (en post i
+Zenodo för en studie av lösningssnuttar, som bara innehåller data), och
+den tredje (studien av svaren på 50\,000 frågor på Stack Overflow) gick
+inte att läsa, så den räknas inte till någon sida.
 Den fjärde var en studie av studenters chattar med en
 språkmodell\autocite{Isa2026StudentLLM}, som den första gallringen
 uteslöt och den andra behöll med \emph{fulltext behövs}; enligt regeln
@@ -5421,13 +5435,13 @@ behöll, 34 sammanlagt, har ett beslut i den nya gallringen.
 \section{\ensv{Results}{Resultat}} % sync english=219c4a swedish=6e45f9
 \label{sec:help-answers-results}
 
-\begin{onlyin}{english} % sync english=65e6b1 swedish=2ade76
+\begin{onlyin}{english} % sync english=827a9a swedish=491dde
 Of the 2,650 records screened, eleven were kept, ten works.
 Five of them support the claim and one qualifies it; the other four are
 kept because their abstracts show that they code what answers contain,
 or, for one of them, because a thesis that cites it reports the
-languages it found per kind of task, which may be those of the code in
-the answers; since we could not read their full texts, we count them on
+languages it found for three kinds of task, which may be those of the
+code in the answers; since we could not read their full texts, we count them on
 neither side.
 One more record that bears on the claim was excluded as a dataset record.
 Neither the census of the counter queries, nor the census of Semantic
@@ -5440,9 +5454,9 @@ Av de 2\,650 poster som gallrades behölls elva, tio verk.
 Fem av dem stöder påståendet och ett kvalificerar det; de fyra andra är
 behållna för att deras sammanfattningar visar att de kodar vad svar
 innehåller, eller, för en av dem, för att en uppsats som citerar den
-anger de språk den fann per slag av uppgift, vilket kan vara språken i
-koden i svaren; eftersom vi inte kunde läsa deras fulltexter räknar vi
-dem inte till någon sida.
+anger de språk den fann för tre slag av uppgifter, vilket kan vara
+språken i koden i svaren; eftersom vi inte kunde läsa deras fulltexter
+räknar vi dem inte till någon sida.
 Ytterligare en post som rör påståendet uteslöts som datamängdspost.
 Varken totalundersökningen av motfrågorna, totalundersökningen av
 posterna från Semantic Scholar eller urvalet av resten innehöll någon
@@ -5861,7 +5875,7 @@ den dem vanliga, skulle meningen stå kvar med ett eget tal.
 \section{\ensv{Hits bearing on the claim}{Träffar som rör påståendet}} % sync english=b678a6 swedish=eaf510
 \label{sec:help-answers-hits}
 
-\begin{onlyin}{english} % sync english=1b7dc4 swedish=2a68ec
+\begin{onlyin}{english} % sync english=5771eb swedish=126767
 \Cref{tab:sok-help-answers} lists the records that the agents kept as
 bearing on the claim.
 Its caption counts works, not records: copies of one work share a row
@@ -5884,9 +5898,8 @@ Two works that the text cites are not in the table, because the session
 excludes them: the study of first-year students' chats and the thesis
 that reports on the study of developers' tasks, cited for what they
 report, not as evidence that bears on the claim.
-In a row that joins several copies, the year and a note such as
-\emph{dataset-record} may come from another copy of the work than the
-one that was kept.
+In a row that joins several copies, a note that comes from another copy
+of the work than the one that was kept is marked \emph{another copy}.
 \end{onlyin}
 \begin{onlyin}{swedish}
 \Cref{tab:sok-help-answers} listar de poster som agenterna behöll som
@@ -5911,9 +5924,8 @@ Två verk som texten citerar finns inte i tabellen, eftersom sessionen
 utesluter dem: studien av chattar från studenter i första året och
 uppsatsen som rapporterar om studien av utvecklares uppgifter, citerade
 för vad de rapporterar, inte som belägg som rör påståendet.
-I en rad som förenar flera kopior kan årtalet och en anteckning som
-\emph{dataset-record} komma från en annan kopia av verket än den som
-behölls.
+I en rad som förenar flera kopior är en anteckning som kommer från en
+annan kopia av verket än den som behölls märkt \emph{en annan kopia}.
 \end{onlyin}
 
 % Author's note (verification and reproduction):
@@ -5960,15 +5972,27 @@ behölls.
 %                     litteratursokning/help-answers-terminal-full(-sv)
 %                     (not hand-edited)
 %   provenance      : ltnotes.bib (CLAIM/FOUND-VIA/QUOTE/VERIFIED)
-%   caption         : exported with scholar main 62dd858 (#662): one
-%                     pooled agreement, the second screen against the
-%                     decision as it stood when it was recorded (125/129,
-%                     kappa 0.73); the text's figure compares with the
-%                     screeners' own first verdicts (from the session's
-%                     resets, also 125/129, other members; scholarcli
-%                     #665).  A row's year and notes may come from
-%                     another copy of the work (scholarcli #664, open):
-%                     the Hits paragraph says so.
+%   caption         : exported with scholar main 4cb61a8 (#665/#681,
+%                     #664) after `sessions mark-redo help-answers-terminal
+%                     --by "claims-bd-redo (appendix E)"` (run by the
+%                     coordinator, 2026-12-12; 105 verdicts of the
+%                     replaced screen left out): 141 pairs on 129
+%                     records, 133 agree, pooled-table kappa 0.733, 39
+%                     screener pairs, 5 status conflicts.  The 141 are
+%                     the 129 first/second-screen pairs (125 agree, kappa
+%                     0.734; category 106/116, kappa 0.84) plus 12 pairs
+%                     of appendix-e's full-text decisions with screeners
+%                     (8 agree), from `sessions agreement -f json`.  Rows
+%                     now take the kept copy's year and mark lent notes
+%                     (#664): Islam 2022 -> 2023, DevGPT 2023 -> 2024.
+%                     The caption's 5 status conflicts (8 conflicting
+%                     pairs, `sessions conflicts --status-only`) are on
+%                     Zenodo 5816299, 10.1109/iicai70155.2026.11621026,
+%                     10.1145/3772318.3793207 and 10.1145/3643991.3645075
+%                     (the text's four, among the 129 first/second-screen
+%                     pairs) and DevGPT 10.1145/3643991.3648400, which
+%                     differs only in the full-text pairs (appendix-e
+%                     kept it, both abstract screens excluded it).
 %   counts          : the caption counts works by category, the method
 %                     records by criterion; the Hits paragraph reconciles
 %                     them (from the CSV export, 2026-12-11)

@@ -7073,6 +7073,45 @@
   url         = {https://www.cs.ru.nl/bachelors-theses/2024/Yi%C4%9Fit_Batuhan_Yi%C4%9Fin___1082159___Developer-ChatGPT_Conversations_-_Analyzing_Developer_Prompts.pdf}
 }
 
+% === provenance: Hallgren2012 ===
+% CLAIM: Cohen's kappa is suited to two coders only; for three or more
+%   coders the tutorial names variants (Fleiss's kappa, Light's mean of
+%   pairwise kappas), so a kappa over a pooled table of many screeners'
+%   pairs is not Cohen's kappa.
+% FOUND-VIA: known item, named by the coordinating agent (team-lead) as
+%   the source of scholar's naming of the pooled kappa (#681); retrieved
+%   by DOI with scholar pdf fetch --text 10.20982/tqmp.08.1.p023
+%   (2026-12-12).
+% PICKED: a widely used tutorial on inter-rater reliability that states
+%   the two-coder limit and the multi-coder variants in one place.
+% QUOTE (p. 27): "The mathematical foundations of kappa provided by Cohen
+%   (1960) make this statistic only suitable for two coders"
+% QUOTE (p. 28): "For fully-crossed designs with three or more coders,
+%   Light (1971) suggests computing kappa for all coder pairs then using
+%   the arithmetic mean of these estimates to provide an overall index of
+%   agreement."
+% VERIFIED: full-text (the TQMP PDF in scholar's cache), 2026-12-12.
+% COUNTER: scholar search '("Cohen's kappa" OR "Cohen kappa") AND
+%   ("multiple raters" OR "more than two raters" OR "several raters" OR
+%   "multiple coders")' -p openalex -p s2 --in title-abstract -l 50
+%   (2026-12-12; s2 failed, rate limited; openalex 50 of 69, capped) --
+%   qualifies: generalisations of Cohen's kappa to several raters exist
+%   (Conger 1980, Berry and Mielke 1988; titles only, not read); the
+%   text claims only that the pooled-table kappa is neither Cohen's nor
+%   one of the variants this tutorial names.
+% DATE: 2026-12-12
+@article{Hallgren2012,
+  author  = {Hallgren, Kevin A.},
+  title   = {Computing Inter-Rater Reliability for Observational Data: An
+             Overview and Tutorial},
+  journal = {Tutorials in Quantitative Methods for Psychology},
+  volume  = {8},
+  number  = {1},
+  pages   = {23--34},
+  year    = {2012},
+  doi     = {10.20982/tqmp.08.1.p023}
+}
+
 % === provenance: BrownCaiDasGupta2001 ===
 % CLAIM: The Wilson interval is a recommended interval for a binomial
 %   proportion with a small sample (the source of the interval that
