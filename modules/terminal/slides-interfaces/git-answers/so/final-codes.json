@@ -1,0 +1,4144 @@
+{
+ "final": {
+  "S001": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S002": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S003": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S004": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S005": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S006": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S007": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S008": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S009": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S010": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S011": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S012": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S013": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S014": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S015": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S016": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S017": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S018": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S019": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S020": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S021": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S022": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S023": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S024": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S025": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S026": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S027": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S028": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S029": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S030": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S031": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S032": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S033": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S034": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S035": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S036": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S037": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S038": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S039": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S040": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S041": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S042": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S043": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S044": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S045": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S046": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S047": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S048": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S049": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S050": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S051": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S052": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S053": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S054": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S055": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S056": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S057": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S058": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S059": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S060": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S061": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S062": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S063": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S064": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S065": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S066": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S067": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S068": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S069": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S070": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S071": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S072": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S073": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S074": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S075": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "both",
+   "source": "agreed"
+  },
+  "S076": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S077": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S078": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S079": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S080": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S081": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S082": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S083": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S084": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S085": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S086": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S087": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S088": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S089": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S090": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S091": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S092": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S093": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S094": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S095": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S096": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S097": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S098": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S099": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S100": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S101": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S102": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S103": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S104": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S105": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S106": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S107": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S108": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S109": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S110": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S111": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S112": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S113": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S114": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S115": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "both",
+   "source": "agreed"
+  },
+  "S116": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S117": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S118": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S119": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S120": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S121": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S122": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S123": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S124": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S125": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S126": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S127": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S128": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S129": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S130": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S131": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S132": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S133": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S134": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S135": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S136": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S137": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S138": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S139": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S140": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S141": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S142": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S143": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S144": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S145": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S146": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S147": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S148": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S149": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S150": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S151": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S152": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S153": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S154": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S155": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S156": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S157": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S158": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S159": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S160": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S161": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S162": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S163": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S164": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "both",
+   "source": "third"
+  },
+  "S165": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S166": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S167": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S168": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "both",
+   "source": "agreed"
+  },
+  "S169": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S170": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S171": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S172": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S173": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S174": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S175": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S176": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S177": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S178": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S179": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S180": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S181": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S182": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S183": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S184": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S185": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S186": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S187": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S188": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S189": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S190": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S191": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S192": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S193": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S194": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S195": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S196": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S197": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S198": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S199": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S200": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S201": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S202": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S203": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S204": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S205": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S206": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "both",
+   "source": "agreed"
+  },
+  "S207": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S208": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S209": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S210": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S211": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S212": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S213": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S214": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S215": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S216": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S217": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S218": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S219": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S220": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S221": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S222": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S223": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S224": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S225": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S226": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S227": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "both",
+   "source": "third"
+  },
+  "S228": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S229": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S230": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S231": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S232": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S233": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S234": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S235": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S236": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S237": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S238": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S239": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S240": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S241": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S242": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S243": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S244": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S245": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "both",
+   "source": "agreed"
+  },
+  "S246": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S247": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S248": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S249": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S250": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S251": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S252": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S253": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S254": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S255": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S256": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S257": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S258": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S259": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S260": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S261": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S262": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S263": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S264": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S265": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S266": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S267": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S268": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S269": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S270": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S271": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S272": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S273": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S274": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S275": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S276": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S277": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S278": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S279": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S280": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S281": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S282": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S283": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S284": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S285": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S286": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S287": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S288": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S289": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S290": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S291": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S292": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S293": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S294": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S295": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S296": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S297": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S298": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S299": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S300": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S301": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S302": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S303": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S304": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S305": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S306": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S307": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S308": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S309": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S310": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S311": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S312": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S313": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S314": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S315": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S316": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S317": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S318": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S319": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S320": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S321": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S322": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S323": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S324": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S325": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S326": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S327": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S328": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S329": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S330": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S331": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S332": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S333": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S334": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S335": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "both",
+   "source": "agreed"
+  },
+  "S336": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S337": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S338": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S339": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S340": {
+   "C": "0",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "agreed"
+  },
+  "S341": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S342": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S343": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S344": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S345": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S346": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S347": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S348": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S349": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S350": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S351": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S352": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S353": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S354": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S355": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S356": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S357": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S358": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S359": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S360": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S361": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S362": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S363": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S364": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S365": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S366": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S367": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S368": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S369": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S370": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S371": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S372": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S373": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S374": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S375": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S376": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S377": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S378": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S379": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S380": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "1",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S381": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S382": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S383": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "1",
+   "F": "1",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S384": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S385": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S386": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S387": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S388": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S389": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S390": {
+   "C": "1",
+   "G": "1",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "both",
+   "source": "third"
+  },
+  "S391": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S392": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S393": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S394": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S395": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S396": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S397": {
+   "C": "0",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S398": {
+   "C": "0",
+   "G": "1",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "gui-only",
+   "source": "third"
+  },
+  "S399": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "1",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S400": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S401": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S402": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S403": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "1",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S404": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S405": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "shell",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S406": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S407": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S408": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "0",
+   "K": "-",
+   "CAT": "neither",
+   "source": "agreed"
+  },
+  "S409": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S410": {
+   "C": "0",
+   "G": "0",
+   "X": "0",
+   "L": "0",
+   "F": "1",
+   "K": "-",
+   "CAT": "neither",
+   "source": "third"
+  },
+  "S411": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "both",
+   "CAT": "command-only",
+   "source": "third"
+  },
+  "S412": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S413": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "0",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  },
+  "S414": {
+   "C": "1",
+   "G": "0",
+   "X": "1",
+   "L": "1",
+   "F": "0",
+   "K": "git",
+   "CAT": "command-only",
+   "source": "agreed"
+  }
+ }
+}

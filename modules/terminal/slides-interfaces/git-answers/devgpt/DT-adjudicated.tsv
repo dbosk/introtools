@@ -1,0 +1,12 @@
+D020	0	1	0	0	1	-	gui-only	-	0.6
+D032	0	0	1	0	0	-	neither	-	0.55
+D033	0	1	1	0	1	-	gui-only	-	0.55
+D047	0	0	0	0	0	-	neither	-	0.55
+D074	0	0	1	0	0	-	neither	-	0.7
+D082	0	0	0	0	1	-	neither	-	0.65
+D196	1	0	1	0	0	both	command-only	-	0.55
+D220	0	0	0	0	0	-	neither	-	0.75
+D227	0	0	1	0	0	-	neither	-	0.75
+D232	0	0	0	0	0	-	neither	-	0.75
+D324	1	0	1	0	1	both	command-only	-	0.8
+D339	1	0	1	0	1	shell	command-only	-	0.8

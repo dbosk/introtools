@@ -1,0 +1,4142 @@
+[
+ {
+  "item": "S001",
+  "question_id": 38816663,
+  "answer_id": 38817376,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470590428,
+  "fetched": true
+ },
+ {
+  "item": "S002",
+  "question_id": 78318728,
+  "answer_id": 78327538,
+  "group": "day",
+  "day": "2024-04-12",
+  "stratum": "2023-",
+  "creation_date": 1712956118,
+  "fetched": true
+ },
+ {
+  "item": "S003",
+  "question_id": 70828878,
+  "answer_id": 70830818,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1642996901,
+  "fetched": true
+ },
+ {
+  "item": "S004",
+  "question_id": 14514876,
+  "answer_id": 14515124,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359084537,
+  "fetched": true
+ },
+ {
+  "item": "S005",
+  "question_id": 70365680,
+  "answer_id": 70463138,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639579604,
+  "fetched": true
+ },
+ {
+  "item": "S006",
+  "question_id": 54775638,
+  "answer_id": 54779683,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1550613809,
+  "fetched": true
+ },
+ {
+  "item": "S007",
+  "question_id": 5011259,
+  "answer_id": 5113829,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297816922,
+  "fetched": true
+ },
+ {
+  "item": "S008",
+  "question_id": 25271116,
+  "answer_id": 25271158,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407866589,
+  "fetched": true
+ },
+ {
+  "item": "S009",
+  "question_id": 25270430,
+  "answer_id": 25271308,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407864306,
+  "fetched": true
+ },
+ {
+  "item": "S010",
+  "question_id": 10050861,
+  "answer_id": 10053288,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333761007,
+  "fetched": true
+ },
+ {
+  "item": "S011",
+  "question_id": 76468836,
+  "answer_id": 76716961,
+  "group": "day",
+  "day": "2023-06-13",
+  "stratum": "2023-",
+  "creation_date": 1686691591,
+  "fetched": true
+ },
+ {
+  "item": "S012",
+  "question_id": 54571369,
+  "answer_id": 54580866,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549535753,
+  "fetched": true
+ },
+ {
+  "item": "S013",
+  "question_id": 56608654,
+  "answer_id": 56608721,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560586583,
+  "fetched": true
+ },
+ {
+  "item": "S014",
+  "question_id": 25261741,
+  "answer_id": 25502500,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407838472,
+  "fetched": true
+ },
+ {
+  "item": "S015",
+  "question_id": 14526045,
+  "answer_id": 14526209,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359131233,
+  "fetched": true
+ },
+ {
+  "item": "S016",
+  "question_id": 3139029,
+  "answer_id": 3139292,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277800304,
+  "fetched": true
+ },
+ {
+  "item": "S017",
+  "question_id": 5012086,
+  "answer_id": 5012124,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297825309,
+  "fetched": true
+ },
+ {
+  "item": "S018",
+  "question_id": 54577328,
+  "answer_id": 54621638,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549555138,
+  "fetched": true
+ },
+ {
+  "item": "S019",
+  "question_id": 5757187,
+  "answer_id": 5757537,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303487330,
+  "fetched": true
+ },
+ {
+  "item": "S020",
+  "question_id": 43567405,
+  "answer_id": 43567464,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1492921884,
+  "fetched": true
+ },
+ {
+  "item": "S021",
+  "question_id": 78313761,
+  "answer_id": 78313963,
+  "group": "day",
+  "day": "2024-04-12",
+  "stratum": "2023-",
+  "creation_date": 1712886426,
+  "fetched": true
+ },
+ {
+  "item": "S022",
+  "question_id": 56608639,
+  "answer_id": 56608711,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560586429,
+  "fetched": true
+ },
+ {
+  "item": "S023",
+  "question_id": 26898511,
+  "answer_id": 26904021,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1415834276,
+  "fetched": true
+ },
+ {
+  "item": "S024",
+  "question_id": 47859299,
+  "answer_id": 47862987,
+  "group": "day",
+  "day": "2017-12-17",
+  "stratum": "2013-17",
+  "creation_date": 1513543664,
+  "fetched": true
+ },
+ {
+  "item": "S025",
+  "question_id": 66703611,
+  "answer_id": 66703734,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1616136197,
+  "fetched": true
+ },
+ {
+  "item": "S026",
+  "question_id": 8306741,
+  "answer_id": 9175939,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1322547775,
+  "fetched": true
+ },
+ {
+  "item": "S027",
+  "question_id": 67639443,
+  "answer_id": 67639639,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1621609544,
+  "fetched": true
+ },
+ {
+  "item": "S028",
+  "question_id": 70360083,
+  "answer_id": 70360132,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639554739,
+  "fetched": true
+ },
+ {
+  "item": "S029",
+  "question_id": 78216866,
+  "answer_id": 78216923,
+  "group": "day",
+  "day": "2024-03-25",
+  "stratum": "2023-",
+  "creation_date": 1711334935,
+  "fetched": true
+ },
+ {
+  "item": "S030",
+  "question_id": 56609204,
+  "answer_id": 56609945,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560591830,
+  "fetched": true
+ },
+ {
+  "item": "S031",
+  "question_id": 75239009,
+  "answer_id": 75245396,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674675380,
+  "fetched": true
+ },
+ {
+  "item": "S032",
+  "question_id": 21951123,
+  "answer_id": 21951155,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393053288,
+  "fetched": true
+ },
+ {
+  "item": "S033",
+  "question_id": 54571781,
+  "answer_id": 54578755,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549537140,
+  "fetched": true
+ },
+ {
+  "item": "S034",
+  "question_id": 38815839,
+  "answer_id": 38817091,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470584912,
+  "fetched": true
+ },
+ {
+  "item": "S035",
+  "question_id": 78219026,
+  "answer_id": 78224318,
+  "group": "day",
+  "day": "2024-03-25",
+  "stratum": "2023-",
+  "creation_date": 1711369196,
+  "fetched": true
+ },
+ {
+  "item": "S036",
+  "question_id": 75526828,
+  "answer_id": 75527102,
+  "group": "day",
+  "day": "2023-02-21",
+  "stratum": "2023-",
+  "creation_date": 1677021355,
+  "fetched": true
+ },
+ {
+  "item": "S037",
+  "question_id": 14513349,
+  "answer_id": 14529150,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359073623,
+  "fetched": true
+ },
+ {
+  "item": "S038",
+  "question_id": 44503597,
+  "answer_id": 44504613,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1497282399,
+  "fetched": true
+ },
+ {
+  "item": "S039",
+  "question_id": 14527550,
+  "answer_id": 14527629,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359136396,
+  "fetched": true
+ },
+ {
+  "item": "S040",
+  "question_id": 25267989,
+  "answer_id": 25268018,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407856439,
+  "fetched": true
+ },
+ {
+  "item": "S041",
+  "question_id": 56608948,
+  "answer_id": 56611693,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560589450,
+  "fetched": true
+ },
+ {
+  "item": "S042",
+  "question_id": 20167244,
+  "answer_id": 20167285,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385237150,
+  "fetched": true
+ },
+ {
+  "item": "S043",
+  "question_id": 3137096,
+  "answer_id": 3137160,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277771555,
+  "fetched": true
+ },
+ {
+  "item": "S044",
+  "question_id": 14523876,
+  "answer_id": 14524320,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359124342,
+  "fetched": true
+ },
+ {
+  "item": "S045",
+  "question_id": 25260886,
+  "answer_id": 25262447,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407836022,
+  "fetched": true
+ },
+ {
+  "item": "S046",
+  "question_id": 41190623,
+  "answer_id": 41193166,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481913849,
+  "fetched": true
+ },
+ {
+  "item": "S047",
+  "question_id": 20160503,
+  "answer_id": 20160533,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385197332,
+  "fetched": true
+ },
+ {
+  "item": "S048",
+  "question_id": 69982552,
+  "answer_id": 69982594,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1637023253,
+  "fetched": true
+ },
+ {
+  "item": "S049",
+  "question_id": 9745658,
+  "answer_id": 9749667,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1331939511,
+  "fetched": true
+ },
+ {
+  "item": "S050",
+  "question_id": 69601982,
+  "answer_id": 69612502,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634453625,
+  "fetched": true
+ },
+ {
+  "item": "S051",
+  "question_id": 71905946,
+  "answer_id": 71906102,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1650234632,
+  "fetched": true
+ },
+ {
+  "item": "S052",
+  "question_id": 21576435,
+  "answer_id": 21577634,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1391600938,
+  "fetched": true
+ },
+ {
+  "item": "S053",
+  "question_id": 75229384,
+  "answer_id": 75265037,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674616443,
+  "fetched": true
+ },
+ {
+  "item": "S054",
+  "question_id": 65855361,
+  "answer_id": 65855707,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1611371570,
+  "fetched": true
+ },
+ {
+  "item": "S055",
+  "question_id": 47859044,
+  "answer_id": 47859065,
+  "group": "day",
+  "day": "2017-12-17",
+  "stratum": "2013-17",
+  "creation_date": 1513541733,
+  "fetched": true
+ },
+ {
+  "item": "S056",
+  "question_id": 21955941,
+  "answer_id": 21955978,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393080976,
+  "fetched": true
+ },
+ {
+  "item": "S057",
+  "question_id": 14520130,
+  "answer_id": 14522758,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359110528,
+  "fetched": true
+ },
+ {
+  "item": "S058",
+  "question_id": 75230455,
+  "answer_id": 75231101,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674628744,
+  "fetched": true
+ },
+ {
+  "item": "S059",
+  "question_id": 5014554,
+  "answer_id": 5014721,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297847781,
+  "fetched": true
+ },
+ {
+  "item": "S060",
+  "question_id": 25262521,
+  "answer_id": 25270393,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407840951,
+  "fetched": true
+ },
+ {
+  "item": "S061",
+  "question_id": 70365957,
+  "answer_id": 70477057,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639580843,
+  "fetched": true
+ },
+ {
+  "item": "S062",
+  "question_id": 69603591,
+  "answer_id": 69606334,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634467918,
+  "fetched": true
+ },
+ {
+  "item": "S063",
+  "question_id": 79334246,
+  "answer_id": 79334268,
+  "group": "day",
+  "day": "2025-01-06",
+  "stratum": "2023-",
+  "creation_date": 1736194955,
+  "fetched": true
+ },
+ {
+  "item": "S064",
+  "question_id": 41194362,
+  "answer_id": 41194363,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481922076,
+  "fetched": true
+ },
+ {
+  "item": "S065",
+  "question_id": 75237688,
+  "answer_id": 78606828,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674667599,
+  "fetched": true
+ },
+ {
+  "item": "S066",
+  "question_id": 28227828,
+  "answer_id": 28227934,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1422581543,
+  "fetched": true
+ },
+ {
+  "item": "S067",
+  "question_id": 5013894,
+  "answer_id": 5017160,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297843209,
+  "fetched": true
+ },
+ {
+  "item": "S068",
+  "question_id": 13174571,
+  "answer_id": 14498547,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1351763617,
+  "fetched": true
+ },
+ {
+  "item": "S069",
+  "question_id": 20169348,
+  "answer_id": 20169377,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385250287,
+  "fetched": true
+ },
+ {
+  "item": "S070",
+  "question_id": 79697445,
+  "answer_id": 79701173,
+  "group": "day",
+  "day": "2025-07-10",
+  "stratum": "2023-",
+  "creation_date": 1752170373,
+  "fetched": true
+ },
+ {
+  "item": "S071",
+  "question_id": 33315856,
+  "answer_id": 35782566,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1445673368,
+  "fetched": true
+ },
+ {
+  "item": "S072",
+  "question_id": 79550865,
+  "answer_id": 79551110,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1743602843,
+  "fetched": true
+ },
+ {
+  "item": "S073",
+  "question_id": 21954049,
+  "answer_id": 21954528,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393070573,
+  "fetched": true
+ },
+ {
+  "item": "S074",
+  "question_id": 21949074,
+  "answer_id": 21954767,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393038244,
+  "fetched": true
+ },
+ {
+  "item": "S075",
+  "question_id": 25259221,
+  "answer_id": 25259370,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407831016,
+  "fetched": true
+ },
+ {
+  "item": "S076",
+  "question_id": 25254544,
+  "answer_id": 25267413,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407804042,
+  "fetched": true
+ },
+ {
+  "item": "S077",
+  "question_id": 20827794,
+  "answer_id": 20827854,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1388336805,
+  "fetched": true
+ },
+ {
+  "item": "S078",
+  "question_id": 3142419,
+  "answer_id": 3142821,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277826882,
+  "fetched": true
+ },
+ {
+  "item": "S079",
+  "question_id": 51333724,
+  "answer_id": 51333782,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1531522236,
+  "fetched": true
+ },
+ {
+  "item": "S080",
+  "question_id": 42301119,
+  "answer_id": 42302623,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1487343893,
+  "fetched": true
+ },
+ {
+  "item": "S081",
+  "question_id": 5016862,
+  "answer_id": 5064713,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297862062,
+  "fetched": true
+ },
+ {
+  "item": "S082",
+  "question_id": 25275635,
+  "answer_id": 25277596,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407885422,
+  "fetched": true
+ },
+ {
+  "item": "S083",
+  "question_id": 56613968,
+  "answer_id": 56614245,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560630777,
+  "fetched": true
+ },
+ {
+  "item": "S084",
+  "question_id": 76465031,
+  "answer_id": 76562675,
+  "group": "day",
+  "day": "2023-06-13",
+  "stratum": "2023-",
+  "creation_date": 1686659793,
+  "fetched": true
+ },
+ {
+  "item": "S085",
+  "question_id": 56614146,
+  "answer_id": 56614662,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560632504,
+  "fetched": true
+ },
+ {
+  "item": "S086",
+  "question_id": 5015732,
+  "answer_id": 5015784,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297855004,
+  "fetched": true
+ },
+ {
+  "item": "S087",
+  "question_id": 70363996,
+  "answer_id": 70371672,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639572616,
+  "fetched": true
+ },
+ {
+  "item": "S088",
+  "question_id": 78315734,
+  "answer_id": 78317342,
+  "group": "day",
+  "day": "2024-04-12",
+  "stratum": "2023-",
+  "creation_date": 1712918757,
+  "fetched": true
+ },
+ {
+  "item": "S089",
+  "question_id": 13914755,
+  "answer_id": 14036048,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1355749426,
+  "fetched": true
+ },
+ {
+  "item": "S090",
+  "question_id": 14526760,
+  "answer_id": 14527002,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359133475,
+  "fetched": true
+ },
+ {
+  "item": "S091",
+  "question_id": 14518594,
+  "answer_id": 15632615,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359105033,
+  "fetched": true
+ },
+ {
+  "item": "S092",
+  "question_id": 60723156,
+  "answer_id": 79119032,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1584450776,
+  "fetched": true
+ },
+ {
+  "item": "S093",
+  "question_id": 76846410,
+  "answer_id": 76847630,
+  "group": "day",
+  "day": "2023-08-06",
+  "stratum": "2023-",
+  "creation_date": 1691333154,
+  "fetched": true
+ },
+ {
+  "item": "S094",
+  "question_id": 56611214,
+  "answer_id": 56612000,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560608558,
+  "fetched": true
+ },
+ {
+  "item": "S095",
+  "question_id": 20163026,
+  "answer_id": 20174534,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385214122,
+  "fetched": true
+ },
+ {
+  "item": "S096",
+  "question_id": 5755449,
+  "answer_id": 5756852,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303475748,
+  "fetched": true
+ },
+ {
+  "item": "S097",
+  "question_id": 14513278,
+  "answer_id": 14513325,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359073191,
+  "fetched": true
+ },
+ {
+  "item": "S098",
+  "question_id": 70311892,
+  "answer_id": 70340518,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1639184468,
+  "fetched": true
+ },
+ {
+  "item": "S099",
+  "question_id": 5015815,
+  "answer_id": 5016528,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297855524,
+  "fetched": true
+ },
+ {
+  "item": "S100",
+  "question_id": 21948894,
+  "answer_id": 21949101,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393036580,
+  "fetched": true
+ },
+ {
+  "item": "S101",
+  "question_id": 5020305,
+  "answer_id": 5020383,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297879560,
+  "fetched": true
+ },
+ {
+  "item": "S102",
+  "question_id": 56608188,
+  "answer_id": 56608203,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560582588,
+  "fetched": true
+ },
+ {
+  "item": "S103",
+  "question_id": 14517343,
+  "answer_id": 14523986,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359099089,
+  "fetched": true
+ },
+ {
+  "item": "S104",
+  "question_id": 5012015,
+  "answer_id": 5012190,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297824521,
+  "fetched": true
+ },
+ {
+  "item": "S105",
+  "question_id": 37625790,
+  "answer_id": 37625841,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1465007766,
+  "fetched": true
+ },
+ {
+  "item": "S106",
+  "question_id": 41179045,
+  "answer_id": 41360450,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481872158,
+  "fetched": true
+ },
+ {
+  "item": "S107",
+  "question_id": 75463328,
+  "answer_id": 75466484,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1676481581,
+  "fetched": true
+ },
+ {
+  "item": "S108",
+  "question_id": 5751790,
+  "answer_id": 5761548,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303440037,
+  "fetched": true
+ },
+ {
+  "item": "S109",
+  "question_id": 56612400,
+  "answer_id": 56612449,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560617799,
+  "fetched": true
+ },
+ {
+  "item": "S110",
+  "question_id": 41179284,
+  "answer_id": 41183410,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481873302,
+  "fetched": true
+ },
+ {
+  "item": "S111",
+  "question_id": 38814518,
+  "answer_id": 39154793,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470575670,
+  "fetched": true
+ },
+ {
+  "item": "S112",
+  "question_id": 75728724,
+  "answer_id": 75765454,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1678762701,
+  "fetched": true
+ },
+ {
+  "item": "S113",
+  "question_id": 69133833,
+  "answer_id": 69134005,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1631284381,
+  "fetched": true
+ },
+ {
+  "item": "S114",
+  "question_id": 33737808,
+  "answer_id": 33738082,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1447684333,
+  "fetched": true
+ },
+ {
+  "item": "S115",
+  "question_id": 68193573,
+  "answer_id": 68195586,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1625051078,
+  "fetched": true
+ },
+ {
+  "item": "S116",
+  "question_id": 74200395,
+  "answer_id": 74209310,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1666733334,
+  "fetched": true
+ },
+ {
+  "item": "S117",
+  "question_id": 20158451,
+  "answer_id": 20159103,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385179916,
+  "fetched": true
+ },
+ {
+  "item": "S118",
+  "question_id": 75985023,
+  "answer_id": 75985068,
+  "group": "day",
+  "day": "2023-04-11",
+  "stratum": "2023-",
+  "creation_date": 1681210038,
+  "fetched": true
+ },
+ {
+  "item": "S119",
+  "question_id": 14112145,
+  "answer_id": 14112521,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1357058234,
+  "fetched": true
+ },
+ {
+  "item": "S120",
+  "question_id": 5753203,
+  "answer_id": 6273572,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303457097,
+  "fetched": true
+ },
+ {
+  "item": "S121",
+  "question_id": 10058068,
+  "answer_id": 10058070,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333830409,
+  "fetched": true
+ },
+ {
+  "item": "S122",
+  "question_id": 78221041,
+  "answer_id": 78221764,
+  "group": "day",
+  "day": "2024-03-25",
+  "stratum": "2023-",
+  "creation_date": 1711391000,
+  "fetched": true
+ },
+ {
+  "item": "S123",
+  "question_id": 24975043,
+  "answer_id": 47441546,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1406404876,
+  "fetched": true
+ },
+ {
+  "item": "S124",
+  "question_id": 3139223,
+  "answer_id": 3139852,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277802202,
+  "fetched": true
+ },
+ {
+  "item": "S125",
+  "question_id": 14516304,
+  "answer_id": 14516461,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359094139,
+  "fetched": true
+ },
+ {
+  "item": "S126",
+  "question_id": 5760331,
+  "answer_id": 5763370,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303508334,
+  "fetched": true
+ },
+ {
+  "item": "S127",
+  "question_id": 20163247,
+  "answer_id": 20163281,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385215309,
+  "fetched": true
+ },
+ {
+  "item": "S128",
+  "question_id": 41176495,
+  "answer_id": 41178193,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481856220,
+  "fetched": true
+ },
+ {
+  "item": "S129",
+  "question_id": 60704252,
+  "answer_id": 60719046,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1584354613,
+  "fetched": true
+ },
+ {
+  "item": "S130",
+  "question_id": 54565354,
+  "answer_id": 78262473,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549505706,
+  "fetched": true
+ },
+ {
+  "item": "S131",
+  "question_id": 21956750,
+  "answer_id": 21992270,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393085132,
+  "fetched": true
+ },
+ {
+  "item": "S132",
+  "question_id": 54582518,
+  "answer_id": 54621172,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549574604,
+  "fetched": true
+ },
+ {
+  "item": "S133",
+  "question_id": 25254694,
+  "answer_id": 25272388,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407805454,
+  "fetched": true
+ },
+ {
+  "item": "S134",
+  "question_id": 14529370,
+  "answer_id": 14529398,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359143617,
+  "fetched": true
+ },
+ {
+  "item": "S135",
+  "question_id": 10058155,
+  "answer_id": 10058180,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333830994,
+  "fetched": true
+ },
+ {
+  "item": "S136",
+  "question_id": 25258815,
+  "answer_id": 25258893,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407829575,
+  "fetched": true
+ },
+ {
+  "item": "S137",
+  "question_id": 20163195,
+  "answer_id": 20163254,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385215038,
+  "fetched": true
+ },
+ {
+  "item": "S138",
+  "question_id": 35329390,
+  "answer_id": 35332061,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1455155186,
+  "fetched": true
+ },
+ {
+  "item": "S139",
+  "question_id": 3140715,
+  "answer_id": 3141912,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277815635,
+  "fetched": true
+ },
+ {
+  "item": "S140",
+  "question_id": 69601622,
+  "answer_id": 69601638,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634449334,
+  "fetched": true
+ },
+ {
+  "item": "S141",
+  "question_id": 63636504,
+  "answer_id": 63647344,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1598627507,
+  "fetched": true
+ },
+ {
+  "item": "S142",
+  "question_id": 76847728,
+  "answer_id": 76848028,
+  "group": "day",
+  "day": "2023-08-06",
+  "stratum": "2023-",
+  "creation_date": 1691354848,
+  "fetched": true
+ },
+ {
+  "item": "S143",
+  "question_id": 71496355,
+  "answer_id": 71510213,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1647430360,
+  "fetched": true
+ },
+ {
+  "item": "S144",
+  "question_id": 73207972,
+  "answer_id": 73209215,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1659445079,
+  "fetched": true
+ },
+ {
+  "item": "S145",
+  "question_id": 14517186,
+  "answer_id": 14519002,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359098423,
+  "fetched": true
+ },
+ {
+  "item": "S146",
+  "question_id": 41175985,
+  "answer_id": 41191562,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481851770,
+  "fetched": true
+ },
+ {
+  "item": "S147",
+  "question_id": 75233182,
+  "answer_id": 75233685,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674645461,
+  "fetched": true
+ },
+ {
+  "item": "S148",
+  "question_id": 14529718,
+  "answer_id": 14530894,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359145175,
+  "fetched": true
+ },
+ {
+  "item": "S149",
+  "question_id": 54600972,
+  "answer_id": 54601890,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1549664038,
+  "fetched": true
+ },
+ {
+  "item": "S150",
+  "question_id": 38814278,
+  "answer_id": 38814396,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470573897,
+  "fetched": true
+ },
+ {
+  "item": "S151",
+  "question_id": 77467106,
+  "answer_id": 77467244,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1699742317,
+  "fetched": true
+ },
+ {
+  "item": "S152",
+  "question_id": 3139934,
+  "answer_id": 3139952,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277808670,
+  "fetched": true
+ },
+ {
+  "item": "S153",
+  "question_id": 10058112,
+  "answer_id": 10058381,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333830701,
+  "fetched": true
+ },
+ {
+  "item": "S154",
+  "question_id": 54577032,
+  "answer_id": 54577104,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549554205,
+  "fetched": true
+ },
+ {
+  "item": "S155",
+  "question_id": 46711544,
+  "answer_id": 46712106,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1507816702,
+  "fetched": true
+ },
+ {
+  "item": "S156",
+  "question_id": 11601389,
+  "answer_id": 41538116,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1342969644,
+  "fetched": true
+ },
+ {
+  "item": "S157",
+  "question_id": 70362171,
+  "answer_id": 70363317,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639564488,
+  "fetched": true
+ },
+ {
+  "item": "S158",
+  "question_id": 69606141,
+  "answer_id": 69612072,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634486364,
+  "fetched": true
+ },
+ {
+  "item": "S159",
+  "question_id": 69600907,
+  "answer_id": 69601046,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634437953,
+  "fetched": true
+ },
+ {
+  "item": "S160",
+  "question_id": 3143573,
+  "answer_id": 3143658,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277835774,
+  "fetched": true
+ },
+ {
+  "item": "S161",
+  "question_id": 14515284,
+  "answer_id": 14515393,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359087568,
+  "fetched": true
+ },
+ {
+  "item": "S162",
+  "question_id": 25274419,
+  "answer_id": 25274454,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407879207,
+  "fetched": true
+ },
+ {
+  "item": "S163",
+  "question_id": 54571015,
+  "answer_id": 54944863,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549534568,
+  "fetched": true
+ },
+ {
+  "item": "S164",
+  "question_id": 14106981,
+  "answer_id": 14128624,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1356999365,
+  "fetched": true
+ },
+ {
+  "item": "S165",
+  "question_id": 30088957,
+  "answer_id": 30091998,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1430952122,
+  "fetched": true
+ },
+ {
+  "item": "S166",
+  "question_id": 20168639,
+  "answer_id": 20168775,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385245359,
+  "fetched": true
+ },
+ {
+  "item": "S167",
+  "question_id": 65310815,
+  "answer_id": 65311569,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1608053489,
+  "fetched": true
+ },
+ {
+  "item": "S168",
+  "question_id": 57710165,
+  "answer_id": 57742793,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1567081510,
+  "fetched": true
+ },
+ {
+  "item": "S169",
+  "question_id": 75228724,
+  "answer_id": 75228747,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674607348,
+  "fetched": true
+ },
+ {
+  "item": "S170",
+  "question_id": 75990435,
+  "answer_id": 75990491,
+  "group": "day",
+  "day": "2023-04-11",
+  "stratum": "2023-",
+  "creation_date": 1681250477,
+  "fetched": true
+ },
+ {
+  "item": "S171",
+  "question_id": 75517105,
+  "answer_id": 75518105,
+  "group": "day",
+  "day": "2023-02-21",
+  "stratum": "2023-",
+  "creation_date": 1676962277,
+  "fetched": true
+ },
+ {
+  "item": "S172",
+  "question_id": 20168942,
+  "answer_id": 20172763,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385247271,
+  "fetched": true
+ },
+ {
+  "item": "S173",
+  "question_id": 41186417,
+  "answer_id": 41187328,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481898201,
+  "fetched": true
+ },
+ {
+  "item": "S174",
+  "question_id": 53789443,
+  "answer_id": 53789462,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1544846853,
+  "fetched": true
+ },
+ {
+  "item": "S175",
+  "question_id": 59543712,
+  "answer_id": 63562967,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1577792709,
+  "fetched": true
+ },
+ {
+  "item": "S176",
+  "question_id": 25265528,
+  "answer_id": 36528357,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407850018,
+  "fetched": true
+ },
+ {
+  "item": "S177",
+  "question_id": 79930330,
+  "answer_id": 79930501,
+  "group": "day",
+  "day": "2026-04-22",
+  "stratum": "2023-",
+  "creation_date": 1776890523,
+  "fetched": true
+ },
+ {
+  "item": "S178",
+  "question_id": 35455505,
+  "answer_id": 35456051,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1455708705,
+  "fetched": true
+ },
+ {
+  "item": "S179",
+  "question_id": 61101224,
+  "answer_id": 61101453,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1586350628,
+  "fetched": true
+ },
+ {
+  "item": "S180",
+  "question_id": 76846713,
+  "answer_id": 77097751,
+  "group": "day",
+  "day": "2023-08-06",
+  "stratum": "2023-",
+  "creation_date": 1691338000,
+  "fetched": true
+ },
+ {
+  "item": "S181",
+  "question_id": 14529858,
+  "answer_id": 14529907,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359145690,
+  "fetched": true
+ },
+ {
+  "item": "S182",
+  "question_id": 10051003,
+  "answer_id": 10053191,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333762601,
+  "fetched": true
+ },
+ {
+  "item": "S183",
+  "question_id": 69604496,
+  "answer_id": 69604540,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634474923,
+  "fetched": true
+ },
+ {
+  "item": "S184",
+  "question_id": 25260926,
+  "answer_id": 25261149,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407836103,
+  "fetched": true
+ },
+ {
+  "item": "S185",
+  "question_id": 69605003,
+  "answer_id": 69606299,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634478887,
+  "fetched": true
+ },
+ {
+  "item": "S186",
+  "question_id": 14107367,
+  "answer_id": 14107407,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1357005477,
+  "fetched": true
+ },
+ {
+  "item": "S187",
+  "question_id": 49848902,
+  "answer_id": 49849721,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1523846171,
+  "fetched": true
+ },
+ {
+  "item": "S188",
+  "question_id": 77517861,
+  "answer_id": 77518943,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1700501302,
+  "fetched": true
+ },
+ {
+  "item": "S189",
+  "question_id": 20165252,
+  "answer_id": 20184033,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385226310,
+  "fetched": true
+ },
+ {
+  "item": "S190",
+  "question_id": 44372324,
+  "answer_id": 49720414,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1496676424,
+  "fetched": true
+ },
+ {
+  "item": "S191",
+  "question_id": 70364405,
+  "answer_id": 70364478,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639574338,
+  "fetched": true
+ },
+ {
+  "item": "S192",
+  "question_id": 53230110,
+  "answer_id": 53231037,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1541782401,
+  "fetched": true
+ },
+ {
+  "item": "S193",
+  "question_id": 41193104,
+  "answer_id": 41193963,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481926004,
+  "fetched": true
+ },
+ {
+  "item": "S194",
+  "question_id": 21956992,
+  "answer_id": 21957545,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393086401,
+  "fetched": true
+ },
+ {
+  "item": "S195",
+  "question_id": 38818519,
+  "answer_id": 38818594,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470603732,
+  "fetched": true
+ },
+ {
+  "item": "S196",
+  "question_id": 5751567,
+  "answer_id": 5751751,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303437192,
+  "fetched": true
+ },
+ {
+  "item": "S197",
+  "question_id": 70364942,
+  "answer_id": 70375070,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639576641,
+  "fetched": true
+ },
+ {
+  "item": "S198",
+  "question_id": 14525881,
+  "answer_id": 14526332,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359130800,
+  "fetched": true
+ },
+ {
+  "item": "S199",
+  "question_id": 25263956,
+  "answer_id": 25265594,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407845491,
+  "fetched": true
+ },
+ {
+  "item": "S200",
+  "question_id": 69601327,
+  "answer_id": 69602373,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634444971,
+  "fetched": true
+ },
+ {
+  "item": "S201",
+  "question_id": 25273002,
+  "answer_id": 25273839,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407873403,
+  "fetched": true
+ },
+ {
+  "item": "S202",
+  "question_id": 14113167,
+  "answer_id": 14113277,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1357065702,
+  "fetched": true
+ },
+ {
+  "item": "S203",
+  "question_id": 41178361,
+  "answer_id": 41178657,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481869152,
+  "fetched": true
+ },
+ {
+  "item": "S204",
+  "question_id": 70370618,
+  "answer_id": 70370734,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639604195,
+  "fetched": true
+ },
+ {
+  "item": "S205",
+  "question_id": 21957488,
+  "answer_id": 21958100,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393088899,
+  "fetched": true
+ },
+ {
+  "item": "S206",
+  "question_id": 34790794,
+  "answer_id": 34791029,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1452777938,
+  "fetched": true
+ },
+ {
+  "item": "S207",
+  "question_id": 10057000,
+  "answer_id": 10057012,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333822170,
+  "fetched": true
+ },
+ {
+  "item": "S208",
+  "question_id": 54565635,
+  "answer_id": 54566833,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549508149,
+  "fetched": true
+ },
+ {
+  "item": "S209",
+  "question_id": 79329342,
+  "answer_id": 79330790,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1736013677,
+  "fetched": true
+ },
+ {
+  "item": "S210",
+  "question_id": 10059287,
+  "answer_id": 10059299,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333842305,
+  "fetched": true
+ },
+ {
+  "item": "S211",
+  "question_id": 47857829,
+  "answer_id": 47858216,
+  "group": "day",
+  "day": "2017-12-17",
+  "stratum": "2013-17",
+  "creation_date": 1513532630,
+  "fetched": true
+ },
+ {
+  "item": "S212",
+  "question_id": 73842389,
+  "answer_id": 73845135,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1664086211,
+  "fetched": true
+ },
+ {
+  "item": "S213",
+  "question_id": 45950013,
+  "answer_id": 45952625,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1504051674,
+  "fetched": true
+ },
+ {
+  "item": "S214",
+  "question_id": 70364464,
+  "answer_id": 70366579,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639574573,
+  "fetched": true
+ },
+ {
+  "item": "S215",
+  "question_id": 79507996,
+  "answer_id": 79508058,
+  "group": "day",
+  "day": "2025-03-14",
+  "stratum": "2023-",
+  "creation_date": 1741916824,
+  "fetched": true
+ },
+ {
+  "item": "S216",
+  "question_id": 66449981,
+  "answer_id": 66452649,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1614739014,
+  "fetched": true
+ },
+ {
+  "item": "S217",
+  "question_id": 75524877,
+  "answer_id": 75525178,
+  "group": "day",
+  "day": "2023-02-21",
+  "stratum": "2023-",
+  "creation_date": 1677006427,
+  "fetched": true
+ },
+ {
+  "item": "S218",
+  "question_id": 77724369,
+  "answer_id": 77724404,
+  "group": "day",
+  "day": "2023-12-27",
+  "stratum": "2023-",
+  "creation_date": 1703718538,
+  "fetched": true
+ },
+ {
+  "item": "S219",
+  "question_id": 70357476,
+  "answer_id": 70357599,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639531661,
+  "fetched": true
+ },
+ {
+  "item": "S220",
+  "question_id": 3541732,
+  "answer_id": 3541759,
+  "group": "day",
+  "day": "2010-08-22",
+  "stratum": "<=2012",
+  "creation_date": 1282485544,
+  "fetched": true
+ },
+ {
+  "item": "S221",
+  "question_id": 32447559,
+  "answer_id": 32474844,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1441671944,
+  "fetched": true
+ },
+ {
+  "item": "S222",
+  "question_id": 10055895,
+  "answer_id": 10056036,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333813974,
+  "fetched": true
+ },
+ {
+  "item": "S223",
+  "question_id": 78318838,
+  "answer_id": 78318985,
+  "group": "day",
+  "day": "2024-04-12",
+  "stratum": "2023-",
+  "creation_date": 1712958227,
+  "fetched": true
+ },
+ {
+  "item": "S224",
+  "question_id": 54574958,
+  "answer_id": 54575390,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549547696,
+  "fetched": true
+ },
+ {
+  "item": "S225",
+  "question_id": 54575972,
+  "answer_id": 54578438,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549550960,
+  "fetched": true
+ },
+ {
+  "item": "S226",
+  "question_id": 51240471,
+  "answer_id": 51259041,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1531122599,
+  "fetched": true
+ },
+ {
+  "item": "S227",
+  "question_id": 43543035,
+  "answer_id": 43543036,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1492778582,
+  "fetched": true
+ },
+ {
+  "item": "S228",
+  "question_id": 3144670,
+  "answer_id": 3144865,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277845047,
+  "fetched": true
+ },
+ {
+  "item": "S229",
+  "question_id": 29841994,
+  "answer_id": 29844558,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1429862891,
+  "fetched": true
+ },
+ {
+  "item": "S230",
+  "question_id": 41177088,
+  "answer_id": 41177880,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481860877,
+  "fetched": true
+ },
+ {
+  "item": "S231",
+  "question_id": 17995092,
+  "answer_id": 17995320,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1375362813,
+  "fetched": true
+ },
+ {
+  "item": "S232",
+  "question_id": 78318424,
+  "answer_id": 78329549,
+  "group": "day",
+  "day": "2024-04-12",
+  "stratum": "2023-",
+  "creation_date": 1712950827,
+  "fetched": true
+ },
+ {
+  "item": "S233",
+  "question_id": 79543095,
+  "answer_id": 79543268,
+  "group": "day",
+  "day": "2025-03-29",
+  "stratum": "2023-",
+  "creation_date": 1743243484,
+  "fetched": true
+ },
+ {
+  "item": "S234",
+  "question_id": 78314629,
+  "answer_id": 78314865,
+  "group": "day",
+  "day": "2024-04-12",
+  "stratum": "2023-",
+  "creation_date": 1712904809,
+  "fetched": true
+ },
+ {
+  "item": "S235",
+  "question_id": 54567550,
+  "answer_id": 54576031,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549521140,
+  "fetched": true
+ },
+ {
+  "item": "S236",
+  "question_id": 70367031,
+  "answer_id": 70367121,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639585404,
+  "fetched": true
+ },
+ {
+  "item": "S237",
+  "question_id": 77630677,
+  "answer_id": 77639397,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1702111776,
+  "fetched": true
+ },
+ {
+  "item": "S238",
+  "question_id": 14513723,
+  "answer_id": 14521517,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359076032,
+  "fetched": true
+ },
+ {
+  "item": "S239",
+  "question_id": 21955684,
+  "answer_id": 21959320,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393079516,
+  "fetched": true
+ },
+ {
+  "item": "S240",
+  "question_id": 70371346,
+  "answer_id": 70374127,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639609212,
+  "fetched": true
+ },
+ {
+  "item": "S241",
+  "question_id": 56609845,
+  "answer_id": 56611948,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560597376,
+  "fetched": true
+ },
+ {
+  "item": "S242",
+  "question_id": 70366560,
+  "answer_id": 70368865,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639583322,
+  "fetched": true
+ },
+ {
+  "item": "S243",
+  "question_id": 75234755,
+  "answer_id": 75294595,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674653595,
+  "fetched": true
+ },
+ {
+  "item": "S244",
+  "question_id": 75987896,
+  "answer_id": 76270392,
+  "group": "day",
+  "day": "2023-04-11",
+  "stratum": "2023-",
+  "creation_date": 1681228646,
+  "fetched": true
+ },
+ {
+  "item": "S245",
+  "question_id": 41176934,
+  "answer_id": 41178879,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481859656,
+  "fetched": true
+ },
+ {
+  "item": "S246",
+  "question_id": 3139315,
+  "answer_id": 3139328,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277802847,
+  "fetched": true
+ },
+ {
+  "item": "S247",
+  "question_id": 41191837,
+  "answer_id": 41193593,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481919326,
+  "fetched": true
+ },
+ {
+  "item": "S248",
+  "question_id": 69619604,
+  "answer_id": 69626228,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1634575051,
+  "fetched": true
+ },
+ {
+  "item": "S249",
+  "question_id": 25267191,
+  "answer_id": 25273770,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407854403,
+  "fetched": true
+ },
+ {
+  "item": "S250",
+  "question_id": 38817588,
+  "answer_id": 38818375,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470596990,
+  "fetched": true
+ },
+ {
+  "item": "S251",
+  "question_id": 5758454,
+  "answer_id": 5759729,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303495462,
+  "fetched": true
+ },
+ {
+  "item": "S252",
+  "question_id": 5756324,
+  "answer_id": 5756366,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303481559,
+  "fetched": true
+ },
+ {
+  "item": "S253",
+  "question_id": 75229693,
+  "answer_id": 75244106,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674620948,
+  "fetched": true
+ },
+ {
+  "item": "S254",
+  "question_id": 10054611,
+  "answer_id": 10054762,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333802727,
+  "fetched": true
+ },
+ {
+  "item": "S255",
+  "question_id": 54564446,
+  "answer_id": 54565295,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549497778,
+  "fetched": true
+ },
+ {
+  "item": "S256",
+  "question_id": 20159676,
+  "answer_id": 20162039,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385190690,
+  "fetched": true
+ },
+ {
+  "item": "S257",
+  "question_id": 54567567,
+  "answer_id": 54567708,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549521236,
+  "fetched": true
+ },
+ {
+  "item": "S258",
+  "question_id": 3144683,
+  "answer_id": 3146063,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277845147,
+  "fetched": true
+ },
+ {
+  "item": "S259",
+  "question_id": 5020055,
+  "answer_id": 5020083,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297878304,
+  "fetched": true
+ },
+ {
+  "item": "S260",
+  "question_id": 38817016,
+  "answer_id": 38817455,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470592973,
+  "fetched": true
+ },
+ {
+  "item": "S261",
+  "question_id": 5023420,
+  "answer_id": 5023449,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297898410,
+  "fetched": true
+ },
+ {
+  "item": "S262",
+  "question_id": 3541647,
+  "answer_id": 3541655,
+  "group": "day",
+  "day": "2010-08-22",
+  "stratum": "<=2012",
+  "creation_date": 1282484064,
+  "fetched": true
+ },
+ {
+  "item": "S263",
+  "question_id": 14526465,
+  "answer_id": 14529428,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359132556,
+  "fetched": true
+ },
+ {
+  "item": "S264",
+  "question_id": 75985380,
+  "answer_id": 75985638,
+  "group": "day",
+  "day": "2023-04-11",
+  "stratum": "2023-",
+  "creation_date": 1681212692,
+  "fetched": true
+ },
+ {
+  "item": "S265",
+  "question_id": 5751582,
+  "answer_id": 5751635,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303437377,
+  "fetched": true
+ },
+ {
+  "item": "S266",
+  "question_id": 43822338,
+  "answer_id": 43851205,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1494085455,
+  "fetched": true
+ },
+ {
+  "item": "S267",
+  "question_id": 14521790,
+  "answer_id": 14522491,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359116751,
+  "fetched": true
+ },
+ {
+  "item": "S268",
+  "question_id": 20169036,
+  "answer_id": 20169115,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385248035,
+  "fetched": true
+ },
+ {
+  "item": "S269",
+  "question_id": 54576049,
+  "answer_id": 54577879,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549551176,
+  "fetched": true
+ },
+ {
+  "item": "S270",
+  "question_id": 27566999,
+  "answer_id": 28294279,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1418995129,
+  "fetched": true
+ },
+ {
+  "item": "S271",
+  "question_id": 56343485,
+  "answer_id": 67615695,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1559050504,
+  "fetched": true
+ },
+ {
+  "item": "S272",
+  "question_id": 3142418,
+  "answer_id": 3142522,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277826866,
+  "fetched": true
+ },
+ {
+  "item": "S273",
+  "question_id": 10051678,
+  "answer_id": 10052765,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333772057,
+  "fetched": true
+ },
+ {
+  "item": "S274",
+  "question_id": 42571067,
+  "answer_id": 42571470,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1488517479,
+  "fetched": true
+ },
+ {
+  "item": "S275",
+  "question_id": 54572096,
+  "answer_id": 54572615,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549538157,
+  "fetched": true
+ },
+ {
+  "item": "S276",
+  "question_id": 21960631,
+  "answer_id": 21960728,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393103483,
+  "fetched": true
+ },
+ {
+  "item": "S277",
+  "question_id": 20159232,
+  "answer_id": 20196135,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385186892,
+  "fetched": true
+ },
+ {
+  "item": "S278",
+  "question_id": 5752237,
+  "answer_id": 5754075,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303445836,
+  "fetched": true
+ },
+ {
+  "item": "S279",
+  "question_id": 21986131,
+  "answer_id": 21986508,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1393240485,
+  "fetched": true
+ },
+ {
+  "item": "S280",
+  "question_id": 39999361,
+  "answer_id": 40085380,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1476277500,
+  "fetched": true
+ },
+ {
+  "item": "S281",
+  "question_id": 48671467,
+  "answer_id": 48671686,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1518030305,
+  "fetched": true
+ },
+ {
+  "item": "S282",
+  "question_id": 25256979,
+  "answer_id": 25257309,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407822421,
+  "fetched": true
+ },
+ {
+  "item": "S283",
+  "question_id": 41188326,
+  "answer_id": 41188434,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481904685,
+  "fetched": true
+ },
+ {
+  "item": "S284",
+  "question_id": 3140356,
+  "answer_id": 3220481,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277812471,
+  "fetched": true
+ },
+ {
+  "item": "S285",
+  "question_id": 14528291,
+  "answer_id": 14528727,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359139276,
+  "fetched": true
+ },
+ {
+  "item": "S286",
+  "question_id": 63535338,
+  "answer_id": 63546450,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1598093753,
+  "fetched": true
+ },
+ {
+  "item": "S287",
+  "question_id": 10056165,
+  "answer_id": 10056260,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333815779,
+  "fetched": true
+ },
+ {
+  "item": "S288",
+  "question_id": 19892232,
+  "answer_id": 19893242,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1384101627,
+  "fetched": true
+ },
+ {
+  "item": "S289",
+  "question_id": 41178368,
+  "answer_id": 41178468,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481869176,
+  "fetched": true
+ },
+ {
+  "item": "S290",
+  "question_id": 14531226,
+  "answer_id": 14531778,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359152212,
+  "fetched": true
+ },
+ {
+  "item": "S291",
+  "question_id": 71550283,
+  "answer_id": 71550323,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1647807086,
+  "fetched": true
+ },
+ {
+  "item": "S292",
+  "question_id": 57896700,
+  "answer_id": 57902839,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1568235388,
+  "fetched": true
+ },
+ {
+  "item": "S293",
+  "question_id": 78220365,
+  "answer_id": 78222990,
+  "group": "day",
+  "day": "2024-03-25",
+  "stratum": "2023-",
+  "creation_date": 1711382785,
+  "fetched": true
+ },
+ {
+  "item": "S294",
+  "question_id": 41176499,
+  "answer_id": 41176641,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481856246,
+  "fetched": true
+ },
+ {
+  "item": "S295",
+  "question_id": 66429424,
+  "answer_id": 66475657,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1614631728,
+  "fetched": true
+ },
+ {
+  "item": "S296",
+  "question_id": 32927252,
+  "answer_id": 32927523,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1443904648,
+  "fetched": true
+ },
+ {
+  "item": "S297",
+  "question_id": 14529705,
+  "answer_id": 14790571,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359145118,
+  "fetched": true
+ },
+ {
+  "item": "S298",
+  "question_id": 74768438,
+  "answer_id": 75003375,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1670833848,
+  "fetched": true
+ },
+ {
+  "item": "S299",
+  "question_id": 41183926,
+  "answer_id": 41184147,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481889565,
+  "fetched": true
+ },
+ {
+  "item": "S300",
+  "question_id": 77720316,
+  "answer_id": 77751949,
+  "group": "day",
+  "day": "2023-12-27",
+  "stratum": "2023-",
+  "creation_date": 1703657137,
+  "fetched": true
+ },
+ {
+  "item": "S301",
+  "question_id": 38813545,
+  "answer_id": 38813655,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470568435,
+  "fetched": true
+ },
+ {
+  "item": "S302",
+  "question_id": 21954327,
+  "answer_id": 21954745,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393072090,
+  "fetched": true
+ },
+ {
+  "item": "S303",
+  "question_id": 41188489,
+  "answer_id": 41188537,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481905232,
+  "fetched": true
+ },
+ {
+  "item": "S304",
+  "question_id": 70362672,
+  "answer_id": 70371569,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639566645,
+  "fetched": true
+ },
+ {
+  "item": "S305",
+  "question_id": 10056311,
+  "answer_id": 10058185,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333816799,
+  "fetched": true
+ },
+ {
+  "item": "S306",
+  "question_id": 14527817,
+  "answer_id": 14527925,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359137380,
+  "fetched": true
+ },
+ {
+  "item": "S307",
+  "question_id": 5753976,
+  "answer_id": 5753998,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303463530,
+  "fetched": true
+ },
+ {
+  "item": "S308",
+  "question_id": 54575355,
+  "answer_id": 54576548,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549548985,
+  "fetched": true
+ },
+ {
+  "item": "S309",
+  "question_id": 14517265,
+  "answer_id": 14517469,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359098759,
+  "fetched": true
+ },
+ {
+  "item": "S310",
+  "question_id": 23625275,
+  "answer_id": 23625454,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1399966423,
+  "fetched": true
+ },
+ {
+  "item": "S311",
+  "question_id": 14110862,
+  "answer_id": 14110921,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1357046752,
+  "fetched": true
+ },
+ {
+  "item": "S312",
+  "question_id": 14526780,
+  "answer_id": 14526879,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359133544,
+  "fetched": true
+ },
+ {
+  "item": "S313",
+  "question_id": 14531580,
+  "answer_id": 14531692,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359154211,
+  "fetched": true
+ },
+ {
+  "item": "S314",
+  "question_id": 41181942,
+  "answer_id": 41182104,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481883061,
+  "fetched": true
+ },
+ {
+  "item": "S315",
+  "question_id": 14522251,
+  "answer_id": 14522294,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359118548,
+  "fetched": true
+ },
+ {
+  "item": "S316",
+  "question_id": 5757330,
+  "answer_id": 5757501,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303488176,
+  "fetched": true
+ },
+ {
+  "item": "S317",
+  "question_id": 75521924,
+  "answer_id": 75524218,
+  "group": "day",
+  "day": "2023-02-21",
+  "stratum": "2023-",
+  "creation_date": 1676990023,
+  "fetched": true
+ },
+ {
+  "item": "S318",
+  "question_id": 25265972,
+  "answer_id": 25266046,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407851235,
+  "fetched": true
+ },
+ {
+  "item": "S319",
+  "question_id": 46192298,
+  "answer_id": 46197014,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1505290380,
+  "fetched": true
+ },
+ {
+  "item": "S320",
+  "question_id": 75236097,
+  "answer_id": 75244034,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674660162,
+  "fetched": true
+ },
+ {
+  "item": "S321",
+  "question_id": 52414233,
+  "answer_id": 52414398,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1537391281,
+  "fetched": true
+ },
+ {
+  "item": "S322",
+  "question_id": 3143139,
+  "answer_id": 3143154,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277832096,
+  "fetched": true
+ },
+ {
+  "item": "S323",
+  "question_id": 77723530,
+  "answer_id": 77847204,
+  "group": "day",
+  "day": "2023-12-27",
+  "stratum": "2023-",
+  "creation_date": 1703703005,
+  "fetched": true
+ },
+ {
+  "item": "S324",
+  "question_id": 75523675,
+  "answer_id": 75524088,
+  "group": "day",
+  "day": "2023-02-21",
+  "stratum": "2023-",
+  "creation_date": 1676999021,
+  "fetched": true
+ },
+ {
+  "item": "S325",
+  "question_id": 78218716,
+  "answer_id": 78218775,
+  "group": "day",
+  "day": "2024-03-25",
+  "stratum": "2023-",
+  "creation_date": 1711365756,
+  "fetched": true
+ },
+ {
+  "item": "S326",
+  "question_id": 14106982,
+  "answer_id": 14106997,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1356999373,
+  "fetched": true
+ },
+ {
+  "item": "S327",
+  "question_id": 42103802,
+  "answer_id": 42105553,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1486522199,
+  "fetched": true
+ },
+ {
+  "item": "S328",
+  "question_id": 53747434,
+  "answer_id": 54311714,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1544632413,
+  "fetched": true
+ },
+ {
+  "item": "S329",
+  "question_id": 25266902,
+  "answer_id": 25277794,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407853676,
+  "fetched": true
+ },
+ {
+  "item": "S330",
+  "question_id": 21961791,
+  "answer_id": 21962492,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393110028,
+  "fetched": true
+ },
+ {
+  "item": "S331",
+  "question_id": 3144647,
+  "answer_id": 3144810,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277844855,
+  "fetched": true
+ },
+ {
+  "item": "S332",
+  "question_id": 51584565,
+  "answer_id": 51584593,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1532898391,
+  "fetched": true
+ },
+ {
+  "item": "S333",
+  "question_id": 43312205,
+  "answer_id": 43315175,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1491773869,
+  "fetched": true
+ },
+ {
+  "item": "S334",
+  "question_id": 21955922,
+  "answer_id": 21955967,
+  "group": "day",
+  "day": "2014-02-22",
+  "stratum": "2013-17",
+  "creation_date": 1393080894,
+  "fetched": true
+ },
+ {
+  "item": "S335",
+  "question_id": 72901809,
+  "answer_id": 72972484,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1657213621,
+  "fetched": true
+ },
+ {
+  "item": "S336",
+  "question_id": 14523223,
+  "answer_id": 14529063,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359122223,
+  "fetched": true
+ },
+ {
+  "item": "S337",
+  "question_id": 75232060,
+  "answer_id": 75302646,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674639649,
+  "fetched": true
+ },
+ {
+  "item": "S338",
+  "question_id": 78222304,
+  "answer_id": 78223810,
+  "group": "day",
+  "day": "2024-03-25",
+  "stratum": "2023-",
+  "creation_date": 1711411163,
+  "fetched": true
+ },
+ {
+  "item": "S339",
+  "question_id": 56614164,
+  "answer_id": 56616340,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560632709,
+  "fetched": true
+ },
+ {
+  "item": "S340",
+  "question_id": 20165745,
+  "answer_id": 20165901,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385228918,
+  "fetched": true
+ },
+ {
+  "item": "S341",
+  "question_id": 14112112,
+  "answer_id": 14113149,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1357057975,
+  "fetched": true
+ },
+ {
+  "item": "S342",
+  "question_id": 25267412,
+  "answer_id": 25267586,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407854952,
+  "fetched": true
+ },
+ {
+  "item": "S343",
+  "question_id": 14527257,
+  "answer_id": 14527379,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359135222,
+  "fetched": true
+ },
+ {
+  "item": "S344",
+  "question_id": 10057634,
+  "answer_id": 10057738,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333826967,
+  "fetched": true
+ },
+ {
+  "item": "S345",
+  "question_id": 41702825,
+  "answer_id": 42010606,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1484672360,
+  "fetched": true
+ },
+ {
+  "item": "S346",
+  "question_id": 25271157,
+  "answer_id": 25271195,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407866732,
+  "fetched": true
+ },
+ {
+  "item": "S347",
+  "question_id": 76464491,
+  "answer_id": 76466002,
+  "group": "day",
+  "day": "2023-06-13",
+  "stratum": "2023-",
+  "creation_date": 1686655898,
+  "fetched": true
+ },
+ {
+  "item": "S348",
+  "question_id": 51952582,
+  "answer_id": 64778326,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1534867088,
+  "fetched": true
+ },
+ {
+  "item": "S349",
+  "question_id": 69605027,
+  "answer_id": 69605427,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634479061,
+  "fetched": true
+ },
+ {
+  "item": "S350",
+  "question_id": 5754861,
+  "answer_id": 5754899,
+  "group": "day",
+  "day": "2011-04-22",
+  "stratum": "<=2012",
+  "creation_date": 1303471016,
+  "fetched": true
+ },
+ {
+  "item": "S351",
+  "question_id": 49362703,
+  "answer_id": 49362799,
+  "group": "git;visual-studio",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1521461614,
+  "fetched": true
+ },
+ {
+  "item": "S352",
+  "question_id": 35566575,
+  "answer_id": 35566864,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1456187004,
+  "fetched": true
+ },
+ {
+  "item": "S353",
+  "question_id": 5022779,
+  "answer_id": 5022795,
+  "group": "day",
+  "day": "2011-02-16",
+  "stratum": "<=2012",
+  "creation_date": 1297894318,
+  "fetched": true
+ },
+ {
+  "item": "S354",
+  "question_id": 54566685,
+  "answer_id": 54567069,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549516406,
+  "fetched": true
+ },
+ {
+  "item": "S355",
+  "question_id": 47855676,
+  "answer_id": 47857425,
+  "group": "day",
+  "day": "2017-12-17",
+  "stratum": "2013-17",
+  "creation_date": 1513517823,
+  "fetched": true
+ },
+ {
+  "item": "S356",
+  "question_id": 75237631,
+  "answer_id": 75237632,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674667271,
+  "fetched": true
+ },
+ {
+  "item": "S357",
+  "question_id": 3144082,
+  "answer_id": 3144417,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277840201,
+  "fetched": true
+ },
+ {
+  "item": "S358",
+  "question_id": 20166342,
+  "answer_id": 20166355,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385232219,
+  "fetched": true
+ },
+ {
+  "item": "S359",
+  "question_id": 72908514,
+  "answer_id": 72918935,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1657268057,
+  "fetched": true
+ },
+ {
+  "item": "S360",
+  "question_id": 47858528,
+  "answer_id": 47860597,
+  "group": "day",
+  "day": "2017-12-17",
+  "stratum": "2013-17",
+  "creation_date": 1513537842,
+  "fetched": true
+ },
+ {
+  "item": "S361",
+  "question_id": 75231948,
+  "answer_id": 75240822,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674639031,
+  "fetched": true
+ },
+ {
+  "item": "S362",
+  "question_id": 20157629,
+  "answer_id": 20157665,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385172180,
+  "fetched": true
+ },
+ {
+  "item": "S363",
+  "question_id": 69484794,
+  "answer_id": 69485195,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1633624550,
+  "fetched": true
+ },
+ {
+  "item": "S364",
+  "question_id": 17442402,
+  "answer_id": 17442679,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1372837485,
+  "fetched": true
+ },
+ {
+  "item": "S365",
+  "question_id": 56608346,
+  "answer_id": 56608389,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560583906,
+  "fetched": true
+ },
+ {
+  "item": "S366",
+  "question_id": 14522414,
+  "answer_id": 14568058,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359119191,
+  "fetched": true
+ },
+ {
+  "item": "S367",
+  "question_id": 56614832,
+  "answer_id": 56614905,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560640029,
+  "fetched": true
+ },
+ {
+  "item": "S368",
+  "question_id": 33259798,
+  "answer_id": 33303924,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1445431767,
+  "fetched": true
+ },
+ {
+  "item": "S369",
+  "question_id": 76466539,
+  "answer_id": 76476919,
+  "group": "day",
+  "day": "2023-06-13",
+  "stratum": "2023-",
+  "creation_date": 1686670527,
+  "fetched": true
+ },
+ {
+  "item": "S370",
+  "question_id": 54577475,
+  "answer_id": 54577835,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549555594,
+  "fetched": true
+ },
+ {
+  "item": "S371",
+  "question_id": 22785746,
+  "answer_id": 22797162,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1396354836,
+  "fetched": true
+ },
+ {
+  "item": "S372",
+  "question_id": 56614143,
+  "answer_id": 56614533,
+  "group": "day",
+  "day": "2019-06-15",
+  "stratum": "2018-22",
+  "creation_date": 1560632492,
+  "fetched": true
+ },
+ {
+  "item": "S373",
+  "question_id": 47730704,
+  "answer_id": 47731818,
+  "group": "git;intellij-idea",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1512837365,
+  "fetched": true
+ },
+ {
+  "item": "S374",
+  "question_id": 77757565,
+  "answer_id": 77757678,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1704364497,
+  "fetched": true
+ },
+ {
+  "item": "S375",
+  "question_id": 75231687,
+  "answer_id": 75231729,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674637471,
+  "fetched": true
+ },
+ {
+  "item": "S376",
+  "question_id": 79772277,
+  "answer_id": 79772292,
+  "group": "day",
+  "day": "2025-09-23",
+  "stratum": "2023-",
+  "creation_date": 1758608897,
+  "fetched": true
+ },
+ {
+  "item": "S377",
+  "question_id": 41180610,
+  "answer_id": 41181449,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481878893,
+  "fetched": true
+ },
+ {
+  "item": "S378",
+  "question_id": 14516140,
+  "answer_id": 14581694,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359093191,
+  "fetched": true
+ },
+ {
+  "item": "S379",
+  "question_id": 20167434,
+  "answer_id": 20176569,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385238313,
+  "fetched": true
+ },
+ {
+  "item": "S380",
+  "question_id": 76469270,
+  "answer_id": 76469440,
+  "group": "day",
+  "day": "2023-06-13",
+  "stratum": "2023-",
+  "creation_date": 1686698588,
+  "fetched": true
+ },
+ {
+  "item": "S381",
+  "question_id": 75983701,
+  "answer_id": 75988492,
+  "group": "day",
+  "day": "2023-04-11",
+  "stratum": "2023-",
+  "creation_date": 1681200355,
+  "fetched": true
+ },
+ {
+  "item": "S382",
+  "question_id": 20165994,
+  "answer_id": 20166454,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385230223,
+  "fetched": true
+ },
+ {
+  "item": "S383",
+  "question_id": 38813674,
+  "answer_id": 38814350,
+  "group": "day",
+  "day": "2016-08-07",
+  "stratum": "2013-17",
+  "creation_date": 1470569411,
+  "fetched": true
+ },
+ {
+  "item": "S384",
+  "question_id": 54584021,
+  "answer_id": 54658809,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549582816,
+  "fetched": true
+ },
+ {
+  "item": "S385",
+  "question_id": 75239853,
+  "answer_id": 75239894,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674680709,
+  "fetched": true
+ },
+ {
+  "item": "S386",
+  "question_id": 10054318,
+  "answer_id": 10054470,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333800322,
+  "fetched": true
+ },
+ {
+  "item": "S387",
+  "question_id": 25272721,
+  "answer_id": 25275058,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407872373,
+  "fetched": true
+ },
+ {
+  "item": "S388",
+  "question_id": 41184371,
+  "answer_id": 41184649,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481891096,
+  "fetched": true
+ },
+ {
+  "item": "S389",
+  "question_id": 54573953,
+  "answer_id": 54575369,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549544413,
+  "fetched": true
+ },
+ {
+  "item": "S390",
+  "question_id": 69609473,
+  "answer_id": 69621497,
+  "group": "day",
+  "day": "2021-10-17",
+  "stratum": "2018-22",
+  "creation_date": 1634515014,
+  "fetched": true
+ },
+ {
+  "item": "S391",
+  "question_id": 54572900,
+  "answer_id": 54579146,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549540863,
+  "fetched": true
+ },
+ {
+  "item": "S392",
+  "question_id": 54568049,
+  "answer_id": 54569287,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549523485,
+  "fetched": true
+ },
+ {
+  "item": "S393",
+  "question_id": 20162259,
+  "answer_id": 20162371,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385209404,
+  "fetched": true
+ },
+ {
+  "item": "S394",
+  "question_id": 14115116,
+  "answer_id": 14151074,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1357081871,
+  "fetched": true
+ },
+ {
+  "item": "S395",
+  "question_id": 75986694,
+  "answer_id": 78666986,
+  "group": "day",
+  "day": "2023-04-11",
+  "stratum": "2023-",
+  "creation_date": 1681221142,
+  "fetched": true
+ },
+ {
+  "item": "S396",
+  "question_id": 70369970,
+  "answer_id": 70670312,
+  "group": "day",
+  "day": "2021-12-15",
+  "stratum": "2018-22",
+  "creation_date": 1639600397,
+  "fetched": true
+ },
+ {
+  "item": "S397",
+  "question_id": 33742904,
+  "answer_id": 33742977,
+  "group": "git;atlassian-sourcetree",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1447701495,
+  "fetched": true
+ },
+ {
+  "item": "S398",
+  "question_id": 41189031,
+  "answer_id": 41193763,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481907353,
+  "fetched": true
+ },
+ {
+  "item": "S399",
+  "question_id": 10058693,
+  "answer_id": 10066414,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333835638,
+  "fetched": true
+ },
+ {
+  "item": "S400",
+  "question_id": 41177049,
+  "answer_id": 41188550,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481860559,
+  "fetched": true
+ },
+ {
+  "item": "S401",
+  "question_id": 25268464,
+  "answer_id": 25316516,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407857774,
+  "fetched": true
+ },
+ {
+  "item": "S402",
+  "question_id": 20168989,
+  "answer_id": 20169011,
+  "group": "day",
+  "day": "2013-11-23",
+  "stratum": "2013-17",
+  "creation_date": 1385247622,
+  "fetched": true
+ },
+ {
+  "item": "S403",
+  "question_id": 75985380,
+  "answer_id": 75985638,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1681212692,
+  "fetched": true
+ },
+ {
+  "item": "S404",
+  "question_id": 10054893,
+  "answer_id": 10054969,
+  "group": "day",
+  "day": "2012-04-07",
+  "stratum": "<=2012",
+  "creation_date": 1333805266,
+  "fetched": true
+ },
+ {
+  "item": "S405",
+  "question_id": 65910439,
+  "answer_id": 65913618,
+  "group": "git;vs-code",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1611701583,
+  "fetched": true
+ },
+ {
+  "item": "S406",
+  "question_id": 3144525,
+  "answer_id": 3144652,
+  "group": "day",
+  "day": "2010-06-29",
+  "stratum": "<=2012",
+  "creation_date": 1277843800,
+  "fetched": true
+ },
+ {
+  "item": "S407",
+  "question_id": 54569771,
+  "answer_id": 54569845,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549530573,
+  "fetched": true
+ },
+ {
+  "item": "S408",
+  "question_id": 54994988,
+  "answer_id": 63322504,
+  "group": "git;github-desktop",
+  "day": null,
+  "stratum": null,
+  "creation_date": 1551756542,
+  "fetched": true
+ },
+ {
+  "item": "S409",
+  "question_id": 14513854,
+  "answer_id": 14513920,
+  "group": "day",
+  "day": "2013-01-25",
+  "stratum": "2013-17",
+  "creation_date": 1359076918,
+  "fetched": true
+ },
+ {
+  "item": "S410",
+  "question_id": 54565853,
+  "answer_id": 54566509,
+  "group": "day",
+  "day": "2019-02-07",
+  "stratum": "2018-22",
+  "creation_date": 1549509998,
+  "fetched": true
+ },
+ {
+  "item": "S411",
+  "question_id": 25274614,
+  "answer_id": 25316857,
+  "group": "day",
+  "day": "2014-08-12",
+  "stratum": "2013-17",
+  "creation_date": 1407880140,
+  "fetched": true
+ },
+ {
+  "item": "S412",
+  "question_id": 75235378,
+  "answer_id": 75235483,
+  "group": "day",
+  "day": "2023-01-25",
+  "stratum": "2023-",
+  "creation_date": 1674656573,
+  "fetched": true
+ },
+ {
+  "item": "S413",
+  "question_id": 14114850,
+  "answer_id": 14115048,
+  "group": "day",
+  "day": "2013-01-01",
+  "stratum": "2013-17",
+  "creation_date": 1357079533,
+  "fetched": true
+ },
+ {
+  "item": "S414",
+  "question_id": 41177019,
+  "answer_id": 41177526,
+  "group": "day",
+  "day": "2016-12-16",
+  "stratum": "2013-17",
+  "creation_date": 1481860302,
+  "fetched": true
+ }
+]

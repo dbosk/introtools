@@ -1,0 +1,304 @@
+[
+ {
+  "item": "K01",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 14517265,
+  "answer_id": 14517469,
+  "agent_item": "S309"
+ },
+ {
+  "item": "K02",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 20169036,
+  "answer_id": 20169115,
+  "agent_item": "S268"
+ },
+ {
+  "item": "K03",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2018-22",
+  "question_id": 69605027,
+  "answer_id": 69605427,
+  "agent_item": "S349"
+ },
+ {
+  "item": "K04",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 14514876,
+  "answer_id": 14515124,
+  "agent_item": "S004"
+ },
+ {
+  "item": "K05",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 47855676,
+  "answer_id": 47857425,
+  "agent_item": "S355"
+ },
+ {
+  "item": "K06",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 20158451,
+  "answer_id": 20159103,
+  "agent_item": "S117"
+ },
+ {
+  "item": "K07",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 14529705,
+  "answer_id": 14790571,
+  "agent_item": "S297"
+ },
+ {
+  "item": "K08",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 21961791,
+  "answer_id": 21962492,
+  "agent_item": "S330"
+ },
+ {
+  "item": "K09",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 14516140,
+  "answer_id": 14581694,
+  "agent_item": "S378"
+ },
+ {
+  "item": "K10",
+  "group": "so-day",
+  "gui_tags": null,
+  "stratum": "2013-17",
+  "question_id": 20168942,
+  "answer_id": 20172763,
+  "agent_item": "S172"
+ },
+ {
+  "item": "K11",
+  "group": "so-gui",
+  "gui_tags": "git;atlassian-sourcetree",
+  "stratum": null,
+  "question_id": 21986131,
+  "answer_id": 21986508,
+  "agent_item": "S279"
+ },
+ {
+  "item": "K12",
+  "group": "so-gui",
+  "gui_tags": "git;visual-studio",
+  "stratum": null,
+  "question_id": 8306741,
+  "answer_id": 9175939,
+  "agent_item": "S026"
+ },
+ {
+  "item": "K13",
+  "group": "so-gui",
+  "gui_tags": "git;github-desktop",
+  "stratum": null,
+  "question_id": 66429424,
+  "answer_id": 66475657,
+  "agent_item": "S295"
+ },
+ {
+  "item": "K14",
+  "group": "so-gui",
+  "gui_tags": "git;visual-studio",
+  "stratum": null,
+  "question_id": 77517861,
+  "answer_id": 77518943,
+  "agent_item": "S188"
+ },
+ {
+  "item": "K15",
+  "group": "so-gui",
+  "gui_tags": "git;visual-studio",
+  "stratum": null,
+  "question_id": 54600972,
+  "answer_id": 54601890,
+  "agent_item": "S149"
+ },
+ {
+  "item": "K16",
+  "group": "so-gui",
+  "gui_tags": "git;visual-studio",
+  "stratum": null,
+  "question_id": 35455505,
+  "answer_id": 35456051,
+  "agent_item": "S178"
+ },
+ {
+  "item": "K17",
+  "group": "so-gui",
+  "gui_tags": "git;atlassian-sourcetree",
+  "stratum": null,
+  "question_id": 44372324,
+  "answer_id": 49720414,
+  "agent_item": "S190"
+ },
+ {
+  "item": "K18",
+  "group": "so-gui",
+  "gui_tags": "git;github-desktop",
+  "stratum": null,
+  "question_id": 35329390,
+  "answer_id": 35332061,
+  "agent_item": "S138"
+ },
+ {
+  "item": "K19",
+  "group": "so-gui",
+  "gui_tags": "git;atlassian-sourcetree",
+  "stratum": null,
+  "question_id": 77757565,
+  "answer_id": 77757678,
+  "agent_item": "S374"
+ },
+ {
+  "item": "K20",
+  "group": "so-gui",
+  "gui_tags": "git;visual-studio",
+  "stratum": null,
+  "question_id": 51333724,
+  "answer_id": 51333782,
+  "agent_item": "S079"
+ },
+ {
+  "item": "K21",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/67f598d7-89c2-491a-9a7b-a027120e6acf",
+  "sources": [
+   "pr",
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D281",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K22",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/944c67d3-555e-4524-b2f0-81481f9cd5ba",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D043",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K23",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/7232447d-434f-4477-961b-a26bca1e7be8",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D257",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K24",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/9c9bdec2-3c94-47b1-9233-32c3da3fa31d",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D020",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K25",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/d8d773a5-8ccc-4366-9735-cd8fdbb89b3b",
+  "sources": [
+   "file",
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D041",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K26",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/fb8500b8-a672-454d-b599-52ce87ad1e9a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D030",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K27",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/71fb3ae6-80d7-478c-8a27-a36aaa5ba921",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D338",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K28",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/679a5623-50ef-4dfc-9809-1faa3e9b7919",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D008",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K29",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/204ecad6-142c-49ee-92e5-dcb77b5b7c77",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D220",
+  "agent_step0": "yes"
+ },
+ {
+  "item": "K30",
+  "group": "devgpt",
+  "url": "https://chat.openai.com/share/0faf7e4e-577a-4ea5-9206-215dca0936e6",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "pair": 0,
+  "agent_item": "D265",
+  "agent_step0": "yes"
+ }
+]
