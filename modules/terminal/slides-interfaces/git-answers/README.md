@@ -59,7 +59,10 @@ doi 10.5281/zenodo.10086809, CC BY 4.0).
   layout as for Stack Overflow.
 
 `checkset-key.json` maps the check-set items K01 to K30 to the items
-above.
+above. The sheet's items are in an order shuffled with seed 20261220
+(`sheet_seed`), so that neither the order nor the number gives an
+item's group away; each item's `draw_index` is its place in the draw
+of `checkset.json` (seed 20261214, `draw_seed`).
 
 ## Scripts (`scripts/`)
 

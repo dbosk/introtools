@@ -4,16 +4,20 @@ Usage: python3 -I make_checkset.py SO_DIR DEVGPT_OUT_DIR PLANS_GIT_DIR
 
 SO_DIR holds items.json, key.json and checkset.json from the Stack
 Overflow run; DEVGPT_OUT_DIR holds items.json, key.json and
-s0-final.json. The items keep the check-set's seeded draw order and get
-neutral ids K01-K30, so the sheet shows no group and no source id.
+s0-final.json. The items are shuffled with SHEET_SEED and then get
+neutral ids K01-K30 in the shuffled order, so that neither the order nor
+the id gives the group or the source id away. The key records the seed
+and each item's place in the check set's draw order.
 """
 import json
+import random
 import sys
 
 sys.path.insert(0, sys.argv[3])
 from scrub import scrub  # noqa: E402
 
 SEP = "\n\u241e\n"  # a record separator no text contains
+SHEET_SEED = 20261220
 
 so_dir, dg_dir, out = sys.argv[1:4]
 so = {x["item"]: x for x in json.load(open(f"{so_dir}/items.json"))}
@@ -56,9 +60,11 @@ rules = "\n\n".join([
 ])
 
 items, key, nscrub = [], [], 0
-order = ([("so", q) for q in cs["day_sample"] + cs["gui_group"]]
+drawn = ([("so", q) for q in cs["day_sample"] + cs["gui_group"]]
          + [("dg", i) for i in cs["devgpt"]])
-for n, (kind, ref) in enumerate(order, 1):
+order = list(enumerate(drawn, 1))
+random.Random(SHEET_SEED).shuffle(order)
+for n, (draw_index, (kind, ref)) in enumerate(order, 1):
     kid = f"K{n:02d}"
     if kind == "so":
         k = so_key[ref]
@@ -74,7 +80,8 @@ for n, (kind, ref) in enumerate(order, 1):
                     else "so-gui", "gui_tags": None if k["group"] == "day"
                     else k["group"], "stratum": k["stratum"],
                     "question_id": k["question_id"],
-                    "answer_id": k["answer_id"], "agent_item": k["item"]})
+                    "answer_id": k["answer_id"], "agent_item": k["item"],
+                    "draw_index": draw_index})
     else:
         x, k = dg[ref], dg_key[ref]
         joint, n1 = scrub(clip(x["prompt"]) + SEP + x["answer"])
@@ -87,7 +94,7 @@ for n, (kind, ref) in enumerate(order, 1):
         key.append({"item": kid, "group": "devgpt", "url": k["url"],
                     "sources": k["sources"], "snapshot": k["snapshot"],
                     "pair": k["pair"], "agent_item": ref,
-                    "agent_step0": s0[ref]})
+                    "agent_step0": s0[ref], "draw_index": draw_index})
 
 with open(f"{out}/checkset-sheet.md", "w") as f:
     f.write("# Check set: 30 answers to git questions, for hand coding\n\n"
@@ -106,7 +113,12 @@ with open(f"{out}/checkset-sheet.md", "w") as f:
         line = ("CODE: S0=___  C=_  G=_  X=_  L=_  F=_  K=____" if is_dg
                 else "CODE: C=_  G=_  X=_  L=_  F=_  K=____")
         f.write(f"\n## {kid}\n\n{ctx}\n\n{alabel}:\n{ans}\n\n{line}\n")
-json.dump(key, open(f"{out}/checkset-key.json", "w"), indent=1)
+json.dump({"sheet_seed": SHEET_SEED, "draw_seed": cs["seed"],
+           "order": "items drawn with draw_seed (10 per group, day sample, "
+           "GUI group, DevGPT; draw_index 1-30), then shuffled with "
+           "random.Random(sheet_seed).shuffle and numbered K01-K30 in the "
+           "shuffled order", "items": key},
+          open(f"{out}/checkset-key.json", "w"), indent=1)
 
 copy, ncopy = [], 0
 for i in sorted(s0):
