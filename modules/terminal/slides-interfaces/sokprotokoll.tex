@@ -4816,11 +4816,11 @@ som relevanta för påståendet.
   {Författaren har ännu inte granskat resultaten i den här bilagan i sin
   helhet.}} % sync english=21ea16 swedish=60ed7a
 
-\begin{onlyin}{english} % sync english=d383d0 swedish=62d481
+\begin{onlyin}{english} % sync english=fbdbdd swedish=d90541
 In \cref{sec:where-cli} we say that you meet the terminal on your own
 computer too: when you ask an AI assistant for help with a programming
 task, the code in its answers is often shell code, to be run in a
-terminal, and on Stack Overflow, for questions about npm packages, about
+terminal, and on Stack Overflow, for questions about npm packages, over
 two in five accepted answers contain a command.
 The sentence makes an empirical claim about the answers that
 programmers get.
@@ -4846,12 +4846,15 @@ We describe the search and the screening in
 \cref{sec:help-answers-further}.
 The records that bear on the claim are listed at the end, in
 \cref{sec:help-answers-hits}.
+The sentences that follow the one on npm in \cref{sec:where-cli}, on
+questions about git, rest on our own measurement, in
+\cref{app:git-answers}.
 \end{onlyin}
 \begin{onlyin}{swedish}
 I \cref{sec:where-cli} säger vi att du möter terminalen på din egen dator
 också: när du ber en AI-assistent om hjälp med en programmeringsuppgift
 är koden i dess svar ofta skalkod, som ska köras i en terminal, och på
-Stack Overflow innehåller ungefär två av fem accepterade svar på frågor
+Stack Overflow innehåller drygt två av fem accepterade svar på frågor
 om paket från npm ett kommando.
 Meningen gör ett empiriskt påstående om de svar som programmerare får.
 \begin{quote}
@@ -4875,6 +4878,8 @@ frågan i \cref{sec:help-answers-conclusion} och listar vad som återstår i
 \cref{sec:help-answers-further}.
 De poster som rör påståendet listas sist, i
 \cref{sec:help-answers-hits}.
+Meningarna som följer den om npm i \cref{sec:where-cli}, om frågor om
+git, vilar på vår egen mätning, i \cref{app:git-answers}.
 \end{onlyin}
 
 \section{\ensv{Method}{Metod}} % sync english=52a0f9 swedish=f41b92
@@ -5750,7 +5755,7 @@ sin tabell.
 \section{\ensv{Conclusion}{Slutsats}} % sync english=89db2a swedish=c3cc6f
 \label{sec:help-answers-conclusion}
 
-\begin{onlyin}{english} % sync english=44c3a7 swedish=703e2c
+\begin{onlyin}{english} % sync english=df8e32 swedish=66e08c
 Shell commands and scripts make up a sixth to almost a quarter of the
 code that AI assistants give developers, and on Stack Overflow they have
 been measured only for questions about packages.
@@ -5763,14 +5768,15 @@ suggest: in DevGPT, at most one answer in seven holds a Bash block (4,332
 blocks for 29,778 prompts, each with an answer; fewer if some answers
 hold several), and no study counts the answers that hold a command
 directly.
-On Stack Overflow, about two in five accepted answers to questions on
+On Stack Overflow, over two in five accepted answers to questions on
 using npm packages contain a command to run, while answers to
 package-manager problems more often give links.
 No study that we found measures this for Stack Overflow as a whole, or
-for novices.
+for novices; for questions about git we measured it ourselves, on Stack
+Overflow and in DevGPT, in \cref{app:git-answers}.
 The main text may therefore say that the code in AI assistants' answers
 is often shell code, with the shares of the code, and that on Stack
-Overflow about two in five accepted answers to questions about npm
+Overflow over two in five accepted answers to questions about npm
 packages contain a command.
 Nothing that we found measures how often a programmer who asks for help
 meets a command to type, and for AI assistants, per answer there is only
@@ -5793,13 +5799,14 @@ DevGPT innehåller högst ett svar av sju ett Bashblock (4\,332 block på
 29\,778 frågor, var och en med ett svar; färre om några svar innehåller
 flera), och ingen studie räknar direkt de svar som innehåller ett
 kommando.
-På Stack Overflow innehåller ungefär två av fem accepterade svar på
+På Stack Overflow innehåller drygt två av fem accepterade svar på
 frågor om att använda paket från npm ett kommando att köra, medan svar
 på problem med pakethanterare oftare ger länkar.
 Ingen studie som vi hittade mäter detta för Stack Overflow som helhet,
-eller för nybörjare.
+eller för nybörjare; för frågor om git mätte vi det själva, på Stack
+Overflow och i DevGPT, i \cref{app:git-answers}.
 Huvudtexten får därför säga att koden i AI-assistenters svar ofta är
-skalkod, med andelarna av koden, och att ungefär två av fem accepterade
+skalkod, med andelarna av koden, och att drygt två av fem accepterade
 svar på frågor om paket från npm på Stack Overflow innehåller ett
 kommando.
 Inget som vi hittade mäter hur ofta en programmerare som ber om hjälp
@@ -6009,4 +6016,797 @@ för vad de rapporterar, inte som belägg som rör påståendet.
 \end{onlyin}
 \begin{onlyin}{swedish}
 \input{litteratursokning/help-answers-terminal-full-sv}
+\end{onlyin}
+
+\chapter[\ensv{How often do the answers to questions about git contain a
+  command to type?}%
+  {Hur ofta innehåller svaren på frågor om git ett kommando att
+  skriva?}]% % sync english=6a939b swedish=ea710a
+  [\ensv{Commands in answers about git}%
+  {Kommandon i svar om git}]% % sync english=c63cb6 swedish=3c1ce4
+  {\ensv{How often do the answers to questions about git contain a
+  command to type?}%
+  {Hur ofta innehåller svaren på frågor om git ett kommando att
+  skriva?}} % sync english=6a939b swedish=ea710a
+\label{app:git-answers}
+
+\chapterprecis{\ensv{The author has not yet reviewed the results in this
+  appendix in full.}%
+  {Författaren har ännu inte granskat resultaten i den här bilagan i sin
+  helhet.}} % sync english=21ea16 swedish=60ed7a
+
+\begin{onlyin}{english} % sync english=f0eb4a swedish=d30174
+In \cref{sec:where-cli} we say that on Stack Overflow about half of the
+accepted answers to questions about git contain a command; that even
+when such a question names an editor or a graphical git client, two in
+five accepted answers give a command and three in ten give steps in the
+graphical interface; and that when developers asked ChatGPT about git,
+about two in five of its answers contained a command to type.
+No study that we found measures this (the search is in
+\cref{sec:git-answers-method}), so we measured it ourselves.
+This appendix asks: how often do the answers that programmers get to
+questions about git contain a command to type in a terminal, and how
+often steps in a graphical interface?
+We measured it in three groups: a random sample of the accepted answers
+to questions about git on Stack Overflow; accepted answers to questions
+about git that also name an editor or a graphical git client; and
+ChatGPT's answers to questions about git in conversations that
+developers shared in 2023.
+The measurement follows the study of npm questions by
+\textcite{Islam2022Npm}, which \cref{app:help-answers} cites, so that
+the two can be set side by side, with the reservations of
+\cref{sec:git-answers-discussion}.
+\end{onlyin}
+\begin{onlyin}{swedish}
+I \cref{sec:where-cli} säger vi att ungefär hälften av de accepterade
+svaren på frågor om git på Stack Overflow innehåller ett kommando; att
+även när en sådan fråga nämner en redigerare eller en grafisk klient för
+git ger två av fem accepterade svar ett kommando och tre av tio steg i
+det grafiska gränssnittet; och att när utvecklare frågade ChatGPT om git
+innehöll ungefär två av fem av dess svar ett kommando att skriva.
+Ingen studie som vi hittade mäter detta (sökningen finns i
+\cref{sec:git-answers-method}), så vi mätte det själva.
+Bilagan frågar: hur ofta innehåller de svar som programmerare får på
+frågor om git ett kommando att skriva i en terminal, och hur ofta steg i
+ett grafiskt gränssnitt?
+Vi mätte det i tre grupper: ett slumpmässigt urval av de accepterade
+svaren på frågor om git på Stack Overflow; accepterade svar på frågor om
+git som också nämner en redigerare eller en grafisk klient för git; och
+ChatGPT:s svar på frågor om git i samtal som utvecklare delade 2023.
+Mätningen följer studien av frågor om npm av \textcite{Islam2022Npm},
+som \cref{app:help-answers} citerar, så att de två kan ställas bredvid
+varandra, med förbehållen i \cref{sec:git-answers-discussion}.
+\end{onlyin}
+
+\section{\ensv{Method}{Metod}} % sync english=52a0f9 swedish=f41b92
+\label{sec:git-answers-method}
+
+\begin{onlyin}{english} % sync english=e89348 swedish=0da668
+An AI agent, a language model (Claude Opus) working for the author,
+searched the literature, drew the samples, wrote the codebook and the
+scripts and organized the coding; other agents coded the answers, as
+described below.
+Where this appendix says \emph{we}, it is the agents' work, which the
+author has not yet reviewed.
+The codebook, the filter for DevGPT and every change to them were
+written down, dated, before any answer was read.
+\end{onlyin}
+\begin{onlyin}{swedish}
+En AI-agent, en språkmodell (Claude Opus) som arbetade åt författaren,
+sökte i litteraturen, drog urvalen, skrev kodboken och skripten och
+organiserade kodningen; andra agenter kodade svaren, som beskrivs nedan.
+Där bilagan säger \emph{vi} är det agenternas arbete, som författaren
+ännu inte har granskat.
+Kodboken, filtret för DevGPT och varje ändring av dem skrevs ned, med
+datum, innan något svar lästes.
+\end{onlyin}
+
+\paragraph{\ensv{Literature search.}{Litteratursökning.}} % sync english=e81424 swedish=5ed9eb
+\begin{onlyin}{english} % sync english=6caf84 swedish=5575a1
+Before measuring, we searched for a study that measures this, on
+12 December 2026, with the tool \texttt{scholar} through the
+university's network, in OpenAlex (OA), Scopus, Web of Science (WoS),
+IEEE Xplore, arXiv and Semantic Scholar (S2); DBLP answers automated
+clients with a page that stops them, so it was not searched.
+Six queries, each requiring git or version control, are listed with
+their hits in \cref{tab:git-answers-queries}: three support queries for
+studies of the answers to questions about git, on question-and-answer
+sites and from AI assistants (S1 to S3); two counter queries for studies
+of graphical interfaces to git and of novices using git (C1, C2); and a
+repair query (R1), added after a search by meaning had found a study
+that the others missed.
+No search had an upper limit.
+The searches returned 1\,185 records after duplicates were merged, and
+Claude Sonnet agents screened every one of them from its title and
+abstract; no second screen checked them.
+None measures how often the answers to questions about git contain a
+command or steps in a graphical interface: 1\,014 records were off the
+subject, 148 were adjacent to it (105 without data on answers, 39 with
+data but no frequency, 4 records of datasets), and 23 had no abstract and
+nothing in their titles on the subject.
+The nearest works study git's users, not the answers they get.
+In a survey spread through a student mailing list, developers and groups
+on the web forum Reddit, 78 per cent of 367 respondents had started
+using git on the command line\autocite[20]{HultstrandOlofsson2015}, and
+another survey and interviews of developers and students concluded that
+\textcquote[2]{SpandelKjellgren2014}{the preferred interface for working
+with Git seems to be command-line}.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Innan vi mätte sökte vi efter en studie som mäter detta, den 12 december
+2026, med verktyget \texttt{scholar} genom universitetets nätverk, i
+OpenAlex (OA), Scopus, Web of Science (WoS), IEEE Xplore, arXiv och
+Semantic Scholar (S2); DBLP svarar automatiska klienter med en sida som
+stoppar dem, så den genomsöktes inte.
+Sex frågor, som alla kräver git eller versionshantering, listas med sina
+träffar i \cref{tab:git-answers-queries}: tre stödfrågor efter studier
+av svaren på frågor om git, på frågesajter och från AI-assistenter (S1
+till S3); två motfrågor efter studier av grafiska gränssnitt till git och
+av nybörjare som använder git (M1, M2); och en lagningsfråga (R1), som
+lades till sedan en sökning efter betydelse hade hittat en studie som de
+andra missade.
+Ingen sökning hade någon övre gräns.
+Sökningarna gav 1\,185 poster efter att dubbletter slagits ihop, och
+agenter av Claude Sonnet gallrade varenda en från titel och
+sammanfattning; ingen andra gallring kontrollerade dem.
+Ingen mäter hur ofta svaren på frågor om git innehåller ett kommando
+eller steg i ett grafiskt gränssnitt: 1\,014 poster låg utanför ämnet,
+148 gränsade till det (105 utan data om svar, 39 med data men ingen
+frekvens, 4 poster för datamängder) och 23 saknade sammanfattning och
+hade inget om ämnet i titeln.
+De närmaste arbetena studerar gits användare, inte svaren de får.
+I en enkät som spreds genom en e-postlista för studenter, utvecklare
+och grupper på webbforumet Reddit hade 78 procent av 367 svarande börjat
+använda git på kommandoraden\autocite[20]{HultstrandOlofsson2015}, och
+en annan enkät och intervjuer med utvecklare och studenter kom fram till
+att \foreigntextcquote{english}[2]{SpandelKjellgren2014}{the preferred
+interface for working with Git seems to be command-line}.
+\end{onlyin}
+
+\begin{table}[tbp]
+  % Author's note: the session is help-answers-git, exported to
+  % litteratursokning/help-answers-git.csv (2026-12-13); every record
+  % is discarded with its exclusion criterion as tag (984 other-sense,
+  % 105 no-data, 39 no-frequency, 52 no-abstract, 5 dataset-record).
+  % S1-S3, C1, C2, R1 are the agent's g1-g3, c1, c2, c3; the
+  % check-by-meaning runs are check-meaning*.csv in the agent's plans.
+\begin{onlyin}{english} % sync english=da2b7d swedish=215e8e
+  \begin{sidecaption}{The queries of the search for a study of commands
+    in the answers to questions about git, with their hits per
+    database.
+    Every query also requires \enquote{git} or \enquote{version
+    control}.
+    S: support query; C: counter query, for the graphical side and for
+    novices; R: repair query, added after a search by meaning found a
+    thesis that the others had missed.
+    Databases: OpenAlex (OA; not open access), Scopus, Web of Science
+    (WoS), IEEE Xplore (IEEE), arXiv, Semantic Scholar (S2); Semantic
+    Scholar needed retries for S1, S2, S3 and C1 (four for C1).
+    Searched 12 December 2026.}[tab:git-answers-queries]
+    \centering\footnotesize
+    \begin{tabular}{@{}lp{0.40\linewidth}rrrrrr@{}}
+      \toprule
+      & Query concept & OA & Scopus & WoS & IEEE & arXiv & S2 \\
+      \midrule
+      S1 & Stack Overflow or Q\&A sites with answers, commands or the
+           command line & 28 & 24 & 14 & 21 & 4 & 33 \\
+      S2 & ChatGPT, LLMs, AI assistants, Copilot or chatbots with
+           commands, the command line or answers
+           & 267 & 55 & 38 & 48 & 25 & 39 \\
+      S3 & Stack Overflow with questions, difficulties, challenges or
+           topics & 22 & 15 & 12 & 38 & 2 & 15 \\
+      \midrule
+      C1 & GUI, IDE, GitHub Desktop or git clients with help, answers,
+           Stack Overflow or novices
+           & 318 & 164 & 107 & 203 & 36 & 176 \\
+      C2 & Novices, students or beginners with the command line, CLI,
+           GUI or IDE & 89 & 32 & 13 & 27 & 3 & 48 \\
+      \midrule
+      R1 & The command line, CLI or terminal with GUI, graphical or IDE
+           & 101 & 18 & 12 & 25 & 4 & 34 \\
+      \bottomrule
+    \end{tabular}
+  \end{sidecaption}
+\end{onlyin}
+\begin{onlyin}{swedish}
+  \begin{sidecaption}{Frågorna i sökningen efter en studie av kommandon
+    i svaren på frågor om git, med deras träffar per databas.
+    Varje fråga kräver också \enquote{git} eller \enquote{version
+    control}.
+    S: stödfråga; M: motfråga, för den grafiska sidan och för nybörjare;
+    R: lagningsfråga, tillagd sedan en sökning efter betydelse hittat en
+    uppsats som de andra hade missat.
+    Databaser: OpenAlex (OA; inte \foreignlanguage{english}{open
+    access}), Scopus, Web of Science (WoS), IEEE Xplore (IEEE), arXiv,
+    Semantic Scholar (S2); Semantic Scholar krävde nya försök för S1,
+    S2, S3 och M1 (fyra för M1).
+    Sökt den 12 december 2026.}[tab:git-answers-queries]
+    \centering\footnotesize
+    \begin{tabular}{@{}lp{0.40\linewidth}rrrrrr@{}}
+      \toprule
+      & Frågans begrepp & OA & Scopus & WoS & IEEE & arXiv & S2 \\
+      \midrule
+      S1 & Stack Overflow eller frågesajter med answers, commands eller
+           command line & 28 & 24 & 14 & 21 & 4 & 33 \\
+      S2 & ChatGPT, LLM, AI-assistenter, Copilot eller chatbotar med
+           commands, command line eller answers
+           & 267 & 55 & 38 & 48 & 25 & 39 \\
+      S3 & Stack Overflow med questions, difficulties, challenges eller
+           topics & 22 & 15 & 12 & 38 & 2 & 15 \\
+      \midrule
+      M1 & GUI, IDE, GitHub Desktop eller git-klienter med help,
+           answers, Stack Overflow eller novices
+           & 318 & 164 & 107 & 203 & 36 & 176 \\
+      M2 & Novices, students eller beginners med command line, CLI, GUI
+           eller IDE & 89 & 32 & 13 & 27 & 3 & 48 \\
+      \midrule
+      R1 & Command line, CLI eller terminal med GUI, graphical eller IDE
+           & 101 & 18 & 12 & 25 & 4 & 34 \\
+      \bottomrule
+    \end{tabular}
+  \end{sidecaption}
+\end{onlyin}
+\end{table}
+
+\paragraph{\ensv{Stack Overflow: the day sample.}%
+  {Stack Overflow: dagurvalet.}} % sync english=94dc25 swedish=49d5a7
+\begin{onlyin}{english} % sync english=10bf7a swedish=259a01
+The population is the questions tagged \texttt{git} on Stack Overflow
+that have an accepted answer: 81\,355 on 13 December 2026, from the
+first such question, on 3 August 2008, to 12 December 2026, the last
+whole day.
+We read them through Stack Exchange's public programming interface,
+without a key and sending no personal details.
+The unit of sampling is a day (in UTC): we drew days at random and took
+every question of the day that has an accepted answer, and coded that
+answer.
+A first draw of 16 days (seed 20261213) gave 216 questions, but only 13
+from before 2013 and 3 from 2023 or later.
+Before any answer was fetched, we therefore divided the days into four
+periods, up to 2012, 2013 to 2017, 2018 to 2022 and 2023 on; kept the
+first draw, whose days in each period are a random sample of that
+period's days; and drew further days at random in the two thin periods
+(seeds 20261215 and 20261216) until each held at least 50 questions.
+The sample is 314 questions from 31 days (\cref{tab:git-answers-results});
+in the last period, 14 of the 28 days drawn had no question with an
+accepted answer.
+Each period is weighted by its number of questions with an accepted
+answer (16\,360, 38\,444, 23\,371 and 3\,180), so that the share for the
+whole sample is a weighted mean of the periods' shares.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Populationen är frågorna märkta \texttt{git} på Stack Overflow som har
+ett accepterat svar: 81\,355 den 13 december 2026, från den första
+sådana frågan, den 3 augusti 2008, till den 12 december 2026, den sista
+hela dagen.
+Vi läste dem genom Stack Exchanges öppna programmeringsgränssnitt, utan
+nyckel och utan att skicka några personuppgifter.
+Urvalsenheten är en dag (i UTC): vi drog dagar slumpmässigt och tog
+varje fråga från dagen som har ett accepterat svar, och kodade det
+svaret.
+En första dragning av 16 dagar (frö 20261213) gav 216 frågor, men bara
+13 från före 2013 och 3 från 2023 eller senare.
+Innan något svar hämtades delade vi därför in dagarna i fyra perioder,
+till och med 2012, 2013 till 2017, 2018 till 2022 och från 2023; behöll
+den första dragningen, vars dagar i varje period är ett slumpmässigt
+urval av periodens dagar; och drog fler dagar slumpmässigt i de två tunna
+perioderna (frön 20261215 och 20261216) tills var och en rymde minst 50
+frågor.
+Urvalet är 314 frågor från 31 dagar (\cref{tab:git-answers-results}); i
+den sista perioden hade 14 av de 28 dragna dagarna ingen fråga med ett
+accepterat svar.
+Varje period vägs med sitt antal frågor med ett accepterat svar
+(16\,360, 38\,444, 23\,371 och 3\,180), så att andelen för hela urvalet
+är ett vägt medelvärde av periodernas andelar.
+\end{onlyin}
+
+\paragraph{\ensv{Stack Overflow: questions that name a graphical
+  tool.}%
+  {Stack Overflow: frågor som nämner ett grafiskt verktyg.}} % sync english=ceb6ae swedish=bdafac
+\begin{onlyin}{english} % sync english=68566e swedish=b77c90
+To see the answers when the asker works in a graphical tool, we took
+the questions tagged \texttt{git} together with one of five tags for
+editors and graphical git clients, with their numbers of questions with
+an accepted answer: \texttt{visual-studio} (808), \texttt{vs-code} (641),
+\texttt{intellij-idea} (655), \texttt{atlassian-sourcetree} (712) and
+\texttt{github-desktop} (78).
+Each combination was listed in full and 20 questions were drawn from it
+at random, in the same run and with the same seed as the first day
+draw, 100 in all.
+This group, the GUI group, shows the answers to questions that name such
+a tool; it is not weighted to stand for all of them, but weighting the
+five tags by their sizes changes its shares of commands and of
+graphical steps by less than half a percentage point.
+\end{onlyin}
+\begin{onlyin}{swedish}
+För att se svaren när den som frågar arbetar i ett grafiskt verktyg tog
+vi frågorna märkta \texttt{git} tillsammans med en av fem märkningar för
+redigerare och grafiska klienter för git, med deras antal frågor med ett
+accepterat svar: \texttt{visual-studio} (808), \texttt{vs-code} (641),
+\texttt{intellij-idea} (655), \texttt{atlassian-sourcetree} (712) och
+\texttt{github-desktop} (78).
+Varje kombination listades i sin helhet och 20 frågor drogs ur den
+slumpmässigt, i samma körning och med samma frö som den första
+dragningen av dagar, 100 sammanlagt.
+Den här gruppen, GUI-gruppen, visar svaren på frågor som nämner ett
+sådant verktyg; den är inte vägd för att stå för dem alla, men att väga
+de fem märkningarna efter deras storlek ändrar dess andelar kommandon
+och grafiska steg med mindre än en halv procentenhet.
+\end{onlyin}
+
+\paragraph{DevGPT.}
+\begin{onlyin}{english} % sync english=b56f47 swedish=2588a4
+For ChatGPT we used DevGPT\autocite{Xiao2024DevGPT}, conversations with
+ChatGPT that developers shared by link on GitHub and Hacker News, in its
+snapshot of 12 October 2023, the one archived on
+Zenodo\autocite{Xiao2023DevGPTData}.
+Its six files hold 4\,460 shared conversations whose link worked when
+the data were collected (counted once per file), with 27\,093 pairs of a
+prompt and its answer.
+A filter on the prompts, written before any prompt was read, kept the
+first prompt of each conversation that names git, a git command or file,
+version control, a merge conflict or a pull request, or a git host or
+client together with a word for a git operation; links were removed
+first, so that a link to GitHub alone does not match.
+It kept 371 prompts, 341 once conversations shared in more than one file
+were counted once.
+Both coders (below) then judged, blind to each other, whether a prompt
+asks for help with git, also through a host or a client (\emph{yes});
+asks only for text for git, such as a commit message (\emph{msg}); or
+names git only as where the code lives (\emph{no}).
+With the third coder's ruling on the 6 prompts where they differed, there
+were 64 yes, 4 msg and 273 no, so the filter's precision was 19 per cent
+(64 of 341).
+The 64 conversations are from 31 May to 10 October 2023; 34 used GPT-4
+and 24 GPT-3.5, and 59 are in English.
+\end{onlyin}
+\begin{onlyin}{swedish}
+För ChatGPT använde vi DevGPT\autocite{Xiao2024DevGPT}, samtal med
+ChatGPT som utvecklare delade med en länk på GitHub och Hacker News, i
+dess ögonblicksbild från den 12 oktober 2023, den som är arkiverad på
+Zenodo\autocite{Xiao2023DevGPTData}.
+Dess sex filer rymmer 4\,460 delade samtal vars länk fungerade när
+data samlades in (räknade en gång per fil), med 27\,093 par av en fråga
+och dess svar.
+Ett filter på frågorna, skrivet innan någon fråga lästes, behöll den
+första frågan i varje samtal som nämner git, ett kommando eller en fil
+i git, versionshantering, en sammanslagningskonflikt eller en
+\foreignlanguage{english}{pull request}, eller en värd eller klient för
+git tillsammans med ett ord för en operation i git; länkar togs bort
+först, så att en länk till GitHub inte räcker för att matcha.
+Det behöll 371 frågor, 341 när samtal som delats i mer än en fil
+räknades en gång.
+Båda kodarna (nedan) bedömde sedan, blinda för varandra, om en fråga ber
+om hjälp med git, också genom en värd eller en klient (\emph{ja}); bara
+ber om text för git, som ett commit-meddelande (\emph{msg}); eller
+nämner git bara som platsen där koden finns (\emph{nej}).
+Med den tredje kodarens avgörande för de 6 frågor där de skilde sig blev
+det 64 ja, 4 msg och 273 nej, så filtrets precision var 19 procent (64
+av 341).
+De 64 samtalen är från 31 maj till 10 oktober 2023; 34 använde GPT-4 och
+24 GPT-3.5, och 59 är på engelska.
+\end{onlyin}
+
+\paragraph{\ensv{Codebook.}{Kodbok.}} % sync english=116eb7 swedish=bcc0fb
+\begin{onlyin}{english} % sync english=3e3ce0 swedish=8586d4
+Each answer was coded for two attributes.
+\emph{Command} (C): the answer gives at least one command for the reader
+to type in a terminal, a git command or any other, in a block of code,
+inline or in prose that tells the reader to run it.
+\emph{Graphical steps} (G): the answer gives at least one step in a
+graphical interface, such as a menu, a button, a dialog or a keyboard
+shortcut in an editor, a git client or a web interface.
+C follows the attribute \emph{execute command} of
+\textcite{Islam2022Npm}, narrowed to a command given to type; a looser
+flag (X) follows their wording, \textcquote[14]{Islam2022Npm}{\textins*{t}he
+accepted answer explicitly mentions executing commands}, and also
+counts a command that the answer names without giving it to type.
+Fourteen rules settle the edge cases: for instance, a command quoted
+from the question as a diagnosis, the content of a configuration file
+or a script, code that calls git from a program, and a link to the
+documentation are not C, and an answer that gives a way on the command
+line and another in an editor has both C and G.
+Three further flags record a link (L), the content of a file (F) and,
+for C, whether the commands are git's, other shell commands or both.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Varje svar kodades för två egenskaper.
+\emph{Kommando} (C): svaret ger minst ett kommando som läsaren ska skriva
+i en terminal, ett git-kommando eller något annat, i ett kodblock, i
+löptexten som kod eller i prosa som säger åt läsaren att köra det.
+\emph{Grafiska steg} (G): svaret ger minst ett steg i ett grafiskt
+gränssnitt, till exempel en meny, en knapp, en dialogruta eller ett
+kortkommando i en redigerare, en klient för git eller ett
+webbgränssnitt.
+C följer egenskapen \foreignlanguage{english}{\emph{execute command}}
+hos \textcite{Islam2022Npm}, avgränsad till ett kommando som ges att
+skriva; en lösare flagga (X) följer deras formulering,
+\foreigntextcquote{english}[14]{Islam2022Npm}{\textins*{t}he accepted
+answer explicitly mentions executing commands}, och räknar också ett
+kommando som svaret nämner utan att ge det att skriva.
+Fjorton regler avgör gränsfallen: till exempel är ett kommando som
+citeras ur frågan som en diagnos, innehållet i en konfigurationsfil
+eller ett skript, kod som anropar git från ett program och en länk till
+dokumentationen inte C, och ett svar som ger ett sätt på kommandoraden
+och ett annat i en redigerare har både C och G.
+Ytterligare tre flaggor registrerar en länk (L), innehållet i en fil (F)
+och, för C, om kommandona är gits, andra skalkommandon eller båda.
+\end{onlyin}
+
+\paragraph{\ensv{Coders and agreement.}{Kodare och samstämmighet.}} % sync english=023863 swedish=75e867
+\begin{onlyin}{english} % sync english=d0e5eb swedish=d87655
+Two coders, A and B, coded every item blind to each other and, on Stack
+Overflow, to the item's group, with the items in an order shuffled by a
+stated seed (20261218 for Stack Overflow, 20261219 for DevGPT).
+Each coder is a role: one Claude Sonnet agent per sheet of items played
+it, with the same instructions for every sheet.
+Each code carries a reason quoting the words of the answer that decide
+it.
+A third agent, Claude Opus, settled every item on which A and B differed,
+from both codes and both reasons.
+Since A and B are the same two roles for every item, we measure their
+agreement with Cohen's kappa, which is suited to two
+coders\autocite[27]{Hallgren2012}.
+On the 414 answers from Stack Overflow they agreed on C for 98.6 per
+cent of the answers (kappa 0.97) and on G for 99.8 per cent (kappa
+0.99); the 50 answers on which they differed in any code, 22 of them
+only over X, went to the third coder.
+For DevGPT they agreed on the question of git for 98.2 per cent of the
+341 prompts (kappa 0.95; 6 to the third coder), and on C and on G for
+all 68 yes and msg items (kappa 1.00); 12 went to the third coder over
+one of the flags.
+A check set of 30 items, 10 from each group drawn with seed 20261214,
+is ready for the author to code by hand, to measure the agents against
+a human; it has not been coded yet.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Två kodare, A och B, kodade varje post blinda för varandra och, på Stack
+Overflow, för postens grupp, med posterna i en ordning blandad med ett
+angivet frö (20261218 för Stack Overflow, 20261219 för DevGPT).
+Varje kodare är en roll: en agent av Claude Sonnet per blad med poster
+spelade den, med samma instruktioner för varje blad.
+Varje kod har en motivering som citerar de ord i svaret som avgör den.
+En tredje agent, Claude Opus, avgjorde varje post där A och B skilde
+sig, utifrån båda koderna och båda motiveringarna.
+Eftersom A och B är samma två roller för varje post mäter vi deras
+samstämmighet med Cohens kappa, som passar för två
+kodare\autocite[27]{Hallgren2012}.
+För de 414 svaren från Stack Overflow var de överens om C för 98,6
+procent av svaren (kappa 0,97) och om G för 99,8 procent (kappa 0,99);
+de 50 svar där de skilde sig i någon kod, 22 av dem bara över X,
+gick till den tredje kodaren.
+För DevGPT var de överens om frågan om git för 98,2 procent av de 341
+frågorna (kappa 0,95; 6 till den tredje kodaren), och om C och om G för
+alla 68 ja- och msg-poster (kappa 1,00); 12 gick till den tredje
+kodaren över någon av flaggorna.
+En kontrollmängd på 30 poster, 10 ur varje grupp dragna med frö
+20261214, är redo för författaren att koda för hand, för att mäta
+agenterna mot en människa; den har inte kodats än.
+\end{onlyin}
+
+\paragraph{\ensv{Intervals.}{Intervall.}} % sync english=d40ec5 swedish=a88842
+\begin{onlyin}{english} % sync english=803ee7 swedish=32d95d
+For a share in a simple random sample we give the Wilson score
+interval\autocite{ONeill2021Wilson}, which one comparison of intervals
+for a binomial proportion recommends for small
+samples\autocite{BrownCaiDasGupta2001}; another recommends the
+Clopper--Pearson mid-P interval instead\autocite{Gillibert2021Binomial},
+which for every share given here differs from Wilson's by at most half
+a percentage point.
+The day sample is not a simple random sample of questions: the
+questions of one day were drawn together.
+Since a resampling scheme should follow the way the data were
+generated\autocite{LoyKorobova2023}, we resample whole days with
+replacement within each period, a cluster bootstrap, and take the 2.5th
+and 97.5th percentiles of the weighted share in 10\,000 resamples (seed
+20261217).
+A period holds only four to fourteen days, so there are few days to
+resample: from four days, only 35 different sets of days.
+For C the bootstrap interval came out narrower than the Wilson interval
+in every period and for the whole sample, and for G it came out wider
+for the whole sample; we do not know which is nearer the truth, so we
+give both, and the main text follows the wider.
+\end{onlyin}
+\begin{onlyin}{swedish}
+För en andel i ett enkelt slumpmässigt urval anger vi Wilsons
+intervall\autocite{ONeill2021Wilson}, som en jämförelse av intervall för
+en binomial andel rekommenderar för små
+urval\autocite{BrownCaiDasGupta2001}; en annan rekommenderar i stället
+Clopper--Pearsons mid-P-intervall\autocite{Gillibert2021Binomial}, som
+för varje andel här skiljer sig från Wilsons med högst en halv
+procentenhet.
+Dagurvalet är inte ett enkelt slumpmässigt urval av frågor: frågorna
+från en dag drogs tillsammans.
+Eftersom en omdragning bör följa hur data uppstod\autocite{LoyKorobova2023}
+drar vi hela dagar med återläggning inom varje period, en
+klusterbootstrap, och tar 2,5:e och 97,5:e percentilerna av den vägda
+andelen i 10\,000 omdragningar (frö 20261217).
+En period rymmer bara fyra till fjorton dagar, så det finns få dagar att
+dra ur: ur fyra dagar bara 35 olika mängder av dagar.
+För C blev bootstrapintervallet smalare än Wilsons i varje period och för
+hela urvalet, och för G blev det bredare för hela urvalet; vi vet inte
+vilket som ligger närmast sanningen, så vi anger båda, och huvudtexten
+följer det bredare.
+\end{onlyin}
+
+\paragraph{Data.}
+% Author's note: the data are in git-answers/ beside this file (README
+% there): scripts, seeds, post ids, DevGPT share links, every code; the
+% coders' reasons are blanked, no answer text, no usernames. The
+% working files with answer texts stay outside git.
+\begin{onlyin}{english} % sync english=4b64f4 swedish=ff26ea
+The scripts, the seeds, the identifiers of the questions, answers and
+conversations, and every code are kept with the sources of these notes.
+The texts of the answers and prompts are not, and no username was stored.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Skripten, fröna, identiteterna för frågorna, svaren och samtalen, och
+varje kod finns sparade med källorna till de här anteckningarna.
+Texterna i svaren och frågorna gör det inte, och inget användarnamn
+sparades.
+\end{onlyin}
+
+\section{\ensv{Results}{Resultat}} % sync english=219c4a swedish=6e45f9
+\label{sec:git-answers-results}
+
+\begin{onlyin}{english} % sync english=b3b915 swedish=220864
+In the day sample, 55.6 per cent of the accepted answers give a command
+to type, weighted by period (\cref{tab:git-answers-results}); the
+bootstrap interval runs from 52.0 to 59.7 per cent and the wider Wilson
+interval, of the unweighted share of 171 in 314 (54.5 per cent), from
+48.9 to 59.9.
+Per period the share lies between 49 and 59 per cent, with overlapping
+intervals.
+Graphical steps are rare: 5.8 per cent (bootstrap 3.3 to 8.9, here the
+wider interval).
+Of the 314 answers, 167 give a command only, 13 graphical steps only and
+4 both, and 130 give neither.
+Of the 171 answers with a command, 126 give git commands only, 29 git
+and other shell commands, and 16 other shell commands only.
+By the looser wording of \textcite{Islam2022Npm} (X), 64.9 per cent
+mention running a command (bootstrap 60.7 to 68.9).
+\end{onlyin}
+\begin{onlyin}{swedish}
+I dagurvalet ger 55,6 procent av de accepterade svaren ett kommando att
+skriva, vägt efter period (\cref{tab:git-answers-results});
+bootstrapintervallet går från 52,0 till 59,7 procent och det bredare
+Wilsonintervallet, för den ovägda andelen 171 av 314 (54,5 procent),
+från 48,9 till 59,9.
+Per period ligger andelen mellan 49 och 59 procent, med överlappande
+intervall.
+Grafiska steg är ovanliga: 5,8 procent (bootstrap 3,3 till 8,9, här det
+bredare intervallet).
+Av de 314 svaren ger 167 bara ett kommando, 13 bara grafiska steg och 4
+båda, och 130 ger inget av dem.
+Av de 171 svaren med ett kommando ger 126 bara git-kommandon, 29
+git-kommandon och andra skalkommandon, och 16 bara andra skalkommandon.
+Enligt den lösare formuleringen hos \textcite{Islam2022Npm} (X) nämner
+64,9 procent att ett kommando ska köras (bootstrap 60,7 till 68,9).
+\end{onlyin}
+
+\begin{onlyin}{english} % sync english=442b00 swedish=d78cb6
+In the GUI group, 39 of the 100 answers give a command (Wilson 30.0 to
+48.8 per cent) and 29 give graphical steps (21.0 to 38.5): 34 a command
+only, 24 graphical steps only, 5 both and 37 neither.
+Per tag, 4 to 11 of the 20 answers give a command (fewest for
+\texttt{intellij-idea}, most for \texttt{atlassian-sourcetree}) and 4 to
+9 give graphical steps (most for \texttt{vs-code}); with 20 answers per
+tag these counts are rough.
+\end{onlyin}
+\begin{onlyin}{swedish}
+I GUI-gruppen ger 39 av de 100 svaren ett kommando (Wilson 30,0 till
+48,8 procent) och 29 ger grafiska steg (21,0 till 38,5): 34 bara ett
+kommando, 24 bara grafiska steg, 5 båda och 37 inget av dem.
+Per märkning ger 4 till 11 av de 20 svaren ett kommando (färst för
+\texttt{intellij-idea}, flest för \texttt{atlassian-sourcetree}) och 4
+till 9 ger grafiska steg (flest för \texttt{vs-code}); med 20 svar per
+märkning är de här antalen grova.
+\end{onlyin}
+
+\begin{onlyin}{english} % sync english=a0dcca swedish=4b0de4
+Of ChatGPT's 64 answers to questions about git in DevGPT, 27 give a
+command to type (42.2 per cent, Wilson 30.9 to 54.4) and 6 give
+graphical steps (9.4 per cent, 4.4 to 19.0); with the 4 msg items, 29 of
+68 give a command (42.6 per cent, 31.6 to 54.5).
+Of the 64, 35 give neither, and 29 give the content of a file (F).
+The share differs with where the conversation was shared: 17 of the 28
+shared from a file in a repository give a command, but 2 of the 15
+shared from a commit.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Av ChatGPT:s 64 svar på frågor om git i DevGPT ger 27 ett kommando att
+skriva (42,2 procent, Wilson 30,9 till 54,4) och 6 ger grafiska steg
+(9,4 procent, 4,4 till 19,0); med de 4 msg-posterna ger 29 av 68 ett
+kommando (42,6 procent, 31,6 till 54,5).
+Av de 64 ger 35 inget av dem, och 29 ger innehållet i en fil (F).
+Andelen skiljer sig med var samtalet delades: 17 av de 28 som delades från en
+fil i ett kodförråd ger ett kommando, men 2 av de 15 som delades från en
+commit.
+\end{onlyin}
+
+\begin{table}[tbp]
+  % Author's note: the figures come from scripts/estimate.py and
+  % scripts/devgpt_estimate.py in git-answers/ (run 2026-12-13).
+\begin{onlyin}{english} % sync english=039474 swedish=3551ae
+  \begin{sidecaption}{Per cent of the answers to questions about git
+    that give a command to type (C), with 95 per cent intervals.
+    $n$: questions (days).
+    Bootstrap: days resampled within periods.
+    Wilson: as if the questions were drawn one by one; for the weighted
+    row, of the unweighted 171 of 314.
+    DevGPT: without and with the prompts that ask only for text for
+    git.}[tab:git-answers-results]
+    \centering\footnotesize
+    \begin{tabular}{@{}lrrcc@{}}
+      \toprule
+      Group & $n$ & C & Bootstrap & Wilson \\
+      \midrule
+      Day sample, up to 2012 & 59 (5) & 59.3 & 47.9--68.3 & 46.6--70.9 \\
+      Day sample, 2013--2017 & 137 (8) & 52.6 & 47.2--59.3 & 44.2--60.7 \\
+      Day sample, 2018--2022 & 63 (4) & 58.7 & 55.2--63.2 & 46.4--70.0 \\
+      Day sample, 2023 on & 55 (14) & 49.1 & 37.5--57.1 & 36.4--61.9 \\
+      Day sample, weighted & 314 (31) & 55.6 & 52.0--59.7 & 48.9--59.9 \\
+      \midrule
+      GUI group & 100 & 39.0 & & 30.0--48.8 \\
+      \midrule
+      DevGPT, git questions & 64 & 42.2 & & 30.9--54.4 \\
+      DevGPT, with text for git & 68 & 42.6 & & 31.6--54.5 \\
+      \bottomrule
+    \end{tabular}
+  \end{sidecaption}
+\end{onlyin}
+\begin{onlyin}{swedish}
+  \begin{sidecaption}{Procent av svaren på frågor om git som ger ett
+    kommando att skriva (C), med 95-procentsintervall.
+    $n$: frågor (dagar).
+    Bootstrap: dagar dragna om inom perioderna.
+    Wilson: som om frågorna dragits en och en; för den vägda raden, av
+    de ovägda 171 av 314.
+    DevGPT: utan och med de frågor som bara ber om text för
+    git.}[tab:git-answers-results]
+    \centering\footnotesize
+    \begin{tabular}{@{}lrrcc@{}}
+      \toprule
+      Grupp & $n$ & C & Bootstrap & Wilson \\
+      \midrule
+      Dagurval, till och med 2012 & 59 (5) & 59,3 & 47,9--68,3 & 46,6--70,9 \\
+      Dagurval, 2013--2017 & 137 (8) & 52,6 & 47,2--59,3 & 44,2--60,7 \\
+      Dagurval, 2018--2022 & 63 (4) & 58,7 & 55,2--63,2 & 46,4--70,0 \\
+      Dagurval, från 2023 & 55 (14) & 49,1 & 37,5--57,1 & 36,4--61,9 \\
+      Dagurval, vägt & 314 (31) & 55,6 & 52,0--59,7 & 48,9--59,9 \\
+      \midrule
+      GUI-gruppen & 100 & 39,0 & & 30,0--48,8 \\
+      \midrule
+      DevGPT, frågor om git & 64 & 42,2 & & 30,9--54,4 \\
+      DevGPT, med text för git & 68 & 42,6 & & 31,6--54,5 \\
+      \bottomrule
+    \end{tabular}
+  \end{sidecaption}
+\end{onlyin}
+\end{table}
+
+\section{\ensv{Discussion and limitations}{Diskussion och begränsningar}} % sync english=634094 swedish=5d16d0
+\label{sec:git-answers-discussion}
+
+\begin{onlyin}{english} % sync english=bf45a9 swedish=df9771
+Commands are common in the answers to questions about git, and graphical
+steps rare, unless the question names a graphical tool; even then, 39 of
+100 answers give a command and 29 graphical steps.
+Five limitations qualify this.
+First, we coded accepted answers only, as \textcite{Islam2022Npm} did,
+and as they stand today, after any edits; the other answers to a
+question, which a reader may also follow, were not coded.
+Second, each period holds only four to fourteen days, and for C the
+bootstrap's intervals came out narrower than Wilson's; we report the
+wider interval, so the share for the whole day sample is about half
+rather than more than half.
+Third, the coders are agents of one model family (Claude), not
+independent humans: their high agreement shows that the codebook is
+applied consistently, but agents of one family may share an error, and
+the human check set has not yet been coded.
+Fourth, DevGPT holds conversations that developers chose to share by a
+link on GitHub or Hacker News in 2023, with that year's models; it is
+not a probability sample of ChatGPT's answers, and today's assistants
+may answer otherwise.
+Fifth, the comparison with \textcite{Islam2022Npm}, about 44 per cent
+for questions about npm packages, is rough: their coders were others,
+their sample was drawn years before ours and their subject was another;
+our looser flag X, closest to their wording, gives 65 per cent for git.
+None of the groups was chosen for novices, and the shares say nothing
+direct about the answers that a first-year student gets.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Kommandon är vanliga i svaren på frågor om git, och grafiska steg
+ovanliga, utom när frågan nämner ett grafiskt verktyg; även då ger 39 av
+100 svar ett kommando och 29 grafiska steg.
+Fem begränsningar kvalificerar detta.
+För det första kodade vi bara accepterade svar, som
+\textcite{Islam2022Npm} gjorde, och så som de ser ut i dag, efter
+eventuella redigeringar; de andra svaren på en fråga, som en läsare
+också kan följa, kodades inte.
+För det andra rymmer varje period bara fyra till fjorton dagar, och för
+C blev bootstrapens intervall smalare än Wilsons; vi anger det bredare
+intervallet, så andelen för hela dagurvalet är ungefär hälften snarare
+än mer än hälften.
+För det tredje är kodarna agenter av en modellfamilj (Claude), inte
+oberoende människor: deras höga samstämmighet visar att kodboken
+tillämpas konsekvent, men agenter av en familj kan dela ett fel, och
+kontrollmängden för en människa har ännu inte kodats.
+För det fjärde rymmer DevGPT samtal som utvecklare valde att dela med en
+länk på GitHub eller Hacker News 2023, med det årets modeller; det är
+inte ett sannolikhetsurval av ChatGPT:s svar, och dagens assistenter kan
+svara annorlunda.
+För det femte är jämförelsen med \textcite{Islam2022Npm}, ungefär 44
+procent för frågor om paket från npm, grov: deras kodare var andra,
+deras urval drogs år före vårt och deras ämne var ett annat; vår lösare
+flagga X, närmast deras formulering, ger 65 procent för git.
+Ingen av grupperna valdes för nybörjare, och andelarna säger inget
+direkt om de svar som en förstaårsstudent får.
+\end{onlyin}
+
+\section{\ensv{Conclusion}{Slutsats}} % sync english=89db2a swedish=c3cc6f
+\label{sec:git-answers-conclusion}
+
+\begin{onlyin}{english} % sync english=3f8a52 swedish=a449c1
+About half of the accepted answers to questions about git on Stack
+Overflow give a command to type (56 per cent, with the wider interval
+from 49 to 60), and few give steps in a graphical interface (6 per
+cent).
+When the question names an editor or a graphical git client, two in
+five answers still give a command (39 per cent) and three in ten give
+graphical steps (29 per cent).
+Of ChatGPT's answers to developers' questions about git shared in 2023,
+about two in five gave a command (42 per cent, from 31 to 54).
+The main text may therefore say that about half of the accepted answers
+to questions about git contain a command, two in five when the question
+names a graphical tool, and that about two in five of ChatGPT's answers
+did.
+It should not say more than half, since the wider interval reaches
+below half, nor give these as the shares of the answers that novices
+get.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Ungefär hälften av de accepterade svaren på frågor om git på Stack
+Overflow ger ett kommando att skriva (56 procent, med det bredare
+intervallet från 49 till 60), och få ger steg i ett grafiskt gränssnitt
+(6 procent).
+När frågan nämner en redigerare eller en grafisk klient för git ger
+fortfarande två av fem svar ett kommando (39 procent) och tre av tio
+grafiska steg (29 procent).
+Av ChatGPT:s svar på utvecklares frågor om git som delades 2023 gav
+ungefär två av fem ett kommando (42 procent, från 31 till 54).
+Huvudtexten får därför säga att ungefär hälften av de accepterade svaren
+på frågor om git innehåller ett kommando, två av fem när frågan nämner
+ett grafiskt verktyg, och att ungefär två av fem av ChatGPT:s svar
+gjorde det.
+Den bör inte säga mer än hälften, eftersom det bredare intervallet når
+under hälften, och inte ange detta som andelarna av de svar som
+nybörjare får.
+\end{onlyin}
+
+\section{\ensv{Further work}{Fortsatt arbete}} % sync english=a44494 swedish=969e69
+\label{sec:git-answers-further}
+
+\begin{onlyin}{english} % sync english=ad6990 swedish=474388
+The check set awaits the author's hand coding, which would give an
+agreement between a human and the agents.
+More days per period would let the bootstrap resample from more days,
+so that its interval rests on more than a handful.
+Coding all the answers to a question, not only the accepted one, would
+show what a reader who scrolls on meets.
+For novices, the questions that students in a first programming course
+ask, put to today's AI assistants and coded with this codebook, would
+measure what the main text can now only suggest.
+\end{onlyin}
+\begin{onlyin}{swedish}
+Kontrollmängden väntar på författarens kodning för hand, som skulle ge en
+samstämmighet mellan en människa och agenterna.
+Fler dagar per period skulle låta bootstrapen dra ur fler dagar, så att
+dess intervall vilar på fler än en handfull.
+Att koda alla svar på en fråga, inte bara det accepterade, skulle visa
+vad en läsare som fortsätter att bläddra möter.
+För nybörjare skulle de frågor som studenter i en första
+programmeringskurs ställer, ställda till dagens AI-assistenter och
+kodade med den här kodboken, mäta det som huvudtexten nu bara kan
+antyda.
 \end{onlyin}

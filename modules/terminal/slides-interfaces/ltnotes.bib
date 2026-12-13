@@ -7194,3 +7194,204 @@
   url          = {https://code.visualstudio.com/docs/terminal/basics},
   urldate      = {2026-11-20},
 }
+
+% === provenance: ONeill2021Wilson ===
+% CLAIM: The Wilson score interval, introduced by Wilson (1927), is an
+%   interval for a binomial proportion, which assumes independent
+%   (exchangeable) binary observations.
+% FOUND-VIA: scholar search '("binomial proportion" OR "binomial
+%   proportions" OR "single proportion") AND ("confidence interval" OR
+%   "confidence intervals" OR "interval estimation") AND (Wilson OR Wald
+%   OR "Clopper-Pearson" OR "score interval" OR coverage OR comparison)'
+%   -n method-wilson-b -p openalex -p scopus -p wos -p ieee -p arxiv -p
+%   s2 --in title-abstract -l 0 (2026-12-13, KTH tunnel; 600 records,
+%   titles scanned for comparisons and definitions, not screened);
+%   retrieved with scholar pdf fetch --text 10.48550/arxiv.2109.12464.
+% PICKED: an open full text that states the interval's origin and its
+%   model in one place; Wilson (1927) itself was not obtained.
+% QUOTE (p. 1): "Wilson (1927) introduced a form of confidence interval
+%   for this problem that has now become known by the eponymous name of
+%   the “Wilson score interval”. ... The Wilson score interval arises in
+%   the context of the binomial model, best characterised by an underlying
+%   sequence of exchangeable binary values."
+% VERIFIED: full-text (arXiv preprint, 24 pp., in scholar's cache),
+%   2026-12-13. A preprint; used for the definition only.
+% COUNTER: see Gillibert2021Binomial -- a comparison that recommends
+%   another interval; for this appendix's shares the two differ by at
+%   most half a percentage point (computed, not cited).
+% DATE: 2026-12-13
+@misc{ONeill2021Wilson,
+  author     = {O'Neill, Ben},
+  title      = {Mathematical Properties and Finite-Population Correction
+                for the {Wilson} Score Interval},
+  year       = {2021},
+  eprint     = {2109.12464},
+  eprinttype = {arxiv},
+  doi        = {10.48550/arXiv.2109.12464}
+}
+
+% === provenance: Gillibert2021Binomial ===
+% CLAIM: Comparisons of intervals for a binomial proportion do not agree
+%   on one best interval: this one recommends the Clopper-Pearson mid-P
+%   interval, and finds that percentile bootstrap intervals for a
+%   proportion have biases of the same order as the Wald interval.
+% FOUND-VIA: the same search as ONeill2021Wilson (session
+%   method-wilson-b, 2026-12-13); retrieved with scholar pdf fetch --text
+%   10.48550/arxiv.2103.10463.
+% PICKED: a recent open comparison that includes the Wilson, Clopper-
+%   Pearson mid-P and bootstrap intervals; it qualifies the choice of the
+%   Wilson interval.
+% QUOTE (abstract): "The percentile and basic bootstrap CIs had the same
+%   bias order as Wald’s CI whereas the studentized CIs and BCa, modified
+%   for discrete bootstrap distributions, were less biased but not as
+%   efficient as the parametric methods. ... we recommend using the
+%   Clopper-Pearson mid-P CI for the estimation of a proportion except for
+%   observed-theoretical proportion comparison under controlled experimental
+%   conditions in which the Clopper-Pearson CI may be better."
+% VERIFIED: full-text (arXiv preprint, 20 pp., in scholar's cache),
+%   2026-12-13. A preprint; its bootstrap is over independent
+%   observations, not over clusters.
+% COUNTER: see ONeill2021Wilson -- the same search (method-wilson-b);
+%   this entry is itself the counter side for ONeill2021Wilson and
+%   BrownCaiDasGupta2001, which recommends the Wilson interval for small
+%   n.
+% DATE: 2026-12-13
+@misc{Gillibert2021Binomial,
+  author     = {Gillibert, André and Bénichou, Jacques and Falissard,
+                Bruno},
+  title      = {Two-Sided Confidence Interval of a Binomial Proportion:
+                How to Choose?},
+  year       = {2021},
+  eprint     = {2103.10463},
+  eprinttype = {arxiv},
+  doi        = {10.48550/arXiv.2103.10463}
+}
+
+% === provenance: LoyKorobova2023 ===
+% CLAIM: The cluster bootstrap resamples whole clusters with replacement
+%   and keeps all the cases of each drawn cluster; the resampling scheme
+%   should follow the way the data were generated.
+% FOUND-VIA: scholar search '(bootstrap OR bootstrapping OR resampling)
+%   AND ("clustered data" OR "cluster sampling" OR "cluster samples" OR
+%   "clustered binary" OR "few clusters" OR "small number of clusters")'
+%   -n method-cluster-bootstrap -p openalex -p scopus -p wos -p ieee -p
+%   arxiv -p s2 --in title-abstract -l 0 (2026-12-13, KTH tunnel; 1,122
+%   records, titles scanned, not screened); retrieved with scholar pdf
+%   fetch --text 10.48550/arXiv.2106.06568 (the arXiv version).
+% PICKED: an open full text that defines the scheme; Field and Welsh
+%   (2007), which it names as the source of the term, and a study of the
+%   cluster bootstrap with few clusters (Huang 2018) could not be
+%   obtained (no open copy; a bot check at Europe PMC).
+% QUOTE (arXiv version, p. 3): "The cases bootstrap is a fully
+%   nonparamteric bootstrap that resamples the clusters in the data set
+%   to generate bootstrap resamples. ... The choice of the exact resampling
+%   scheme should be dictated by the way the data were generated, since the
+%   cases bootstrap generates new data by mimicking this process. ... One
+%   version of the cases bootstrap is implemented by only resampling the
+%   clusters. This version of the bootstrap is what Field and Welsh (2007) term
+%   the cluster bootstrap"
+% VERIFIED: full-text (arXiv 2106.06568, 15 pp., in scholar's cache),
+%   2026-12-13; the journal version was not read.
+% COUNTER: scholar search '(bootstrap OR bootstrapping OR resampling)
+%   AND ("clustered data" OR ... OR "small number of clusters")' -n
+%   method-cluster-bootstrap (2026-12-13) -- titles on few clusters
+%   found (Huang 2018; wild bootstrap for few clusters in econometrics),
+%   none obtained; so the text makes no claim about how well the scheme
+%   does with few clusters. Gillibert2021Binomial finds percentile bootstrap
+%   intervals for a single proportion biased, which the text does not
+%   generalise to clusters.
+% DATE: 2026-12-13
+@article{LoyKorobova2023,
+  author  = {Loy, Adam and Korobova, Jenna},
+  title   = {Bootstrapping Clustered Data in {R} using lmeresampler},
+  journal = {The R Journal},
+  volume  = {14},
+  number  = {4},
+  pages   = {103--120},
+  year    = {2023},
+  doi     = {10.32614/RJ-2023-015}
+}
+
+% === provenance: HultstrandOlofsson2015 ===
+% CLAIM: In a self-selected online survey of 367 git users, 78 % said
+%   they had started with git on the command line.
+% FOUND-VIA: scholar session help-answers-git, query R1 '(git OR "version
+%   control") AND ("command line" OR "command-line" OR CLI OR terminal)
+%   AND (GUI OR GUIs OR graphical OR "graphical user interface" OR IDE OR
+%   IDEs)' --in title-abstract -l 0 (2026-12-12, openalex); full text from
+%   DiVA via scholar pdf fetch --text.
+% PICKED: the only work of the git search that measures which interface
+%   git users use; it does not measure answers.
+% QUOTE (p. 20): "The majority, 78.2% percent of the 367 respondents,
+%   stated that they started out with Git using the CLI and 21.8% of the
+%   respondents stated that they got started with the GUI."
+% QUOTE (abstract): "most users stop using graphical user interfaces, as
+%   their primary user interface, as they get more experience with Git"
+% VERIFIED: full-text (the DiVA PDF in scholar's cache), 2026-12-12. A
+%   bachelor's thesis, not peer reviewed; the survey was spread on
+%   Reddit, among other places, so its respondents chose themselves.
+% COUNTER: see SpandelKjellgren2014 -- the same direction, from another
+%   small survey; nothing found on the GUI side.
+% DATE: 2026-12-12
+@thesis{HultstrandOlofsson2015,
+  author      = {Olofsson, Robin and Hultstrand, Sebastian},
+  title       = {Git -- {CLI} or {GUI}: Which is Most Widely Used and Why?},
+  type        = {bathesis},
+  institution = {Blekinge Institute of Technology},
+  year        = {2015},
+  url         = {http://urn.kb.se/resolve?urn=urn:nbn:se:bth-10539}
+}
+
+% === provenance: SpandelKjellgren2014 ===
+% CLAIM: A survey and interviews of developers found that the preferred
+%   interface for git seems to be the command line.
+% FOUND-VIA: scholar session help-answers-git (2026-12-12, openalex and
+%   s2); full text from DiVA via scholar pdf fetch --text.
+% PICKED: the second work of the git search that reports which interface
+%   git users prefer; it does not measure answers.
+% QUOTE (abstract, p. 2): "the preferred interface for working with Git
+%   seems to be command-line"
+% VERIFIED: full-text (the DiVA PDF in scholar's cache), 2026-12-12. A
+%   bachelor's thesis, not peer reviewed; its figure of 97 % for the
+%   command line is taken second-hand from the Git User's Survey and is
+%   not used.
+% COUNTER: see HultstrandOlofsson2015.
+% DATE: 2026-12-12
+@thesis{SpandelKjellgren2014,
+  author      = {Spandel, Daniel and Kjellgren, Johannes},
+  title       = {Choosing between {Git} and {Subversion}: How Does the
+                 Choice Affect Software Developers?},
+  type        = {bathesis},
+  institution = {Blekinge Institute of Technology},
+  year        = {2014},
+  url         = {http://urn.kb.se/resolve?urn=urn:nbn:se:bth-2909}
+}
+
+% === provenance: Xiao2023DevGPTData ===
+% CLAIM: The DevGPT dataset is published on Zenodo under CC BY 4.0, and
+%   its snapshot of 12 October 2023 holds six files of shared
+%   conversations.
+% FOUND-VIA: known item, the dataset of Xiao2024DevGPT; Zenodo API
+%   records/10086809 and its zip's central directory, read 2026-12-13.
+% PICKED: the archived version of record of the data measured in
+%   Appendix F.
+% QUOTE (Zenodo metadata): title "DevGPT: Studying Developer-ChatGPT
+%   Conversations"; license "cc-by-4.0"; files of snapshot_20231012:
+%   *_commit_sharings.json, *_hn_sharings.json, *_pr_sharings.json,
+%   *_file_sharings.json, *_issue_sharings.json,
+%   *_discussion_sharings.json.
+% VERIFIED: full-text (the record's metadata and file list; the six
+%   files were downloaded from the project's GitHub repository and have
+%   the same sizes), 2026-12-13.
+% COUNTER: see Xiao2024DevGPT -- a data source, not a claim; the
+%   paper describes the same dataset.
+% DATE: 2026-12-13
+@dataset{Xiao2023DevGPTData,
+  author    = {Xiao, Tao and Treude, Christoph and Hata, Hideaki and
+               Matsumoto, Kenichi},
+  title     = {{DevGPT}: Studying Developer-{ChatGPT} Conversations},
+  publisher = {Zenodo},
+  year      = {2023},
+  date      = {2023-11-09},
+  doi       = {10.5281/zenodo.10086809}
+}

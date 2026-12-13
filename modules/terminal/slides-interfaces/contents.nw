@@ -1556,7 +1556,7 @@ på Linuxkärnan, men resten av systemet är inte som på en Linuxdator, så
 du kan inte räkna med samma kommandorad där.
 \end{onlyin}
 
-\begin{onlyin}{english} % sync english=2c922c swedish=febf27
+\begin{onlyin}{english} % sync english=495826 swedish=d2871e
 You will meet the terminal on your own computer too, whenever you
 program.  If you run a Python program in the editor VS Code, the editor
 runs it in its integrated terminal\autocite{VSCodeTerminalBasics}: the
@@ -1567,9 +1567,9 @@ assistant for help with a programming task, the code in its answers is
 often shell code, to be run in a terminal: in two large collections of
 conversations with AI assistants, 16 and 23 per cent of the code blocks
 were shell commands or
-scripts\autocite{Zhong2025CodeChat,Xiao2024DevGPT}; on Stack Overflow,
-for questions about npm packages, about two in five accepted answers
-contain a command\autocite{Islam2022Npm}.\footnote{The
+scripts\autocite{Zhong2025CodeChat,Xiao2024DevGPT}.  On Stack Overflow,
+for questions about npm packages, over two in five accepted answers
+contain a command\autocite{Islam2022Npm},\footnote{The
 scientific basis is in \cref{app:help-answers}: it asks how common
 commands to type in a terminal are in the answers that programmers get,
 and finds shell code at 16 to 23 per cent of the code in AI assistants'
@@ -1581,7 +1581,21 @@ more often give links.  No study that we found measures it for novices: of the
 two studies of students' chats with an AI assistant, the one in a first
 course codes what kind of help the answers gave, not whether they held
 commands, and the other, of senior students, names no such kind in its
-abstract.}
+abstract.} and for questions about git, about half do.  Git can also be
+used from editors and graphical clients, yet even when a question about
+git names one of them, two in five accepted answers give a command and
+three in ten give steps in the graphical interface; and when developers
+asked ChatGPT about git, about two in five of its answers contained a
+command to type.\footnote{The scientific basis is in
+\cref{app:git-answers}, our own measurement: it asks how often the
+answers to questions about git contain a command to type, and how often
+steps in a graphical interface, and finds a command in about half of a
+random sample of accepted answers on Stack Overflow (56 per cent), in
+two in five when the question names an editor or a graphical git client
+(39 per cent, with steps in its interface in 29 per cent), and in two in
+five of ChatGPT's answers to questions about git in a collection of
+conversations shared in 2023 (42 per cent).  AI agents coded the
+answers; a check by a human is still to be done.}
 \end{onlyin}
 \begin{onlyin}{swedish}
 Du möter terminalen på din egen dator också, så snart du programmerar.
@@ -1594,9 +1608,9 @@ AI-assistent om hjälp med en programmeringsuppgift är koden i dess svar
 ofta skalkod, som ska köras i en terminal: i två stora samlingar av
 samtal med AI-assistenter var 16 och 23 procent av kodblocken
 skalkommandon eller
-skalskript\autocite{Zhong2025CodeChat,Xiao2024DevGPT}; på Stack
-Overflow innehåller ungefär två av fem accepterade svar på frågor om
-paket från npm ett kommando\autocite{Islam2022Npm}.\footnote{Det
+skalskript\autocite{Zhong2025CodeChat,Xiao2024DevGPT}.  På Stack
+Overflow innehåller drygt två av fem accepterade svar på frågor om
+paket från npm ett kommando\autocite{Islam2022Npm},\footnote{Det
 vetenskapliga underlaget finns i \cref{app:help-answers}: den frågar hur
 vanliga kommandon att skriva i en terminal är i de svar som programmerare
 får, och finner skalkod i 16 till 23 procent av koden i AI-assistenters
@@ -1608,7 +1622,21 @@ Ingen studie som vi hittade mäter det för nybörjare: av de två studierna
 av studenters chattar med en AI-assistent kodar den i en första kurs
 vilket slags hjälp svaren gav, inte om de innehöll kommandon, och den
 andra, av studenter i slutet av utbildningen, nämner inget sådant slag i
-sin sammanfattning.}
+sin sammanfattning.} och ungefär hälften av svaren på frågor om git.  Git
+kan också användas från redigerare och grafiska klienter, men även när en
+fråga om git nämner en av dem ger två av fem accepterade svar ett
+kommando och tre av tio steg i det grafiska gränssnittet; och när
+utvecklare frågade ChatGPT om git innehöll ungefär två av fem av dess
+svar ett kommando att skriva.\footnote{Det vetenskapliga underlaget finns
+i \cref{app:git-answers}, vår egen mätning: den frågar hur ofta svaren
+på frågor om git innehåller ett kommando att skriva, och hur ofta steg i
+ett grafiskt gränssnitt, och finner ett kommando i ungefär hälften av ett
+slumpmässigt urval av accepterade svar på Stack Overflow (56 procent), i
+två av fem när frågan nämner en redigerare eller en grafisk klient för
+git (39 procent, med steg i dess gränssnitt i 29 procent), och i två av
+fem av ChatGPT:s svar på frågor om git i en samling samtal som delades
+2023 (42 procent).  AI-agenter kodade svaren; en kontroll av en människa
+återstår.}
 \end{onlyin}
 
 \mode<all>
