@@ -155,7 +155,8 @@ above, they take precedence.
    is given beside it for comparison. The report also gives the sample's
    distribution over years, and C by period: ≤ 2012, 2013–17, 2018–22,
    2023–.
-2. **The GUI group** is drawn per tag combination; see sampling.md.
+2. **The GUI group** is drawn per tag combination; see `so/samples.json`
+   (`gui_group`) and the README.
 3. **Step 0 by both coders.** Coders A and B each answer step 0 for every
    DevGPT candidate, blind. Their agreement on step 0 (percentage and
    Cohen's kappa) is reported, and the third coder resolves the

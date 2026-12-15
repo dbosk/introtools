@@ -85,6 +85,9 @@ To reproduce the figures in Appendix F from this directory, run:
     python3 -I scripts/so_agreement.py so
     python3 -I scripts/devgpt_estimate.py devgpt
 
+`estimate.py so` writes `so/final-codes.json` again; its output is
+byte-identical to the committed file (checked on 13 December 2026).
+
 The sampling and fetch scripts call the network and write to a directory
 outside git. With the same seeds they draw the same days. The questions
 on those days and their accepted answers may have changed since

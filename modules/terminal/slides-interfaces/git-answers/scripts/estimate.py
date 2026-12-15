@@ -22,6 +22,11 @@ def strat_est(items_by_h, flag):
     return sum(strata[h]['population_total'] / N * (sum(final[i][flag] == '1' for i in it) / len(it))
                for h, it in items_by_h.items())
 by_h = collections.defaultdict(list); days_h = collections.defaultdict(lambda: collections.defaultdict(list))
+# Every drawn day is a cluster, also a day without a git question that
+# has an accepted answer (14 of the 28 days of 2023-): the bootstrap
+# resamples the days that were drawn, not only the days that held items.
+for d in json.load(open(f'{S}/samples.json'))['day_sample']['days_drawn']:
+    days_h[d['stratum']][d['day']]
 for i in day:
     h = key[i]['stratum']; by_h[h].append(i); days_h[h][key[i]['day']].append(i)
 out = []
