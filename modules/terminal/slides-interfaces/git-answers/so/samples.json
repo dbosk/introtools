@@ -1,0 +1,5503 @@
+{
+ "seed": 20261213,
+ "drawn_at": "2026-12-13T08:22:54.724810+00:00",
+ "git_total_accepted": 81355,
+ "day_sample": {
+  "label": "day sample",
+  "tagged": "git",
+  "first_question_day": "2008-08-03",
+  "last_day": "2026-12-12",
+  "days_in_range": 6706,
+  "days_drawn": [
+   {
+    "day": "2013-01-01",
+    "n": 9,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2017-12-17",
+    "n": 5,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2013-01-25",
+    "n": 33,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2025-12-02",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2026-11-01",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2011-04-22",
+    "n": 13,
+    "stratum": "<=2012",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2013-11-23",
+    "n": 20,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2021-10-17",
+    "n": 10,
+    "stratum": "2018-22",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2021-12-15",
+    "n": 15,
+    "stratum": "2018-22",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2016-08-07",
+    "n": 9,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2014-08-12",
+    "n": 25,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2019-02-07",
+    "n": 24,
+    "stratum": "2018-22",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2014-02-22",
+    "n": 13,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2023-12-27",
+    "n": 3,
+    "stratum": "2023-",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2019-06-15",
+    "n": 14,
+    "stratum": "2018-22",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2016-12-16",
+    "n": 23,
+    "stratum": "2013-17",
+    "draw": "first (seed 20261213)"
+   },
+   {
+    "day": "2010-06-29",
+    "n": 16,
+    "stratum": "<=2012",
+    "draw": "boost (seed 20261215)"
+   },
+   {
+    "day": "2010-08-22",
+    "n": 2,
+    "stratum": "<=2012",
+    "draw": "boost (seed 20261215)"
+   },
+   {
+    "day": "2012-04-07",
+    "n": 16,
+    "stratum": "<=2012",
+    "draw": "boost (seed 20261215)"
+   },
+   {
+    "day": "2011-02-16",
+    "n": 12,
+    "stratum": "<=2012",
+    "draw": "boost (seed 20261215)"
+   },
+   {
+    "day": "2023-06-10",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-10-13",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-03-29",
+    "n": 1,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2023-02-21",
+    "n": 5,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2024-12-27",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-01-06",
+    "n": 1,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2026-04-05",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-07-10",
+    "n": 1,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2026-02-09",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2023-04-11",
+    "n": 6,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2023-08-06",
+    "n": 3,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2024-04-12",
+    "n": 6,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-04-11",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2026-10-20",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2026-11-13",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2026-04-22",
+    "n": 1,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2026-09-14",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2023-01-25",
+    "n": 15,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-11-25",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-03-14",
+    "n": 1,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2023-06-13",
+    "n": 5,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-12-09",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2025-09-23",
+    "n": 1,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2026-05-24",
+    "n": 0,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   },
+   {
+    "day": "2024-03-25",
+    "n": 6,
+    "stratum": "2023-",
+    "draw": "boost (seed 20261216)"
+   }
+  ],
+  "n": 314,
+  "items": [
+   {
+    "question_id": 14106981,
+    "creation_date": 1356999365,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 14128624,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14106982,
+    "creation_date": 1356999373,
+    "tags": [
+     "git",
+     "rsa"
+    ],
+    "accepted_answer_id": 14106997,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14107367,
+    "creation_date": 1357005477,
+    "tags": [
+     "eclipse",
+     "git",
+     "egit",
+     "jgit"
+    ],
+    "accepted_answer_id": 14107407,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14110862,
+    "creation_date": 1357046752,
+    "tags": [
+     "objective-c",
+     "git",
+     "cocoa"
+    ],
+    "accepted_answer_id": 14110921,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14112112,
+    "creation_date": 1357057975,
+    "tags": [
+     "eclipse",
+     "git",
+     "egit"
+    ],
+    "accepted_answer_id": 14113149,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14112145,
+    "creation_date": 1357058234,
+    "tags": [
+     "git",
+     "upload",
+     "github",
+     "github-for-windows"
+    ],
+    "accepted_answer_id": 14112521,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14113167,
+    "creation_date": 1357065702,
+    "tags": [
+     "git",
+     "git-rebase"
+    ],
+    "accepted_answer_id": 14113277,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14114850,
+    "creation_date": 1357079533,
+    "tags": [
+     "git",
+     "webserver",
+     "staging",
+     "nearlyfreespeech"
+    ],
+    "accepted_answer_id": 14115048,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14115116,
+    "creation_date": 1357081871,
+    "tags": [
+     "git",
+     "corrupt"
+    ],
+    "accepted_answer_id": 14151074,
+    "is_answered": true,
+    "day": "2013-01-01",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 47855676,
+    "creation_date": 1513517823,
+    "tags": [
+     "git",
+     "github",
+     "github-api"
+    ],
+    "accepted_answer_id": 47857425,
+    "is_answered": true,
+    "day": "2017-12-17",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 47857829,
+    "creation_date": 1513532630,
+    "tags": [
+     "linux",
+     "windows",
+     "git",
+     "ubuntu",
+     "bitbucket"
+    ],
+    "accepted_answer_id": 47858216,
+    "is_answered": true,
+    "day": "2017-12-17",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 47858528,
+    "creation_date": 1513537842,
+    "tags": [
+     "java",
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 47860597,
+    "is_answered": true,
+    "day": "2017-12-17",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 47859044,
+    "creation_date": 1513541733,
+    "tags": [
+     "git",
+     "github",
+     "vs-code"
+    ],
+    "accepted_answer_id": 47859065,
+    "is_answered": true,
+    "day": "2017-12-17",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 47859299,
+    "creation_date": 1513543664,
+    "tags": [
+     "git",
+     "azure",
+     "azure-virtual-machine",
+     "repo"
+    ],
+    "accepted_answer_id": 47862987,
+    "is_answered": true,
+    "day": "2017-12-17",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14513278,
+    "creation_date": 1359073191,
+    "tags": [
+     "git",
+     "git-merge",
+     "git-fetch"
+    ],
+    "accepted_answer_id": 14513325,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14513349,
+    "creation_date": 1359073623,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 14529150,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14513723,
+    "creation_date": 1359076032,
+    "tags": [
+     "git",
+     "svn",
+     "svn2git"
+    ],
+    "accepted_answer_id": 14521517,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14513854,
+    "creation_date": 1359076918,
+    "tags": [
+     "git",
+     "command-line",
+     "github",
+     "terminal"
+    ],
+    "accepted_answer_id": 14513920,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14514876,
+    "creation_date": 1359084537,
+    "tags": [
+     "ruby-on-rails",
+     "git",
+     "diff",
+     "git-config"
+    ],
+    "accepted_answer_id": 14515124,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14515284,
+    "creation_date": 1359087568,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 14515393,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14516140,
+    "creation_date": 1359093191,
+    "tags": [
+     "eclipse",
+     "git",
+     "eclipse-plugin"
+    ],
+    "accepted_answer_id": 14581694,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14516304,
+    "creation_date": 1359094139,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 14516461,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14517186,
+    "creation_date": 1359098423,
+    "tags": [
+     "eclipse",
+     "git",
+     "github",
+     "git-branch",
+     "egit"
+    ],
+    "accepted_answer_id": 14519002,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14517265,
+    "creation_date": 1359098759,
+    "tags": [
+     "git",
+     "git-rebase",
+     "githooks"
+    ],
+    "accepted_answer_id": 14517469,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14517343,
+    "creation_date": 1359099089,
+    "tags": [
+     "python",
+     "git",
+     "python-3.x",
+     "python-2.7",
+     "dulwich"
+    ],
+    "accepted_answer_id": 14523986,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14518594,
+    "creation_date": 1359105033,
+    "tags": [
+     "git",
+     "bazaar",
+     "git-fast-import"
+    ],
+    "accepted_answer_id": 15632615,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14520130,
+    "creation_date": 1359110528,
+    "tags": [
+     "git",
+     "git-merge"
+    ],
+    "accepted_answer_id": 14522758,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14521790,
+    "creation_date": 1359116751,
+    "tags": [
+     "git",
+     "virtual-machine",
+     "phpstorm",
+     "sshfs"
+    ],
+    "accepted_answer_id": 14522491,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14522251,
+    "creation_date": 1359118548,
+    "tags": [
+     "git",
+     "github",
+     "repository",
+     "github-for-mac"
+    ],
+    "accepted_answer_id": 14522294,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14522414,
+    "creation_date": 1359119191,
+    "tags": [
+     "git",
+     "qt",
+     "makefile",
+     "cvs"
+    ],
+    "accepted_answer_id": 14568058,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14523223,
+    "creation_date": 1359122223,
+    "tags": [
+     "git",
+     "hook",
+     "sh",
+     "githooks"
+    ],
+    "accepted_answer_id": 14529063,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14523876,
+    "creation_date": 1359124342,
+    "tags": [
+     "git",
+     "gitolite",
+     "gitlab"
+    ],
+    "accepted_answer_id": 14524320,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14525881,
+    "creation_date": 1359130800,
+    "tags": [
+     "git",
+     "github",
+     "gitignore"
+    ],
+    "accepted_answer_id": 14526332,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14526045,
+    "creation_date": 1359131233,
+    "tags": [
+     "git",
+     "merge",
+     "squash"
+    ],
+    "accepted_answer_id": 14526209,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14526465,
+    "creation_date": 1359132556,
+    "tags": [
+     "git",
+     "diff"
+    ],
+    "accepted_answer_id": 14529428,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14526760,
+    "creation_date": 1359133475,
+    "tags": [
+     "git",
+     "download",
+     "clone"
+    ],
+    "accepted_answer_id": 14527002,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14526780,
+    "creation_date": 1359133544,
+    "tags": [
+     "git",
+     "svn"
+    ],
+    "accepted_answer_id": 14526879,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14527257,
+    "creation_date": 1359135222,
+    "tags": [
+     "java",
+     "git"
+    ],
+    "accepted_answer_id": 14527379,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14527550,
+    "creation_date": 1359136396,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 14527629,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14527817,
+    "creation_date": 1359137380,
+    "tags": [
+     "git",
+     "repository",
+     "git-remote"
+    ],
+    "accepted_answer_id": 14527925,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14528291,
+    "creation_date": 1359139276,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 14528727,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14529370,
+    "creation_date": 1359143617,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 14529398,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14529705,
+    "creation_date": 1359145118,
+    "tags": [
+     "git",
+     "github-for-windows"
+    ],
+    "accepted_answer_id": 14790571,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14529718,
+    "creation_date": 1359145175,
+    "tags": [
+     "git",
+     "workflow",
+     "branch",
+     "release"
+    ],
+    "accepted_answer_id": 14530894,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14529858,
+    "creation_date": 1359145690,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 14529907,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14531226,
+    "creation_date": 1359152212,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 14531778,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 14531580,
+    "creation_date": 1359154211,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 14531692,
+    "is_answered": true,
+    "day": "2013-01-25",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 5751567,
+    "creation_date": 1303437192,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 5751751,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5751582,
+    "creation_date": 1303437377,
+    "tags": [
+     "git",
+     "git-fetch"
+    ],
+    "accepted_answer_id": 5751635,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5751790,
+    "creation_date": 1303440037,
+    "tags": [
+     "android",
+     "git",
+     "porting",
+     "repository"
+    ],
+    "accepted_answer_id": 5761548,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5752237,
+    "creation_date": 1303445836,
+    "tags": [
+     "windows",
+     "git",
+     "ssh",
+     "msysgit",
+     "copssh"
+    ],
+    "accepted_answer_id": 5754075,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5753203,
+    "creation_date": 1303457097,
+    "tags": [
+     "git",
+     "repository",
+     "redmine"
+    ],
+    "accepted_answer_id": 6273572,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5753976,
+    "creation_date": 1303463530,
+    "tags": [
+     "git",
+     "commit",
+     "git-checkout"
+    ],
+    "accepted_answer_id": 5753998,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5754861,
+    "creation_date": 1303471016,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 5754899,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5755449,
+    "creation_date": 1303475748,
+    "tags": [
+     "git",
+     "version-control",
+     "gitolite"
+    ],
+    "accepted_answer_id": 5756852,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5756324,
+    "creation_date": 1303481559,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 5756366,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5757187,
+    "creation_date": 1303487330,
+    "tags": [
+     "git",
+     "github",
+     "git-rebase",
+     "git-reset",
+     "git-revert"
+    ],
+    "accepted_answer_id": 5757537,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5757330,
+    "creation_date": 1303488176,
+    "tags": [
+     "git",
+     "git-gui"
+    ],
+    "accepted_answer_id": 5757501,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5758454,
+    "creation_date": 1303495462,
+    "tags": [
+     "git",
+     "git-extensions"
+    ],
+    "accepted_answer_id": 5759729,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5760331,
+    "creation_date": 1303508334,
+    "tags": [
+     "git",
+     "git-subtree"
+    ],
+    "accepted_answer_id": 5763370,
+    "is_answered": true,
+    "day": "2011-04-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 20157629,
+    "creation_date": 1385172180,
+    "tags": [
+     "git",
+     "pull",
+     "git-pull"
+    ],
+    "accepted_answer_id": 20157665,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20158451,
+    "creation_date": 1385179916,
+    "tags": [
+     "git",
+     "repository",
+     "git-bash"
+    ],
+    "accepted_answer_id": 20159103,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20159232,
+    "creation_date": 1385186892,
+    "tags": [
+     "python",
+     "git",
+     "google-app-engine"
+    ],
+    "accepted_answer_id": 20196135,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20159676,
+    "creation_date": 1385190690,
+    "tags": [
+     "windows",
+     "git",
+     "github",
+     "msysgit",
+     "git-bash"
+    ],
+    "accepted_answer_id": 20162039,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20160503,
+    "creation_date": 1385197332,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 20160533,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20162259,
+    "creation_date": 1385209404,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 20162371,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20163026,
+    "creation_date": 1385214122,
+    "tags": [
+     "git",
+     "tortoisegit"
+    ],
+    "accepted_answer_id": 20174534,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20163195,
+    "creation_date": 1385215038,
+    "tags": [
+     "ruby-on-rails",
+     "ruby",
+     "git",
+     "ruby-on-rails-4"
+    ],
+    "accepted_answer_id": 20163254,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20163247,
+    "creation_date": 1385215309,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 20163281,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20165252,
+    "creation_date": 1385226310,
+    "tags": [
+     "git",
+     "git-branch",
+     "gitignore",
+     "git-merge",
+     "gitattributes"
+    ],
+    "accepted_answer_id": 20184033,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20165745,
+    "creation_date": 1385228918,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 20165901,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20165994,
+    "creation_date": 1385230223,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 20166454,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20166342,
+    "creation_date": 1385232219,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 20166355,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20167244,
+    "creation_date": 1385237150,
+    "tags": [
+     "git",
+     "shell"
+    ],
+    "accepted_answer_id": 20167285,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20167434,
+    "creation_date": 1385238313,
+    "tags": [
+     "macos",
+     "git",
+     "ssh",
+     "automation",
+     "workflow"
+    ],
+    "accepted_answer_id": 20176569,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20168639,
+    "creation_date": 1385245359,
+    "tags": [
+     "git",
+     "eol"
+    ],
+    "accepted_answer_id": 20168775,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20168942,
+    "creation_date": 1385247271,
+    "tags": [
+     "ruby",
+     "git",
+     "twitter-bootstrap",
+     "amazon-web-services",
+     "sinatra"
+    ],
+    "accepted_answer_id": 20172763,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20168989,
+    "creation_date": 1385247622,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 20169011,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20169036,
+    "creation_date": 1385248035,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 20169115,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 20169348,
+    "creation_date": 1385250287,
+    "tags": [
+     "php",
+     "git",
+     "laravel-4",
+     "composer-php"
+    ],
+    "accepted_answer_id": 20169377,
+    "is_answered": true,
+    "day": "2013-11-23",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 69600907,
+    "creation_date": 1634437953,
+    "tags": [
+     "git",
+     "sh",
+     "githooks"
+    ],
+    "accepted_answer_id": 69601046,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69601327,
+    "creation_date": 1634444971,
+    "tags": [
+     "git",
+     "gitlab",
+     "mirroring"
+    ],
+    "accepted_answer_id": 69602373,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69601622,
+    "creation_date": 1634449334,
+    "tags": [
+     "git",
+     "github",
+     "git-commit",
+     "pre-commit-hook"
+    ],
+    "accepted_answer_id": 69601638,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69601982,
+    "creation_date": 1634453625,
+    "tags": [
+     "git",
+     "gitlab",
+     "yaml"
+    ],
+    "accepted_answer_id": 69612502,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69603591,
+    "creation_date": 1634467918,
+    "tags": [
+     "git",
+     "git-tag"
+    ],
+    "accepted_answer_id": 69606334,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69604496,
+    "creation_date": 1634474923,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 69604540,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69605003,
+    "creation_date": 1634478887,
+    "tags": [
+     "git",
+     "heroku"
+    ],
+    "accepted_answer_id": 69606299,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69605027,
+    "creation_date": 1634479061,
+    "tags": [
+     "git",
+     "git-rebase"
+    ],
+    "accepted_answer_id": 69605427,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69606141,
+    "creation_date": 1634486364,
+    "tags": [
+     "git",
+     "gitlab"
+    ],
+    "accepted_answer_id": 69612072,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 69609473,
+    "creation_date": 1634515014,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 69621497,
+    "is_answered": true,
+    "day": "2021-10-17",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70357476,
+    "creation_date": 1639531661,
+    "tags": [
+     "git",
+     "powershell"
+    ],
+    "accepted_answer_id": 70357599,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70360083,
+    "creation_date": 1639554739,
+    "tags": [
+     "c#",
+     "asp.net",
+     ".net",
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 70360132,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70362171,
+    "creation_date": 1639564488,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 70363317,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70362672,
+    "creation_date": 1639566645,
+    "tags": [
+     "git",
+     "git-assume-unchanged"
+    ],
+    "accepted_answer_id": 70371569,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70363996,
+    "creation_date": 1639572616,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 70371672,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70364405,
+    "creation_date": 1639574338,
+    "tags": [
+     "git",
+     "git-branch"
+    ],
+    "accepted_answer_id": 70364478,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70364464,
+    "creation_date": 1639574573,
+    "tags": [
+     "git",
+     "gitlab-ci",
+     "git-merge"
+    ],
+    "accepted_answer_id": 70366579,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70364942,
+    "creation_date": 1639576641,
+    "tags": [
+     "git",
+     "git-annex"
+    ],
+    "accepted_answer_id": 70375070,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70365680,
+    "creation_date": 1639579604,
+    "tags": [
+     "git",
+     "gitlab",
+     "atlassian-sourcetree",
+     "git-flow"
+    ],
+    "accepted_answer_id": 70463138,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70365957,
+    "creation_date": 1639580843,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 70477057,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70366560,
+    "creation_date": 1639583322,
+    "tags": [
+     "git",
+     "github",
+     "merge",
+     "version-control"
+    ],
+    "accepted_answer_id": 70368865,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70367031,
+    "creation_date": 1639585404,
+    "tags": [
+     "git",
+     "github",
+     "gitignore"
+    ],
+    "accepted_answer_id": 70367121,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70369970,
+    "creation_date": 1639600397,
+    "tags": [
+     "git",
+     "merge",
+     "version-control"
+    ],
+    "accepted_answer_id": 70670312,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70370618,
+    "creation_date": 1639604195,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 70370734,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 70371346,
+    "creation_date": 1639609212,
+    "tags": [
+     "git",
+     "tags",
+     "ref"
+    ],
+    "accepted_answer_id": 70374127,
+    "is_answered": true,
+    "day": "2021-12-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 38813545,
+    "creation_date": 1470568435,
+    "tags": [
+     "git",
+     "git-merge",
+     "undo",
+     "fast-forward"
+    ],
+    "accepted_answer_id": 38813655,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38813674,
+    "creation_date": 1470569411,
+    "tags": [
+     "ios",
+     "iphone",
+     "xcode",
+     "git"
+    ],
+    "accepted_answer_id": 38814350,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38814278,
+    "creation_date": 1470573897,
+    "tags": [
+     "git",
+     "bash",
+     "version-control"
+    ],
+    "accepted_answer_id": 38814396,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38814518,
+    "creation_date": 1470575670,
+    "tags": [
+     "node.js",
+     "git",
+     "mongodb",
+     "npm-install",
+     "password-less"
+    ],
+    "accepted_answer_id": 39154793,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38815839,
+    "creation_date": 1470584912,
+    "tags": [
+     "git",
+     "atlassian-sourcetree",
+     "pull-request",
+     "git-checkout"
+    ],
+    "accepted_answer_id": 38817091,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38816663,
+    "creation_date": 1470590428,
+    "tags": [
+     "linux",
+     "git",
+     "ssh",
+     "gitlab"
+    ],
+    "accepted_answer_id": 38817376,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38817016,
+    "creation_date": 1470592973,
+    "tags": [
+     "git",
+     "user-interface",
+     "repository"
+    ],
+    "accepted_answer_id": 38817455,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38817588,
+    "creation_date": 1470596990,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 38818375,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 38818519,
+    "creation_date": 1470603732,
+    "tags": [
+     "ios",
+     "xcode",
+     "git",
+     "github",
+     "push"
+    ],
+    "accepted_answer_id": 38818594,
+    "is_answered": true,
+    "day": "2016-08-07",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25254544,
+    "creation_date": 1407804042,
+    "tags": [
+     "git",
+     "testing",
+     "configuration",
+     "continuous-integration",
+     "teamcity"
+    ],
+    "accepted_answer_id": 25267413,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25254694,
+    "creation_date": 1407805454,
+    "tags": [
+     "git",
+     "git-svn",
+     "gitignore",
+     "msysgit",
+     "svnignore"
+    ],
+    "accepted_answer_id": 25272388,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25256979,
+    "creation_date": 1407822421,
+    "tags": [
+     "git",
+     "terminal",
+     "sh"
+    ],
+    "accepted_answer_id": 25257309,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25258815,
+    "creation_date": 1407829575,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 25258893,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25259221,
+    "creation_date": 1407831016,
+    "tags": [
+     "android",
+     "eclipse",
+     "git",
+     "egit"
+    ],
+    "accepted_answer_id": 25259370,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25260886,
+    "creation_date": 1407836022,
+    "tags": [
+     "git",
+     "merge",
+     "merge-conflict-resolution"
+    ],
+    "accepted_answer_id": 25262447,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25260926,
+    "creation_date": 1407836103,
+    "tags": [
+     "git",
+     "github",
+     "conflict",
+     "pull"
+    ],
+    "accepted_answer_id": 25261149,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25261741,
+    "creation_date": 1407838472,
+    "tags": [
+     "git",
+     "ssh",
+     "vagrant"
+    ],
+    "accepted_answer_id": 25502500,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25262521,
+    "creation_date": 1407840951,
+    "tags": [
+     "android",
+     "git",
+     "cordova",
+     "ant"
+    ],
+    "accepted_answer_id": 25270393,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25263956,
+    "creation_date": 1407845491,
+    "tags": [
+     "git",
+     "github",
+     "git-revert",
+     "git-rewrite-history"
+    ],
+    "accepted_answer_id": 25265594,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25265528,
+    "creation_date": 1407850018,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 36528357,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25265972,
+    "creation_date": 1407851235,
+    "tags": [
+     "git",
+     "git-push"
+    ],
+    "accepted_answer_id": 25266046,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25266902,
+    "creation_date": 1407853676,
+    "tags": [
+     "git",
+     "pull-request",
+     "bitbucket-server"
+    ],
+    "accepted_answer_id": 25277794,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25267191,
+    "creation_date": 1407854403,
+    "tags": [
+     "git",
+     "tfs"
+    ],
+    "accepted_answer_id": 25273770,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25267412,
+    "creation_date": 1407854952,
+    "tags": [
+     "git",
+     "versioning"
+    ],
+    "accepted_answer_id": 25267586,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25267989,
+    "creation_date": 1407856439,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 25268018,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25268464,
+    "creation_date": 1407857774,
+    "tags": [
+     "git",
+     "github",
+     "version-control"
+    ],
+    "accepted_answer_id": 25316516,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25270430,
+    "creation_date": 1407864306,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 25271308,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25271116,
+    "creation_date": 1407866589,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 25271158,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25271157,
+    "creation_date": 1407866732,
+    "tags": [
+     "wordpress",
+     "git",
+     "github",
+     "version-control"
+    ],
+    "accepted_answer_id": 25271195,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25272721,
+    "creation_date": 1407872373,
+    "tags": [
+     "c",
+     "linux",
+     "git",
+     "errno",
+     "execvp"
+    ],
+    "accepted_answer_id": 25275058,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25273002,
+    "creation_date": 1407873403,
+    "tags": [
+     "android",
+     "git",
+     "github",
+     "android-studio"
+    ],
+    "accepted_answer_id": 25273839,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25274419,
+    "creation_date": 1407879207,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 25274454,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25274614,
+    "creation_date": 1407880140,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 25316857,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 25275635,
+    "creation_date": 1407885422,
+    "tags": [
+     "git",
+     "gitignore"
+    ],
+    "accepted_answer_id": 25277596,
+    "is_answered": true,
+    "day": "2014-08-12",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 54564446,
+    "creation_date": 1549497778,
+    "tags": [
+     "python",
+     "git",
+     "package",
+     "reusability"
+    ],
+    "accepted_answer_id": 54565295,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54565354,
+    "creation_date": 1549505706,
+    "tags": [
+     "git",
+     "dart",
+     "flutter",
+     "bitrise"
+    ],
+    "accepted_answer_id": 78262473,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54565635,
+    "creation_date": 1549508149,
+    "tags": [
+     "node.js",
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 54566833,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54565853,
+    "creation_date": 1549509998,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 54566509,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54566685,
+    "creation_date": 1549516406,
+    "tags": [
+     "bash",
+     "git",
+     "windows-subsystem-for-linux"
+    ],
+    "accepted_answer_id": 54567069,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54567550,
+    "creation_date": 1549521140,
+    "tags": [
+     "git",
+     "visual-studio",
+     "visual-studio-2017",
+     "team-explorer"
+    ],
+    "accepted_answer_id": 54576031,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54567567,
+    "creation_date": 1549521236,
+    "tags": [
+     "regex",
+     "git",
+     "version-control",
+     "git-log"
+    ],
+    "accepted_answer_id": 54567708,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54568049,
+    "creation_date": 1549523485,
+    "tags": [
+     "git",
+     "github-pages"
+    ],
+    "accepted_answer_id": 54569287,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54569771,
+    "creation_date": 1549530573,
+    "tags": [
+     "git",
+     "gitlab"
+    ],
+    "accepted_answer_id": 54569845,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54571015,
+    "creation_date": 1549534568,
+    "tags": [
+     "git",
+     "jenkins",
+     "continuous-integration",
+     "jenkins-pipeline",
+     "continuous-deployment"
+    ],
+    "accepted_answer_id": 54944863,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54571369,
+    "creation_date": 1549535753,
+    "tags": [
+     "bash",
+     "git",
+     "shell"
+    ],
+    "accepted_answer_id": 54580866,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54571781,
+    "creation_date": 1549537140,
+    "tags": [
+     "git",
+     "git-index",
+     "git-untracked"
+    ],
+    "accepted_answer_id": 54578755,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54572096,
+    "creation_date": 1549538157,
+    "tags": [
+     "git",
+     "jenkins",
+     "jenkins-pipeline",
+     "jenkins-declarative-pipeline"
+    ],
+    "accepted_answer_id": 54572615,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54572900,
+    "creation_date": 1549540863,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 54579146,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54573953,
+    "creation_date": 1549544413,
+    "tags": [
+     "windows",
+     "git",
+     "cmd"
+    ],
+    "accepted_answer_id": 54575369,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54574958,
+    "creation_date": 1549547696,
+    "tags": [
+     "git",
+     "commit",
+     "git-amend"
+    ],
+    "accepted_answer_id": 54575390,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54575355,
+    "creation_date": 1549548985,
+    "tags": [
+     "windows",
+     "git",
+     "batch-file"
+    ],
+    "accepted_answer_id": 54576548,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54575972,
+    "creation_date": 1549550960,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 54578438,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54576049,
+    "creation_date": 1549551176,
+    "tags": [
+     "bash",
+     "git"
+    ],
+    "accepted_answer_id": 54577879,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54577032,
+    "creation_date": 1549554205,
+    "tags": [
+     "git",
+     "git-pull",
+     "git-clone",
+     "multiple-users"
+    ],
+    "accepted_answer_id": 54577104,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54577328,
+    "creation_date": 1549555138,
+    "tags": [
+     "git",
+     "vs-code"
+    ],
+    "accepted_answer_id": 54621638,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54577475,
+    "creation_date": 1549555594,
+    "tags": [
+     "git",
+     "azure-devops"
+    ],
+    "accepted_answer_id": 54577835,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54582518,
+    "creation_date": 1549574604,
+    "tags": [
+     "git",
+     "capistrano"
+    ],
+    "accepted_answer_id": 54621172,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 54584021,
+    "creation_date": 1549582816,
+    "tags": [
+     "git",
+     "branch"
+    ],
+    "accepted_answer_id": 54658809,
+    "is_answered": true,
+    "day": "2019-02-07",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 21948894,
+    "creation_date": 1393036580,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 21949101,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21949074,
+    "creation_date": 1393038244,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 21954767,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21951123,
+    "creation_date": 1393053288,
+    "tags": [
+     "java",
+     "git",
+     "bitbucket"
+    ],
+    "accepted_answer_id": 21951155,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21954049,
+    "creation_date": 1393070573,
+    "tags": [
+     "git",
+     "version-control",
+     "hash",
+     "merge",
+     "git-svn"
+    ],
+    "accepted_answer_id": 21954528,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21954327,
+    "creation_date": 1393072090,
+    "tags": [
+     "git",
+     "repository",
+     "private",
+     "composer-php"
+    ],
+    "accepted_answer_id": 21954745,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21955684,
+    "creation_date": 1393079516,
+    "tags": [
+     "git",
+     "user-interface",
+     "command-line"
+    ],
+    "accepted_answer_id": 21959320,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21955922,
+    "creation_date": 1393080894,
+    "tags": [
+     "git",
+     "ubuntu"
+    ],
+    "accepted_answer_id": 21955967,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21955941,
+    "creation_date": 1393080976,
+    "tags": [
+     "android",
+     "git",
+     "gitignore"
+    ],
+    "accepted_answer_id": 21955978,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21956750,
+    "creation_date": 1393085132,
+    "tags": [
+     "git",
+     "raspberry-pi",
+     "git-shell"
+    ],
+    "accepted_answer_id": 21992270,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21956992,
+    "creation_date": 1393086401,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 21957545,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21957488,
+    "creation_date": 1393088899,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 21958100,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21960631,
+    "creation_date": 1393103483,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 21960728,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 21961791,
+    "creation_date": 1393110028,
+    "tags": [
+     "eclipse",
+     "git",
+     "egit"
+    ],
+    "accepted_answer_id": 21962492,
+    "is_answered": true,
+    "day": "2014-02-22",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 77720316,
+    "creation_date": 1703657137,
+    "tags": [
+     "node.js",
+     "git",
+     "vue.js",
+     "npm"
+    ],
+    "accepted_answer_id": 77751949,
+    "is_answered": true,
+    "day": "2023-12-27",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 77723530,
+    "creation_date": 1703703005,
+    "tags": [
+     "git",
+     "version-control",
+     "git-flow"
+    ],
+    "accepted_answer_id": 77847204,
+    "is_answered": true,
+    "day": "2023-12-27",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 77724369,
+    "creation_date": 1703718538,
+    "tags": [
+     "git",
+     "git-branch",
+     "git-clone"
+    ],
+    "accepted_answer_id": 77724404,
+    "is_answered": true,
+    "day": "2023-12-27",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 56608188,
+    "creation_date": 1560582588,
+    "tags": [
+     "git",
+     "git-branch"
+    ],
+    "accepted_answer_id": 56608203,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56608346,
+    "creation_date": 1560583906,
+    "tags": [
+     "git",
+     "github",
+     "heroku",
+     "gitignore"
+    ],
+    "accepted_answer_id": 56608389,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56608639,
+    "creation_date": 1560586429,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 56608711,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56608654,
+    "creation_date": 1560586583,
+    "tags": [
+     "git",
+     "github",
+     "bitbucket",
+     "git-fork"
+    ],
+    "accepted_answer_id": 56608721,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56608948,
+    "creation_date": 1560589450,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 56611693,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56609204,
+    "creation_date": 1560591830,
+    "tags": [
+     "python",
+     "git",
+     "gitpython"
+    ],
+    "accepted_answer_id": 56609945,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56609845,
+    "creation_date": 1560597376,
+    "tags": [
+     "git",
+     "git-config"
+    ],
+    "accepted_answer_id": 56611948,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56611214,
+    "creation_date": 1560608558,
+    "tags": [
+     "git",
+     "gitlab",
+     "atlassian-sourcetree",
+     "git-lfs"
+    ],
+    "accepted_answer_id": 56612000,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56612400,
+    "creation_date": 1560617799,
+    "tags": [
+     "git",
+     "git-branch"
+    ],
+    "accepted_answer_id": 56612449,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56613968,
+    "creation_date": 1560630777,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 56614245,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56614143,
+    "creation_date": 1560632492,
+    "tags": [
+     "linux",
+     "git",
+     "ubuntu",
+     "gogs",
+     "gitea"
+    ],
+    "accepted_answer_id": 56614533,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56614146,
+    "creation_date": 1560632504,
+    "tags": [
+     "git",
+     "gitignore",
+     "git-status",
+     "git-untracked"
+    ],
+    "accepted_answer_id": 56614662,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56614164,
+    "creation_date": 1560632709,
+    "tags": [
+     "git",
+     "github",
+     "command-line",
+     "permissions",
+     "command"
+    ],
+    "accepted_answer_id": 56616340,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 56614832,
+    "creation_date": 1560640029,
+    "tags": [
+     "git",
+     "git-branch",
+     "git-detached-head"
+    ],
+    "accepted_answer_id": 56614905,
+    "is_answered": true,
+    "day": "2019-06-15",
+    "stratum": "2018-22"
+   },
+   {
+    "question_id": 41175985,
+    "creation_date": 1481851770,
+    "tags": [
+     "git",
+     "github",
+     "jenkins"
+    ],
+    "accepted_answer_id": 41191562,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41176495,
+    "creation_date": 1481856220,
+    "tags": [
+     "ruby-on-rails",
+     "ruby",
+     "git"
+    ],
+    "accepted_answer_id": 41178193,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41176499,
+    "creation_date": 1481856246,
+    "tags": [
+     "xcode",
+     "git",
+     "version-control"
+    ],
+    "accepted_answer_id": 41176641,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41176934,
+    "creation_date": 1481859656,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 41178879,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41177019,
+    "creation_date": 1481860302,
+    "tags": [
+     "git",
+     "msysgit"
+    ],
+    "accepted_answer_id": 41177526,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41177049,
+    "creation_date": 1481860559,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 41188550,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41177088,
+    "creation_date": 1481860877,
+    "tags": [
+     "git",
+     "bitbucket",
+     "jira"
+    ],
+    "accepted_answer_id": 41177880,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41178361,
+    "creation_date": 1481869152,
+    "tags": [
+     "git",
+     "ansible",
+     "devops"
+    ],
+    "accepted_answer_id": 41178657,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41178368,
+    "creation_date": 1481869176,
+    "tags": [
+     "git",
+     "ssh",
+     "git-clone",
+     "gitolite"
+    ],
+    "accepted_answer_id": 41178468,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41179045,
+    "creation_date": 1481872158,
+    "tags": [
+     "git",
+     "docker",
+     "dockerfile"
+    ],
+    "accepted_answer_id": 41360450,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41179284,
+    "creation_date": 1481873302,
+    "tags": [
+     "git",
+     "bitbucket"
+    ],
+    "accepted_answer_id": 41183410,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41180610,
+    "creation_date": 1481878893,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 41181449,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41181942,
+    "creation_date": 1481883061,
+    "tags": [
+     "git",
+     "git-commit",
+     "commit-message"
+    ],
+    "accepted_answer_id": 41182104,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41183926,
+    "creation_date": 1481889565,
+    "tags": [
+     "git",
+     "merge",
+     "git-extensions"
+    ],
+    "accepted_answer_id": 41184147,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41184371,
+    "creation_date": 1481891096,
+    "tags": [
+     "git",
+     "shell",
+     "find",
+     "cron"
+    ],
+    "accepted_answer_id": 41184649,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41186417,
+    "creation_date": 1481898201,
+    "tags": [
+     "git",
+     "version-control",
+     "repository"
+    ],
+    "accepted_answer_id": 41187328,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41188326,
+    "creation_date": 1481904685,
+    "tags": [
+     "python",
+     "django",
+     "git"
+    ],
+    "accepted_answer_id": 41188434,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41188489,
+    "creation_date": 1481905232,
+    "tags": [
+     "git",
+     "github",
+     "git-stash"
+    ],
+    "accepted_answer_id": 41188537,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41189031,
+    "creation_date": 1481907353,
+    "tags": [
+     "git",
+     "bash",
+     "github",
+     "atlassian-sourcetree",
+     "git-status"
+    ],
+    "accepted_answer_id": 41193763,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41190623,
+    "creation_date": 1481913849,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 41193166,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41191837,
+    "creation_date": 1481919326,
+    "tags": [
+     "linux",
+     "git",
+     "gitignore",
+     "git-untracked"
+    ],
+    "accepted_answer_id": 41193593,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41194362,
+    "creation_date": 1481922076,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 41194363,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 41193104,
+    "creation_date": 1481926004,
+    "tags": [
+     "ruby-on-rails",
+     "git",
+     "ruby-on-rails-4",
+     "heroku"
+    ],
+    "accepted_answer_id": 41193963,
+    "is_answered": true,
+    "day": "2016-12-16",
+    "stratum": "2013-17"
+   },
+   {
+    "question_id": 3137096,
+    "creation_date": 1277771555,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 3137160,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3139029,
+    "creation_date": 1277800304,
+    "tags": [
+     "git",
+     "release"
+    ],
+    "accepted_answer_id": 3139292,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3139223,
+    "creation_date": 1277802202,
+    "tags": [
+     "git",
+     "scripting",
+     "githooks"
+    ],
+    "accepted_answer_id": 3139852,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3139315,
+    "creation_date": 1277802847,
+    "tags": [
+     "git",
+     "git-svn"
+    ],
+    "accepted_answer_id": 3139328,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3139934,
+    "creation_date": 1277808670,
+    "tags": [
+     "git",
+     "git-svn",
+     "svn"
+    ],
+    "accepted_answer_id": 3139952,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3140356,
+    "creation_date": 1277812471,
+    "tags": [
+     "svn",
+     "git",
+     "open-source",
+     "git-svn"
+    ],
+    "accepted_answer_id": 3220481,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3140715,
+    "creation_date": 1277815635,
+    "tags": [
+     "git",
+     "git-push"
+    ],
+    "accepted_answer_id": 3141912,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3142418,
+    "creation_date": 1277826866,
+    "tags": [
+     "ruby-on-rails",
+     "git",
+     "git-svn"
+    ],
+    "accepted_answer_id": 3142522,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3142419,
+    "creation_date": 1277826882,
+    "tags": [
+     "git",
+     "git-filter-branch"
+    ],
+    "accepted_answer_id": 3142821,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3143139,
+    "creation_date": 1277832096,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 3143154,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3143573,
+    "creation_date": 1277835774,
+    "tags": [
+     "git",
+     "tags",
+     "commit"
+    ],
+    "accepted_answer_id": 3143658,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3144082,
+    "creation_date": 1277840201,
+    "tags": [
+     "git",
+     "cygwin",
+     "msysgit"
+    ],
+    "accepted_answer_id": 3144417,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3144525,
+    "creation_date": 1277843800,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 3144652,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3144647,
+    "creation_date": 1277844855,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 3144810,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3144670,
+    "creation_date": 1277845047,
+    "tags": [
+     "git",
+     "version-control"
+    ],
+    "accepted_answer_id": 3144865,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3144683,
+    "creation_date": 1277845147,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 3146063,
+    "is_answered": true,
+    "day": "2010-06-29",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3541647,
+    "creation_date": 1282484064,
+    "tags": [
+     "version-control",
+     "git-commit",
+     "git-add",
+     "git"
+    ],
+    "accepted_answer_id": 3541655,
+    "is_answered": true,
+    "day": "2010-08-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 3541732,
+    "creation_date": 1282485544,
+    "tags": [
+     "git",
+     "mercurial"
+    ],
+    "accepted_answer_id": 3541759,
+    "is_answered": true,
+    "day": "2010-08-22",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10050861,
+    "creation_date": 1333761007,
+    "tags": [
+     "git",
+     "corruption",
+     "recovery"
+    ],
+    "accepted_answer_id": 10053288,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10051003,
+    "creation_date": 1333762601,
+    "tags": [
+     "git",
+     "osx-lion"
+    ],
+    "accepted_answer_id": 10053191,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10051678,
+    "creation_date": 1333772057,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10052765,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10054318,
+    "creation_date": 1333800322,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10054470,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10054611,
+    "creation_date": 1333802727,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 10054762,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10054893,
+    "creation_date": 1333805266,
+    "tags": [
+     "git",
+     "ssh",
+     "openssh"
+    ],
+    "accepted_answer_id": 10054969,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10055895,
+    "creation_date": 1333813974,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10056036,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10056165,
+    "creation_date": 1333815779,
+    "tags": [
+     "git",
+     "git-stash"
+    ],
+    "accepted_answer_id": 10056260,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10056311,
+    "creation_date": 1333816799,
+    "tags": [
+     "git",
+     "vim",
+     "git-submodules",
+     "pathogen"
+    ],
+    "accepted_answer_id": 10058185,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10057000,
+    "creation_date": 1333822170,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10057012,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10057634,
+    "creation_date": 1333826967,
+    "tags": [
+     "git",
+     "merge-conflict-resolution",
+     "git-cherry-pick"
+    ],
+    "accepted_answer_id": 10057738,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10058068,
+    "creation_date": 1333830409,
+    "tags": [
+     "git",
+     "cherry-pick",
+     "git-cherry-pick"
+    ],
+    "accepted_answer_id": 10058070,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10058112,
+    "creation_date": 1333830701,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10058381,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10058155,
+    "creation_date": 1333830994,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10058180,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10058693,
+    "creation_date": 1333835638,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10066414,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 10059287,
+    "creation_date": 1333842305,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 10059299,
+    "is_answered": true,
+    "day": "2012-04-07",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5011259,
+    "creation_date": 1297816922,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 5113829,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5012015,
+    "creation_date": 1297824521,
+    "tags": [
+     "git",
+     "git-branch"
+    ],
+    "accepted_answer_id": 5012190,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5012086,
+    "creation_date": 1297825309,
+    "tags": [
+     "git",
+     "msysgit"
+    ],
+    "accepted_answer_id": 5012124,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5013894,
+    "creation_date": 1297843209,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 5017160,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5014554,
+    "creation_date": 1297847781,
+    "tags": [
+     "git",
+     "cygwin"
+    ],
+    "accepted_answer_id": 5014721,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5015732,
+    "creation_date": 1297855004,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 5015784,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5015815,
+    "creation_date": 1297855524,
+    "tags": [
+     "git",
+     "bash",
+     "ssh",
+     "github"
+    ],
+    "accepted_answer_id": 5016528,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5016862,
+    "creation_date": 1297862062,
+    "tags": [
+     "git",
+     "mercurial",
+     "mercurial-queue"
+    ],
+    "accepted_answer_id": 5064713,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5020055,
+    "creation_date": 1297878304,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 5020083,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5020305,
+    "creation_date": 1297879560,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 5020383,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5022779,
+    "creation_date": 1297894318,
+    "tags": [
+     "ruby-on-rails",
+     "git",
+     "rubygems",
+     "bundler",
+     "spree"
+    ],
+    "accepted_answer_id": 5022795,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 5023420,
+    "creation_date": 1297898410,
+    "tags": [
+     "git",
+     "layout",
+     "blogs",
+     "structure"
+    ],
+    "accepted_answer_id": 5023449,
+    "is_answered": true,
+    "day": "2011-02-16",
+    "stratum": "<=2012"
+   },
+   {
+    "question_id": 79543095,
+    "creation_date": 1743243484,
+    "tags": [
+     "php",
+     "git",
+     "vs-code",
+     "composer-php"
+    ],
+    "accepted_answer_id": 79543268,
+    "is_answered": true,
+    "day": "2025-03-29",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75517105,
+    "creation_date": 1676962277,
+    "tags": [
+     "windows",
+     "git",
+     "githooks"
+    ],
+    "accepted_answer_id": 75518105,
+    "is_answered": true,
+    "day": "2023-02-21",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75521924,
+    "creation_date": 1676990023,
+    "tags": [
+     "python",
+     "git",
+     "github",
+     "commit",
+     "gitpython"
+    ],
+    "accepted_answer_id": 75524218,
+    "is_answered": true,
+    "day": "2023-02-21",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75523675,
+    "creation_date": 1676999021,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 75524088,
+    "is_answered": true,
+    "day": "2023-02-21",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75524877,
+    "creation_date": 1677006427,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 75525178,
+    "is_answered": true,
+    "day": "2023-02-21",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75526828,
+    "creation_date": 1677021355,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 75527102,
+    "is_answered": true,
+    "day": "2023-02-21",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 79334246,
+    "creation_date": 1736194955,
+    "tags": [
+     "git",
+     "github",
+     "git-merge",
+     "dev-to-production"
+    ],
+    "accepted_answer_id": 79334268,
+    "is_answered": true,
+    "day": "2025-01-06",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 79697445,
+    "creation_date": 1752170373,
+    "tags": [
+     "git",
+     "git-submodules"
+    ],
+    "accepted_answer_id": 79701173,
+    "is_answered": true,
+    "day": "2025-07-10",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75983701,
+    "creation_date": 1681200355,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 75988492,
+    "is_answered": true,
+    "day": "2023-04-11",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75985023,
+    "creation_date": 1681210038,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 75985068,
+    "is_answered": true,
+    "day": "2023-04-11",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75985380,
+    "creation_date": 1681212692,
+    "tags": [
+     "windows",
+     "git",
+     "vs-code"
+    ],
+    "accepted_answer_id": 75985638,
+    "is_answered": true,
+    "day": "2023-04-11",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75986694,
+    "creation_date": 1681221142,
+    "tags": [
+     "git",
+     "visual-studio-2022"
+    ],
+    "accepted_answer_id": 78666986,
+    "is_answered": true,
+    "day": "2023-04-11",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75987896,
+    "creation_date": 1681228646,
+    "tags": [
+     "git",
+     "github",
+     "github-actions"
+    ],
+    "accepted_answer_id": 76270392,
+    "is_answered": true,
+    "day": "2023-04-11",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75990435,
+    "creation_date": 1681250477,
+    "tags": [
+     "git",
+     "go"
+    ],
+    "accepted_answer_id": 75990491,
+    "is_answered": true,
+    "day": "2023-04-11",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76846410,
+    "creation_date": 1691333154,
+    "tags": [
+     "git",
+     "git-merge",
+     "git-revert"
+    ],
+    "accepted_answer_id": 76847630,
+    "is_answered": true,
+    "day": "2023-08-06",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76846713,
+    "creation_date": 1691338000,
+    "tags": [
+     "git",
+     "github",
+     "databricks",
+     "azure-databricks"
+    ],
+    "accepted_answer_id": 77097751,
+    "is_answered": true,
+    "day": "2023-08-06",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76847728,
+    "creation_date": 1691354848,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 76848028,
+    "is_answered": true,
+    "day": "2023-08-06",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78313761,
+    "creation_date": 1712886426,
+    "tags": [
+     "git",
+     "version-control"
+    ],
+    "accepted_answer_id": 78313963,
+    "is_answered": true,
+    "day": "2024-04-12",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78314629,
+    "creation_date": 1712904809,
+    "tags": [
+     "git",
+     "gitlab",
+     "cicd"
+    ],
+    "accepted_answer_id": 78314865,
+    "is_answered": true,
+    "day": "2024-04-12",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78315734,
+    "creation_date": 1712918757,
+    "tags": [
+     "git",
+     "git-merge"
+    ],
+    "accepted_answer_id": 78317342,
+    "is_answered": true,
+    "day": "2024-04-12",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78318424,
+    "creation_date": 1712950827,
+    "tags": [
+     "git",
+     "elasticsearch"
+    ],
+    "accepted_answer_id": 78329549,
+    "is_answered": true,
+    "day": "2024-04-12",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78318728,
+    "creation_date": 1712956118,
+    "tags": [
+     "git",
+     "repository"
+    ],
+    "accepted_answer_id": 78327538,
+    "is_answered": true,
+    "day": "2024-04-12",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78318838,
+    "creation_date": 1712958227,
+    "tags": [
+     "git",
+     "merge"
+    ],
+    "accepted_answer_id": 78318985,
+    "is_answered": true,
+    "day": "2024-04-12",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 79930330,
+    "creation_date": 1776890523,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 79930501,
+    "is_answered": true,
+    "day": "2026-04-22",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75228724,
+    "creation_date": 1674607348,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 75228747,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75229384,
+    "creation_date": 1674616443,
+    "tags": [
+     "git",
+     "powershell",
+     "github",
+     "terminal",
+     "git-bash"
+    ],
+    "accepted_answer_id": 75265037,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75229693,
+    "creation_date": 1674620948,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 75244106,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75230455,
+    "creation_date": 1674628744,
+    "tags": [
+     "git",
+     "format-patch"
+    ],
+    "accepted_answer_id": 75231101,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75231687,
+    "creation_date": 1674637471,
+    "tags": [
+     "git",
+     "hash",
+     "sha1",
+     "sha"
+    ],
+    "accepted_answer_id": 75231729,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75231948,
+    "creation_date": 1674639031,
+    "tags": [
+     "git",
+     "github-actions",
+     "credentials"
+    ],
+    "accepted_answer_id": 75240822,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75232060,
+    "creation_date": 1674639649,
+    "tags": [
+     "bash",
+     "git",
+     "github",
+     "deployment",
+     "vercel"
+    ],
+    "accepted_answer_id": 75302646,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75233182,
+    "creation_date": 1674645461,
+    "tags": [
+     "git",
+     "repository",
+     "git-remote"
+    ],
+    "accepted_answer_id": 75233685,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75234755,
+    "creation_date": 1674653595,
+    "tags": [
+     "git",
+     "git-rebase"
+    ],
+    "accepted_answer_id": 75294595,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75235378,
+    "creation_date": 1674656573,
+    "tags": [
+     "git",
+     "github-actions",
+     "git-submodules",
+     "git-checkout"
+    ],
+    "accepted_answer_id": 75235483,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75236097,
+    "creation_date": 1674660162,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 75244034,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75237631,
+    "creation_date": 1674667271,
+    "tags": [
+     "git",
+     "github",
+     "github-cli",
+     "github-release"
+    ],
+    "accepted_answer_id": 75237632,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75237688,
+    "creation_date": 1674667599,
+    "tags": [
+     "git",
+     "powershell",
+     "command-line"
+    ],
+    "accepted_answer_id": 78606828,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75239009,
+    "creation_date": 1674675380,
+    "tags": [
+     "git",
+     "phpstorm"
+    ],
+    "accepted_answer_id": 75245396,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 75239853,
+    "creation_date": 1674680709,
+    "tags": [
+     "git",
+     "merge",
+     "rebase"
+    ],
+    "accepted_answer_id": 75239894,
+    "is_answered": true,
+    "day": "2023-01-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 79507996,
+    "creation_date": 1741916824,
+    "tags": [
+     "c#",
+     "git",
+     "azure-devops",
+     "devops",
+     "tfs-sdk"
+    ],
+    "accepted_answer_id": 79508058,
+    "is_answered": true,
+    "day": "2025-03-14",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76464491,
+    "creation_date": 1686655898,
+    "tags": [
+     "r",
+     "git",
+     "merge",
+     "r-package"
+    ],
+    "accepted_answer_id": 76466002,
+    "is_answered": true,
+    "day": "2023-06-13",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76465031,
+    "creation_date": 1686659793,
+    "tags": [
+     "git",
+     "azure-devops",
+     "azure-active-directory",
+     "azure-service-principal"
+    ],
+    "accepted_answer_id": 76562675,
+    "is_answered": true,
+    "day": "2023-06-13",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76466539,
+    "creation_date": 1686670527,
+    "tags": [
+     "git",
+     "gitlab",
+     "command-line-interface",
+     "git-post-receive"
+    ],
+    "accepted_answer_id": 76476919,
+    "is_answered": true,
+    "day": "2023-06-13",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76468836,
+    "creation_date": 1686691591,
+    "tags": [
+     "git"
+    ],
+    "accepted_answer_id": 76716961,
+    "is_answered": true,
+    "day": "2023-06-13",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 76469270,
+    "creation_date": 1686698588,
+    "tags": [
+     "git",
+     "databricks",
+     "credentials",
+     "bitbucket-cloud",
+     "service-principal"
+    ],
+    "accepted_answer_id": 76469440,
+    "is_answered": true,
+    "day": "2023-06-13",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 79772277,
+    "creation_date": 1758608897,
+    "tags": [
+     "git",
+     "github"
+    ],
+    "accepted_answer_id": 79772292,
+    "is_answered": true,
+    "day": "2025-09-23",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78216866,
+    "creation_date": 1711334935,
+    "tags": [
+     "git",
+     "gitignore"
+    ],
+    "accepted_answer_id": 78216923,
+    "is_answered": true,
+    "day": "2024-03-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78218716,
+    "creation_date": 1711365756,
+    "tags": [
+     "git",
+     "git-cherry-pick"
+    ],
+    "accepted_answer_id": 78218775,
+    "is_answered": true,
+    "day": "2024-03-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78219026,
+    "creation_date": 1711369196,
+    "tags": [
+     "git",
+     "visual-studio-2022",
+     "git-merge"
+    ],
+    "accepted_answer_id": 78224318,
+    "is_answered": true,
+    "day": "2024-03-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78220365,
+    "creation_date": 1711382785,
+    "tags": [
+     "git",
+     "azure-devops",
+     "continuous-integration",
+     "continuous-deployment",
+     "azure-pipelines-release-pipeline"
+    ],
+    "accepted_answer_id": 78222990,
+    "is_answered": true,
+    "day": "2024-03-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78221041,
+    "creation_date": 1711391000,
+    "tags": [
+     "git",
+     "svn"
+    ],
+    "accepted_answer_id": 78221764,
+    "is_answered": true,
+    "day": "2024-03-25",
+    "stratum": "2023-"
+   },
+   {
+    "question_id": 78222304,
+    "creation_date": 1711411163,
+    "tags": [
+     "git",
+     "colors",
+     "git-diff"
+    ],
+    "accepted_answer_id": 78223810,
+    "is_answered": true,
+    "day": "2024-03-25",
+    "stratum": "2023-"
+   }
+  ],
+  "strata": {
+   "<=2012": {
+    "from": "2008-08-03",
+    "to": "2012-12-31",
+    "population_total": 16360,
+    "days": 5,
+    "questions": 59
+   },
+   "2013-17": {
+    "from": "2013-01-01",
+    "to": "2017-12-31",
+    "population_total": 38444,
+    "days": 8,
+    "questions": 137
+   },
+   "2018-22": {
+    "from": "2018-01-01",
+    "to": "2022-12-31",
+    "population_total": 23371,
+    "days": 4,
+    "questions": 63
+   },
+   "2023-": {
+    "from": "2023-01-01",
+    "to": "2026-12-12",
+    "population_total": 3180,
+    "days": 28,
+    "questions": 55
+   }
+  }
+ },
+ "gui_group": [
+  {
+   "tagged": "git;visual-studio",
+   "total_accepted": 808,
+   "allocated": 20,
+   "method": "listed population, simple random sample",
+   "listed": 808,
+   "items": [
+    {
+     "question_id": 21576435,
+     "creation_date": 1391600938,
+     "tags": [
+      "git",
+      "visual-studio",
+      "url",
+      "visual-studio-2013",
+      "version-control"
+     ],
+     "accepted_answer_id": 21577634,
+     "is_answered": true
+    },
+    {
+     "question_id": 49362703,
+     "creation_date": 1521461614,
+     "tags": [
+      "git",
+      "visual-studio"
+     ],
+     "accepted_answer_id": 49362799,
+     "is_answered": true
+    },
+    {
+     "question_id": 60704252,
+     "creation_date": 1584354613,
+     "tags": [
+      "git",
+      "visual-studio",
+      "azure-devops",
+      "git-revert"
+     ],
+     "accepted_answer_id": 60719046,
+     "is_answered": true
+    },
+    {
+     "question_id": 77517861,
+     "creation_date": 1700501302,
+     "tags": [
+      "git",
+      "visual-studio",
+      "gitignore"
+     ],
+     "accepted_answer_id": 77518943,
+     "is_answered": true
+    },
+    {
+     "question_id": 51333724,
+     "creation_date": 1531522236,
+     "tags": [
+      "git",
+      "visual-studio",
+      "github",
+      "github-pages"
+     ],
+     "accepted_answer_id": 51333782,
+     "is_answered": true
+    },
+    {
+     "question_id": 11601389,
+     "creation_date": 1342969644,
+     "tags": [
+      "visual-studio",
+      "git"
+     ],
+     "accepted_answer_id": 41538116,
+     "is_answered": true
+    },
+    {
+     "question_id": 53747434,
+     "creation_date": 1544632413,
+     "tags": [
+      "git",
+      "visual-studio",
+      "tfs",
+      "team-explorer"
+     ],
+     "accepted_answer_id": 54311714,
+     "is_answered": true
+    },
+    {
+     "question_id": 8306741,
+     "creation_date": 1322547775,
+     "tags": [
+      "visual-studio",
+      "git",
+      "hotkeys",
+      "git-extensions"
+     ],
+     "accepted_answer_id": 9175939,
+     "is_answered": true
+    },
+    {
+     "question_id": 51952582,
+     "creation_date": 1534867088,
+     "tags": [
+      "git",
+      "visual-studio",
+      "visual-studio-2017",
+      "araxis-merge"
+     ],
+     "accepted_answer_id": 64778326,
+     "is_answered": true
+    },
+    {
+     "question_id": 51240471,
+     "creation_date": 1531122599,
+     "tags": [
+      "git",
+      "visual-studio",
+      "tfs",
+      "git-push"
+     ],
+     "accepted_answer_id": 51259041,
+     "is_answered": true
+    },
+    {
+     "question_id": 48671467,
+     "creation_date": 1518030305,
+     "tags": [
+      "git",
+      "visual-studio",
+      "visual-studio-2017"
+     ],
+     "accepted_answer_id": 48671686,
+     "is_answered": true
+    },
+    {
+     "question_id": 20827794,
+     "creation_date": 1388336805,
+     "tags": [
+      "git",
+      "visual-studio",
+      "github",
+      "ssh",
+      "visual-studio-2013"
+     ],
+     "accepted_answer_id": 20827854,
+     "is_answered": true
+    },
+    {
+     "question_id": 60723156,
+     "creation_date": 1584450776,
+     "tags": [
+      "git",
+      "visual-studio",
+      "tfs"
+     ],
+     "accepted_answer_id": 79119032,
+     "is_answered": true
+    },
+    {
+     "question_id": 37625790,
+     "creation_date": 1465007766,
+     "tags": [
+      "git",
+      "visual-studio",
+      "visual-studio-2015"
+     ],
+     "accepted_answer_id": 37625841,
+     "is_answered": true
+    },
+    {
+     "question_id": 35455505,
+     "creation_date": 1455708705,
+     "tags": [
+      "git",
+      "visual-studio",
+      "tfs",
+      "visual-studio-2015",
+      "git-tfs"
+     ],
+     "accepted_answer_id": 35456051,
+     "is_answered": true
+    },
+    {
+     "question_id": 54600972,
+     "creation_date": 1549664038,
+     "tags": [
+      "git",
+      "visual-studio",
+      "azure",
+      "continuous-integration",
+      "azure-devops"
+     ],
+     "accepted_answer_id": 54601890,
+     "is_answered": true
+    },
+    {
+     "question_id": 61101224,
+     "creation_date": 1586350628,
+     "tags": [
+      "git",
+      "visual-studio",
+      "git-merge",
+      "git-branch"
+     ],
+     "accepted_answer_id": 61101453,
+     "is_answered": true
+    },
+    {
+     "question_id": 41702825,
+     "creation_date": 1484672360,
+     "tags": [
+      "git",
+      "visual-studio",
+      "tfs",
+      "tfs-workitem"
+     ],
+     "accepted_answer_id": 42010606,
+     "is_answered": true
+    },
+    {
+     "question_id": 63535338,
+     "creation_date": 1598093753,
+     "tags": [
+      "git",
+      "visual-studio",
+      "pre-commit-hook"
+     ],
+     "accepted_answer_id": 63546450,
+     "is_answered": true
+    },
+    {
+     "question_id": 19892232,
+     "creation_date": 1384101627,
+     "tags": [
+      "git",
+      "visual-studio",
+      "visual-studio-2012",
+      "github"
+     ],
+     "accepted_answer_id": 19893242,
+     "is_answered": true
+    }
+   ],
+   "taken": 20
+  },
+  {
+   "tagged": "git;vs-code",
+   "total_accepted": 641,
+   "allocated": 20,
+   "method": "listed population, simple random sample",
+   "listed": 641,
+   "items": [
+    {
+     "question_id": 42571067,
+     "creation_date": 1488517479,
+     "tags": [
+      "git",
+      "diff",
+      "vs-code"
+     ],
+     "accepted_answer_id": 42571470,
+     "is_answered": true
+    },
+    {
+     "question_id": 70311892,
+     "creation_date": 1639184468,
+     "tags": [
+      "git",
+      "github",
+      "vs-code"
+     ],
+     "accepted_answer_id": 70340518,
+     "is_answered": true
+    },
+    {
+     "question_id": 53230110,
+     "creation_date": 1541782401,
+     "tags": [
+      "git",
+      "powershell",
+      "command-line",
+      "vs-code"
+     ],
+     "accepted_answer_id": 53231037,
+     "is_answered": true
+    },
+    {
+     "question_id": 65910439,
+     "creation_date": 1611701583,
+     "tags": [
+      "bash",
+      "git",
+      "vs-code"
+     ],
+     "accepted_answer_id": 65913618,
+     "is_answered": true
+    },
+    {
+     "question_id": 63636504,
+     "creation_date": 1598627507,
+     "tags": [
+      "git",
+      "github",
+      "vs-code",
+      "credentials"
+     ],
+     "accepted_answer_id": 63647344,
+     "is_answered": true
+    },
+    {
+     "question_id": 73842389,
+     "creation_date": 1664086211,
+     "tags": [
+      "git",
+      "vs-code",
+      "repository",
+      "bitbucket"
+     ],
+     "accepted_answer_id": 73845135,
+     "is_answered": true
+    },
+    {
+     "question_id": 42301119,
+     "creation_date": 1487343893,
+     "tags": [
+      "git",
+      "authentication",
+      "vs-code"
+     ],
+     "accepted_answer_id": 42302623,
+     "is_answered": true
+    },
+    {
+     "question_id": 69619604,
+     "creation_date": 1634575051,
+     "tags": [
+      "git",
+      "vs-code",
+      "vscode-git"
+     ],
+     "accepted_answer_id": 69626228,
+     "is_answered": true
+    },
+    {
+     "question_id": 65310815,
+     "creation_date": 1608053489,
+     "tags": [
+      "git",
+      "github",
+      "vs-code"
+     ],
+     "accepted_answer_id": 65311569,
+     "is_answered": true
+    },
+    {
+     "question_id": 70828878,
+     "creation_date": 1642996901,
+     "tags": [
+      "git",
+      "vs-code"
+     ],
+     "accepted_answer_id": 70830818,
+     "is_answered": true
+    },
+    {
+     "question_id": 43312205,
+     "creation_date": 1491773869,
+     "tags": [
+      "git",
+      "vs-code"
+     ],
+     "accepted_answer_id": 43315175,
+     "is_answered": true
+    },
+    {
+     "question_id": 69982552,
+     "creation_date": 1637023253,
+     "tags": [
+      "git",
+      "vs-code"
+     ],
+     "accepted_answer_id": 69982594,
+     "is_answered": true
+    },
+    {
+     "question_id": 57710165,
+     "creation_date": 1567081510,
+     "tags": [
+      "git",
+      "vs-code",
+      "ide",
+      "commit"
+     ],
+     "accepted_answer_id": 57742793,
+     "is_answered": true
+    },
+    {
+     "question_id": 33315856,
+     "creation_date": 1445673368,
+     "tags": [
+      "git",
+      "macos",
+      "vs-code"
+     ],
+     "accepted_answer_id": 35782566,
+     "is_answered": true
+    },
+    {
+     "question_id": 56343485,
+     "creation_date": 1559050504,
+     "tags": [
+      "git",
+      "github",
+      "vs-code",
+      "permissions",
+      "settings"
+     ],
+     "accepted_answer_id": 67615695,
+     "is_answered": true
+    },
+    {
+     "question_id": 67639443,
+     "creation_date": 1621609544,
+     "tags": [
+      "git",
+      "vs-code",
+      "terminal",
+      "nano"
+     ],
+     "accepted_answer_id": 67639639,
+     "is_answered": true
+    },
+    {
+     "question_id": 39999361,
+     "creation_date": 1476277500,
+     "tags": [
+      "git",
+      "tfs",
+      "vs-code"
+     ],
+     "accepted_answer_id": 40085380,
+     "is_answered": true
+    },
+    {
+     "question_id": 68193573,
+     "creation_date": 1625051078,
+     "tags": [
+      "git",
+      "github",
+      "vs-code",
+      "econnrefused"
+     ],
+     "accepted_answer_id": 68195586,
+     "is_answered": true
+    },
+    {
+     "question_id": 75985380,
+     "creation_date": 1681212692,
+     "tags": [
+      "windows",
+      "git",
+      "vs-code"
+     ],
+     "accepted_answer_id": 75985638,
+     "is_answered": true
+    },
+    {
+     "question_id": 79550865,
+     "creation_date": 1743602843,
+     "tags": [
+      "git",
+      "vs-code",
+      "command-line",
+      "git-difftool"
+     ],
+     "accepted_answer_id": 79551110,
+     "is_answered": true
+    }
+   ],
+   "taken": 20
+  },
+  {
+   "tagged": "git;intellij-idea",
+   "total_accepted": 655,
+   "allocated": 20,
+   "method": "listed population, simple random sample",
+   "listed": 655,
+   "items": [
+    {
+     "question_id": 13174571,
+     "creation_date": 1351763617,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "phpstorm"
+     ],
+     "accepted_answer_id": 14498547,
+     "is_answered": true
+    },
+    {
+     "question_id": 43822338,
+     "creation_date": 1494085455,
+     "tags": [
+      "git",
+      "intellij-idea"
+     ],
+     "accepted_answer_id": 43851205,
+     "is_answered": true
+    },
+    {
+     "question_id": 13914755,
+     "creation_date": 1355749426,
+     "tags": [
+      "git",
+      "intellij-idea"
+     ],
+     "accepted_answer_id": 14036048,
+     "is_answered": true
+    },
+    {
+     "question_id": 33737808,
+     "creation_date": 1447684333,
+     "tags": [
+      "git",
+      "intellij-idea"
+     ],
+     "accepted_answer_id": 33738082,
+     "is_answered": true
+    },
+    {
+     "question_id": 46192298,
+     "creation_date": 1505290380,
+     "tags": [
+      "git",
+      "android-studio",
+      "intellij-idea",
+      "android-studio-2.3",
+      "git-revert"
+     ],
+     "accepted_answer_id": 46197014,
+     "is_answered": true
+    },
+    {
+     "question_id": 65855361,
+     "creation_date": 1611371570,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "vs-code"
+     ],
+     "accepted_answer_id": 65855707,
+     "is_answered": true
+    },
+    {
+     "question_id": 75728724,
+     "creation_date": 1678762701,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "intellij-14"
+     ],
+     "accepted_answer_id": 75765454,
+     "is_answered": true
+    },
+    {
+     "question_id": 27566999,
+     "creation_date": 1418995129,
+     "tags": [
+      "git",
+      "intellij-idea"
+     ],
+     "accepted_answer_id": 28294279,
+     "is_answered": true
+    },
+    {
+     "question_id": 44503597,
+     "creation_date": 1497282399,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "phpstorm",
+      "webstorm"
+     ],
+     "accepted_answer_id": 44504613,
+     "is_answered": true
+    },
+    {
+     "question_id": 71550283,
+     "creation_date": 1647807086,
+     "tags": [
+      "git",
+      "github",
+      "intellij-idea",
+      "gitlab"
+     ],
+     "accepted_answer_id": 71550323,
+     "is_answered": true
+    },
+    {
+     "question_id": 43567405,
+     "creation_date": 1492921884,
+     "tags": [
+      "javascript",
+      "git",
+      "intellij-idea",
+      "coding-style"
+     ],
+     "accepted_answer_id": 43567464,
+     "is_answered": true
+    },
+    {
+     "question_id": 57896700,
+     "creation_date": 1568235388,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "pycharm"
+     ],
+     "accepted_answer_id": 57902839,
+     "is_answered": true
+    },
+    {
+     "question_id": 26898511,
+     "creation_date": 1415834276,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "push",
+      "commit"
+     ],
+     "accepted_answer_id": 26904021,
+     "is_answered": true
+    },
+    {
+     "question_id": 77630677,
+     "creation_date": 1702111776,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "intellij-plugin"
+     ],
+     "accepted_answer_id": 77639397,
+     "is_answered": true
+    },
+    {
+     "question_id": 22785746,
+     "creation_date": 1396354836,
+     "tags": [
+      "android",
+      "git",
+      "version-control",
+      "intellij-idea",
+      "android-studio"
+     ],
+     "accepted_answer_id": 22797162,
+     "is_answered": true
+    },
+    {
+     "question_id": 47730704,
+     "creation_date": 1512837365,
+     "tags": [
+      "git",
+      "intellij-idea"
+     ],
+     "accepted_answer_id": 47731818,
+     "is_answered": true
+    },
+    {
+     "question_id": 35566575,
+     "creation_date": 1456187004,
+     "tags": [
+      "java",
+      "git",
+      "github",
+      "intellij-idea",
+      "gradlew"
+     ],
+     "accepted_answer_id": 35566864,
+     "is_answered": true
+    },
+    {
+     "question_id": 43543035,
+     "creation_date": 1492778582,
+     "tags": [
+      "git",
+      "intellij-idea",
+      "webstorm",
+      "rubymine"
+     ],
+     "accepted_answer_id": 43543036,
+     "is_answered": true
+    },
+    {
+     "question_id": 30088957,
+     "creation_date": 1430952122,
+     "tags": [
+      "java",
+      "git",
+      "intellij-idea"
+     ],
+     "accepted_answer_id": 30091998,
+     "is_answered": true
+    },
+    {
+     "question_id": 28227828,
+     "creation_date": 1422581543,
+     "tags": [
+      "git",
+      "intellij-idea"
+     ],
+     "accepted_answer_id": 28227934,
+     "is_answered": true
+    }
+   ],
+   "taken": 20
+  },
+  {
+   "tagged": "git;atlassian-sourcetree",
+   "total_accepted": 712,
+   "allocated": 20,
+   "method": "listed population, simple random sample",
+   "listed": 712,
+   "items": [
+    {
+     "question_id": 32447559,
+     "creation_date": 1441671944,
+     "tags": [
+      "git",
+      "macos",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 32474844,
+     "is_answered": true
+    },
+    {
+     "question_id": 23625275,
+     "creation_date": 1399966423,
+     "tags": [
+      "git",
+      "merge",
+      "commit",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 23625454,
+     "is_answered": true
+    },
+    {
+     "question_id": 29841994,
+     "creation_date": 1429862891,
+     "tags": [
+      "git",
+      "visual-studio-2013",
+      "atlassian-sourcetree",
+      "git-diff",
+      "git-difftool"
+     ],
+     "accepted_answer_id": 29844558,
+     "is_answered": true
+    },
+    {
+     "question_id": 52414233,
+     "creation_date": 1537391281,
+     "tags": [
+      "git",
+      "version-control",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 52414398,
+     "is_answered": true
+    },
+    {
+     "question_id": 79329342,
+     "creation_date": 1736013677,
+     "tags": [
+      "git",
+      "github",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 79330790,
+     "is_answered": true
+    },
+    {
+     "question_id": 46711544,
+     "creation_date": 1507816702,
+     "tags": [
+      "git",
+      "gitlab",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 46712106,
+     "is_answered": true
+    },
+    {
+     "question_id": 69484794,
+     "creation_date": 1633624550,
+     "tags": [
+      "git",
+      "xamarin.forms",
+      "atlassian-sourcetree",
+      "visual-studio-mac"
+     ],
+     "accepted_answer_id": 69485195,
+     "is_answered": true
+    },
+    {
+     "question_id": 17442402,
+     "creation_date": 1372837485,
+     "tags": [
+      "git",
+      "github",
+      "github-for-mac",
+      "atlassian-sourcetree",
+      "file-diffs"
+     ],
+     "accepted_answer_id": 17442679,
+     "is_answered": true
+    },
+    {
+     "question_id": 32927252,
+     "creation_date": 1443904648,
+     "tags": [
+      "git",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 32927523,
+     "is_answered": true
+    },
+    {
+     "question_id": 73207972,
+     "creation_date": 1659445079,
+     "tags": [
+      "git",
+      "git-merge",
+      "git-submodules",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 73209215,
+     "is_answered": true
+    },
+    {
+     "question_id": 21986131,
+     "creation_date": 1393240485,
+     "tags": [
+      "git",
+      "github",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 21986508,
+     "is_answered": true
+    },
+    {
+     "question_id": 42103802,
+     "creation_date": 1486522199,
+     "tags": [
+      "git",
+      "bitbucket",
+      "atlassian-sourcetree",
+      "liferay-6.2"
+     ],
+     "accepted_answer_id": 42105553,
+     "is_answered": true
+    },
+    {
+     "question_id": 9745658,
+     "creation_date": 1331939511,
+     "tags": [
+      "git",
+      "aptana",
+      "bitbucket",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 9749667,
+     "is_answered": true
+    },
+    {
+     "question_id": 77757565,
+     "creation_date": 1704364497,
+     "tags": [
+      "git",
+      "atlassian-sourcetree",
+      "git-rebase"
+     ],
+     "accepted_answer_id": 77757678,
+     "is_answered": true
+    },
+    {
+     "question_id": 17995092,
+     "creation_date": 1375362813,
+     "tags": [
+      "git",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 17995320,
+     "is_answered": true
+    },
+    {
+     "question_id": 69133833,
+     "creation_date": 1631284381,
+     "tags": [
+      "git",
+      "version-control",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 69134005,
+     "is_answered": true
+    },
+    {
+     "question_id": 33742904,
+     "creation_date": 1447701495,
+     "tags": [
+      "git",
+      "atlassian-sourcetree",
+      "git-stash"
+     ],
+     "accepted_answer_id": 33742977,
+     "is_answered": true
+    },
+    {
+     "question_id": 45950013,
+     "creation_date": 1504051674,
+     "tags": [
+      "git",
+      "atlassian-sourcetree"
+     ],
+     "accepted_answer_id": 45952625,
+     "is_answered": true
+    },
+    {
+     "question_id": 44372324,
+     "creation_date": 1496676424,
+     "tags": [
+      "git",
+      "atlassian-sourcetree",
+      "entrypointnotfoundexcept"
+     ],
+     "accepted_answer_id": 49720414,
+     "is_answered": true
+    },
+    {
+     "question_id": 74768438,
+     "creation_date": 1670833848,
+     "tags": [
+      "git",
+      "github",
+      "salesforce",
+      "atlassian-sourcetree",
+      "git-pull"
+     ],
+     "accepted_answer_id": 75003375,
+     "is_answered": true
+    }
+   ],
+   "taken": 20
+  },
+  {
+   "tagged": "git;github-desktop",
+   "total_accepted": 78,
+   "allocated": 20,
+   "method": "listed population, simple random sample",
+   "listed": 78,
+   "items": [
+    {
+     "question_id": 66703611,
+     "creation_date": 1616136197,
+     "tags": [
+      "git",
+      "github",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 66703734,
+     "is_answered": true
+    },
+    {
+     "question_id": 33259798,
+     "creation_date": 1445431767,
+     "tags": [
+      "git",
+      "cocoapods",
+      "atlassian-sourcetree",
+      "github-for-mac",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 33303924,
+     "is_answered": true
+    },
+    {
+     "question_id": 54775638,
+     "creation_date": 1550613809,
+     "tags": [
+      "git",
+      "github",
+      "transfer",
+      "collaboration",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 54779683,
+     "is_answered": true
+    },
+    {
+     "question_id": 66429424,
+     "creation_date": 1614631728,
+     "tags": [
+      "git",
+      "github",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 66475657,
+     "is_answered": true
+    },
+    {
+     "question_id": 24975043,
+     "creation_date": 1406404876,
+     "tags": [
+      "git",
+      "github",
+      "github-for-windows",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 47441546,
+     "is_answered": true
+    },
+    {
+     "question_id": 75463328,
+     "creation_date": 1676481581,
+     "tags": [
+      "git",
+      "rebase",
+      "git-merge-conflict",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 75466484,
+     "is_answered": true
+    },
+    {
+     "question_id": 51584565,
+     "creation_date": 1532898391,
+     "tags": [
+      "android",
+      "git",
+      "github",
+      "github-for-mac",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 51584593,
+     "is_answered": true
+    },
+    {
+     "question_id": 71496355,
+     "creation_date": 1647430360,
+     "tags": [
+      "git",
+      "github",
+      "git-stash",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 71510213,
+     "is_answered": true
+    },
+    {
+     "question_id": 54994988,
+     "creation_date": 1551756542,
+     "tags": [
+      "git",
+      "macos",
+      "vs-code",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 63322504,
+     "is_answered": true
+    },
+    {
+     "question_id": 72901809,
+     "creation_date": 1657213621,
+     "tags": [
+      "windows",
+      "git",
+      "powershell",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 72972484,
+     "is_answered": true
+    },
+    {
+     "question_id": 53789443,
+     "creation_date": 1544846853,
+     "tags": [
+      "git",
+      "github",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 53789462,
+     "is_answered": true
+    },
+    {
+     "question_id": 49848902,
+     "creation_date": 1523846171,
+     "tags": [
+      "android",
+      "git",
+      "github",
+      "recovery",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 49849721,
+     "is_answered": true
+    },
+    {
+     "question_id": 35329390,
+     "creation_date": 1455155186,
+     "tags": [
+      "git",
+      "github",
+      "github-for-windows",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 35332061,
+     "is_answered": true
+    },
+    {
+     "question_id": 72908514,
+     "creation_date": 1657268057,
+     "tags": [
+      "git",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 72918935,
+     "is_answered": true
+    },
+    {
+     "question_id": 34790794,
+     "creation_date": 1452777938,
+     "tags": [
+      "git",
+      "github",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 34791029,
+     "is_answered": true
+    },
+    {
+     "question_id": 66449981,
+     "creation_date": 1614739014,
+     "tags": [
+      "git",
+      "github",
+      "commit",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 66452649,
+     "is_answered": true
+    },
+    {
+     "question_id": 74200395,
+     "creation_date": 1666733334,
+     "tags": [
+      "git",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 74209310,
+     "is_answered": true
+    },
+    {
+     "question_id": 71905946,
+     "creation_date": 1650234632,
+     "tags": [
+      "git",
+      "github",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 71906102,
+     "is_answered": true
+    },
+    {
+     "question_id": 59543712,
+     "creation_date": 1577792709,
+     "tags": [
+      "git",
+      "amazon-web-services",
+      "aws-codecommit",
+      "github-desktop",
+      "aws-sso"
+     ],
+     "accepted_answer_id": 63562967,
+     "is_answered": true
+    },
+    {
+     "question_id": 77467106,
+     "creation_date": 1699742317,
+     "tags": [
+      "git",
+      "github",
+      "github-desktop"
+     ],
+     "accepted_answer_id": 77467244,
+     "is_answered": true
+    }
+   ],
+   "taken": 20
+  }
+ ]
+}

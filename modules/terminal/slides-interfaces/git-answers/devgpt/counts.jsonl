@@ -1,0 +1,6 @@
+{"file": "discussion", "sources": 61, "sharings": 70, "status200": 61, "with_conversations": 61, "pairs": 223, "candidates": 5}
+{"file": "hn", "sources": 187, "sharings": 324, "status200": 283, "with_conversations": 283, "pairs": 1143, "candidates": 0}
+{"file": "pr", "sources": 267, "sharings": 301, "status200": 286, "with_conversations": 286, "pairs": 996, "candidates": 18}
+{"file": "commit", "sources": 694, "sharings": 694, "status200": 692, "with_conversations": 692, "pairs": 1602, "candidates": 226}
+{"file": "issue", "sources": 507, "sharings": 636, "status200": 598, "with_conversations": 598, "pairs": 2032, "candidates": 44}
+{"file": "file", "sources": 1843, "sharings": 2708, "status200": 2540, "with_conversations": 2540, "pairs": 21097, "candidates": 78}

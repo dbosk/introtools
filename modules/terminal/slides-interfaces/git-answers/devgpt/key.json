@@ -1,0 +1,4465 @@
+[
+ {
+  "item": "D001",
+  "url": "https://chat.openai.com/share/006570dd-ce57-484c-8c49-4657d5e944ec",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D002",
+  "url": "https://chat.openai.com/share/d93b7c90-b034-4c66-82a6-713e76ec26f0",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D003",
+  "url": "https://chat.openai.com/share/033abd83-9664-4aeb-a348-02b800c80053",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-05",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D004",
+  "url": "https://chat.openai.com/share/de2f0f76-a6a0-4029-896e-16a37706f7ea",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-05",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D005",
+  "url": "https://chat.openai.com/share/a1173437-3bbc-4d44-b13a-6bdd54727750",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D006",
+  "url": "https://chat.openai.com/share/76eaa156-a02e-48d1-bb68-46f3d393ffb5",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-20",
+  "model": "GPT-4",
+  "pair": 1,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D007",
+  "url": "https://chat.openai.com/share/f41e62a3-9c13-4fca-8749-0b4325731b64",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-05",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D008",
+  "url": "https://chat.openai.com/share/679a5623-50ef-4dfc-9809-1faa3e9b7919",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D009",
+  "url": "https://chat.openai.com/share/d5dc2ada-4799-4c17-b741-4c71085c15b2",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D010",
+  "url": "https://chat.openai.com/share/feaccf91-031b-4fac-872e-ec9b2cf30716",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D011",
+  "url": "https://chat.openai.com/share/a7dbd880-e488-40e9-8141-c0d46dc1b8c6",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D012",
+  "url": "https://chat.openai.com/share/76f9bc8e-77e4-40f3-a32a-91e2dacb160c",
+  "sources": [
+   "file",
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-27",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D013",
+  "url": "https://chat.openai.com/share/274d0079-d961-4526-8137-92e912f289eb",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D014",
+  "url": "https://chat.openai.com/share/5386a4bd-9fed-4e60-9278-4a461d850233",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D015",
+  "url": "https://chat.openai.com/share/3443a24f-5f2a-486b-bada-d3ee42106563",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D016",
+  "url": "https://chat.openai.com/share/c02fc15f-f79e-4c65-9820-6b62be40ad8c",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D017",
+  "url": "https://chat.openai.com/share/b57dcf05-9dc9-4bd7-b71c-42301c630ab1",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D018",
+  "url": "https://chat.openai.com/share/76039a17-2e3e-4c89-a77a-a74f87c59ab3",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-28",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D019",
+  "url": "https://chat.openai.com/share/bc1072e8-9c4b-4742-bc5b-34c50178ea52",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-19",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D020",
+  "url": "https://chat.openai.com/share/9c9bdec2-3c94-47b1-9233-32c3da3fa31d",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-03",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D021",
+  "url": "https://chat.openai.com/share/5ffb6874-66ae-40c6-8d46-858348d9ba84",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-18",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D022",
+  "url": "https://chat.openai.com/share/30732c6e-876b-4771-a7e2-55329d0e595f",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D023",
+  "url": "https://chat.openai.com/share/12b4c378-3a0a-478b-aa99-280771801977",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-12",
+  "model": "GPT-4",
+  "pair": 4,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D024",
+  "url": "https://chat.openai.com/share/674b0d60-65eb-45b0-bdbd-12b41643e9e3",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-04",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 9,
+  "lang": "en"
+ },
+ {
+  "item": "D025",
+  "url": "https://chat.openai.com/share/9adcbe3c-a5a7-4924-b987-4dfa8d3467f1",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-10",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D026",
+  "url": "https://chat.openai.com/share/f2c7a3d9-4d5e-4a75-90d3-d4a5bb1cc47b",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-12",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D027",
+  "url": "https://chat.openai.com/share/fd82b66d-d949-4397-9b12-384fa87c7b35",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-16",
+  "model": "GPT-4",
+  "pair": 1,
+  "n_pairs": 7,
+  "lang": "en"
+ },
+ {
+  "item": "D028",
+  "url": "https://chat.openai.com/share/b53130f9-3d0b-4539-8efb-cbe2e49a078a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D029",
+  "url": "https://chat.openai.com/share/983f6d5c-8016-4109-91a1-02e22f261d27",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-31",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D030",
+  "url": "https://chat.openai.com/share/fb8500b8-a672-454d-b599-52ce87ad1e9a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-29",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D031",
+  "url": "https://chat.openai.com/share/7d54af31-6012-4ee4-b192-ae92bf1641d5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-28",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D032",
+  "url": "https://chat.openai.com/share/4cd509f1-e98d-46a1-b71c-77fdcff6ceaa",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-24",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D033",
+  "url": "https://chat.openai.com/share/9bb9c3d1-c6b1-4a64-88c2-85ae24db20fc",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-03",
+  "model": "Default (GPT-3.5)",
+  "pair": 1,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D034",
+  "url": "https://chat.openai.com/share/3d035228-fc8c-4051-9f20-7945c3864879",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-27",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D035",
+  "url": "https://chat.openai.com/share/83b2be4d-f0ad-4a18-92a7-deae600ad491",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D036",
+  "url": "https://chat.openai.com/share/25174ecc-834f-4c2c-97dd-ccd7e1671a9e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D037",
+  "url": "https://chat.openai.com/share/031cc9df-a646-4d45-b244-43ecd5d583a0",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D038",
+  "url": "https://chat.openai.com/share/294e63c7-3398-4dc6-a353-6435c23fcd6a",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-21",
+  "model": "Web Browsing",
+  "pair": 27,
+  "n_pairs": 34,
+  "lang": "en"
+ },
+ {
+  "item": "D039",
+  "url": "https://chat.openai.com/share/a68b60db-c7a2-493c-b9e8-3ff4502ca20e",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-01",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D040",
+  "url": "https://chat.openai.com/share/d7cc9c85-c57a-4222-aafe-9d84a93b8d7b",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-12",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D041",
+  "url": "https://chat.openai.com/share/d8d773a5-8ccc-4366-9735-cd8fdbb89b3b",
+  "sources": [
+   "file",
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D042",
+  "url": "https://chat.openai.com/share/17e9017c-ea49-4e87-8f48-511e32927319",
+  "sources": [
+   "discussion"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-14",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D043",
+  "url": "https://chat.openai.com/share/944c67d3-555e-4524-b2f0-81481f9cd5ba",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D044",
+  "url": "https://chat.openai.com/share/608abfec-d6c0-4d80-ac5d-21a1678fdd4f",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D045",
+  "url": "https://chat.openai.com/share/6336615e-5196-4306-ae86-941650681131",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D046",
+  "url": "https://chat.openai.com/share/e9ed52ff-7631-4eca-b547-cfa201de8592",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D047",
+  "url": "https://chat.openai.com/share/bb2c4378-c9fb-415f-a3aa-306b3b0e1483",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D048",
+  "url": "https://chat.openai.com/share/7538b618-c08d-45b7-a4ed-bb168e9c1eb0",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-02",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D049",
+  "url": "https://chat.openai.com/share/b4bbf814-c356-4c69-8c79-2b699c0f640e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D050",
+  "url": "https://chat.openai.com/share/e9f4664e-50a5-40c1-8604-befe89a2dd36",
+  "sources": [
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D051",
+  "url": "https://chat.openai.com/share/b8e2bc63-1ea1-4503-aa6f-15f668355932",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D052",
+  "url": "https://chat.openai.com/share/fb0d8ca0-1080-41a4-a7f6-a0dbe6a1ecd6",
+  "sources": [
+   "issue",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-15",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D053",
+  "url": "https://chat.openai.com/share/cb482a49-aad6-4f3b-abf9-201d60055054",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-03",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D054",
+  "url": "https://chat.openai.com/share/0e299c39-3c92-4336-a072-57ad27da9f65",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D055",
+  "url": "https://chat.openai.com/share/34e5b946-3189-4bcd-91de-c17e49d54391",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-01",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "fr"
+ },
+ {
+  "item": "D056",
+  "url": "https://chat.openai.com/share/c9e107c8-e424-4260-a85e-0bffcf334e2b",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-16",
+  "model": "Default (GPT-3.5)",
+  "pair": 35,
+  "n_pairs": 166,
+  "lang": "en"
+ },
+ {
+  "item": "D057",
+  "url": "https://chat.openai.com/share/0ead9d73-741d-4d1d-a1ee-d33d02e78fa7",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D058",
+  "url": "https://chat.openai.com/share/fa4134b4-eb0f-4528-95e7-4c9e0a7d4512",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-01",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D059",
+  "url": "https://chat.openai.com/share/73b11481-76e4-4729-aae8-9ace9e300b0d",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-12",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D060",
+  "url": "https://chat.openai.com/share/e313b486-4ee9-41e3-a482-ead99770e6b6",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D061",
+  "url": "https://chat.openai.com/share/2c4b0dba-429c-4c33-8e21-07f2ff837f54",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-05",
+  "model": "GPT-4",
+  "pair": 1,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D062",
+  "url": "https://chat.openai.com/share/546b270a-2953-472e-9559-a6a9fa8ec2e9",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-01",
+  "model": "Plugins",
+  "pair": 6,
+  "n_pairs": 12,
+  "lang": "en"
+ },
+ {
+  "item": "D063",
+  "url": "https://chat.openai.com/share/a87f8a40-e635-4624-a563-3e00cd1c2d62",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D064",
+  "url": "https://chat.openai.com/share/e3dc67a8-56f7-4a99-b762-2e03c2d9d9fa",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D065",
+  "url": "https://chat.openai.com/share/2bede44b-7a03-4201-8eb8-1d1635d11135",
+  "sources": [
+   "pr",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D066",
+  "url": "https://chat.openai.com/share/5f884af6-ef68-4a40-89f9-093fb3c18cde",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D067",
+  "url": "https://chat.openai.com/share/c1e55402-68ac-4e4b-9554-17ea40be49dd",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D068",
+  "url": "https://chat.openai.com/share/8ecca4a1-a44b-4016-9c8a-14febf30c5d3",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D069",
+  "url": "https://chat.openai.com/share/d6e8d86f-8926-4f4a-960a-1daca260de53",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-22",
+  "model": "GPT-4",
+  "pair": 27,
+  "n_pairs": 29,
+  "lang": "en"
+ },
+ {
+  "item": "D070",
+  "url": "https://chat.openai.com/share/204e06b3-3350-4eec-8091-7d36918f89cf",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D071",
+  "url": "https://chat.openai.com/share/a5c3e5c5-09c8-4a0e-a908-c86a58813edb",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D072",
+  "url": "https://chat.openai.com/share/7f4540c3-3b1f-4e8d-94b4-d532b05cc0b3",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D073",
+  "url": "https://chat.openai.com/share/f7d0f025-d8bb-4056-b806-77891a07db0e",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-15",
+  "model": "Default (GPT-3.5)",
+  "pair": 43,
+  "n_pairs": 44,
+  "lang": "ro"
+ },
+ {
+  "item": "D074",
+  "url": "https://chat.openai.com/share/7139186a-6144-4565-b160-a8dcc70ef9fe",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-14",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D075",
+  "url": "https://chat.openai.com/share/cb09a29b-6e04-4702-bc10-30f6789cf0c3",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-20",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D076",
+  "url": "https://chat.openai.com/share/15c7c2a0-e7c8-4642-a80e-d7aeac07b0e0",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D077",
+  "url": "https://chat.openai.com/share/c1831b97-31d2-4bd7-b2dc-b5e07d4ca4e6",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D078",
+  "url": "https://chat.openai.com/share/fbda85f8-f524-4763-8858-c4294daa7be8",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D079",
+  "url": "https://chat.openai.com/share/00d9f612-fc2e-41eb-9258-e9f6d9657109",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-27",
+  "model": "Advanced Data Analysis",
+  "pair": 11,
+  "n_pairs": 16,
+  "lang": "en"
+ },
+ {
+  "item": "D080",
+  "url": "https://chat.openai.com/share/02204c18-0061-4a42-93da-2fdbde75a854",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-15",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D081",
+  "url": "https://chat.openai.com/share/8342213e-6c3b-4f62-a9a6-bf8152342552",
+  "sources": [
+   "issue",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-08",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 17,
+  "lang": "en"
+ },
+ {
+  "item": "D082",
+  "url": "https://chat.openai.com/share/99718495-28d0-4382-ab5e-6a4a733c1ccb",
+  "sources": [
+   "pr",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-07",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D083",
+  "url": "https://chat.openai.com/share/00f96355-371a-467b-9489-24ae4e60d3a3",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D084",
+  "url": "https://chat.openai.com/share/039dc385-393b-4354-a95c-5c9d69a5da26",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D085",
+  "url": "https://chat.openai.com/share/47ccb328-a24d-455d-befb-c66474eef19d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-22",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D086",
+  "url": "https://chat.openai.com/share/6a2762f6-d0f0-4e9e-9c97-7546354a86b7",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D087",
+  "url": "https://chat.openai.com/share/5f448615-a1ab-47b0-9590-eb402310897c",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-20",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D088",
+  "url": "https://chat.openai.com/share/fa41e3e3-dc53-4074-b7a9-58139e06e0de",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D089",
+  "url": "https://chat.openai.com/share/d6bdc7ae-b97c-4e83-a277-1d26f7104723",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-24",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D090",
+  "url": "https://chat.openai.com/share/1c59824b-09d7-4de4-9677-f26135aeca25",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D091",
+  "url": "https://chat.openai.com/share/b8f819c5-8d98-4ad4-b9a9-1a0da0d9f34d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-04",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D092",
+  "url": "https://chat.openai.com/share/dbd163f7-aa90-4351-a9a7-a2deb906120e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 7,
+  "lang": "en"
+ },
+ {
+  "item": "D093",
+  "url": "https://chat.openai.com/share/e5b0fb97-2fba-49bd-a494-38fbb6399ecf",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D094",
+  "url": "https://chat.openai.com/share/b30df743-e242-40a4-825b-2b9dfa5a636f",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-07",
+  "model": "GPT-4",
+  "pair": 3,
+  "n_pairs": 21,
+  "lang": "en"
+ },
+ {
+  "item": "D095",
+  "url": "https://chat.openai.com/share/e6d1c732-0020-49e6-8deb-f30908c792c2",
+  "sources": [
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-22",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 6,
+  "lang": "en"
+ },
+ {
+  "item": "D096",
+  "url": "https://chat.openai.com/share/98aebdd1-328c-4016-9860-02583f9f18b7",
+  "sources": [
+   "file",
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-30",
+  "model": "GPT-4",
+  "pair": 3,
+  "n_pairs": 11,
+  "lang": "en"
+ },
+ {
+  "item": "D097",
+  "url": "https://chat.openai.com/share/1fa9f3fb-476d-4073-9057-7af7a0c0b2ce",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D098",
+  "url": "https://chat.openai.com/share/2b2eb38e-489e-4dd5-b0a7-731de4f728f8",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D099",
+  "url": "https://chat.openai.com/share/94e1cf09-183a-41c1-ade4-7759639d9f54",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-22",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D100",
+  "url": "https://chat.openai.com/share/9bb19cca-20a7-46fd-9adf-7d5e57d08a7c",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-09",
+  "model": "Default (GPT-3.5)",
+  "pair": 5,
+  "n_pairs": 8,
+  "lang": "en"
+ },
+ {
+  "item": "D101",
+  "url": "https://chat.openai.com/share/7a685f50-27b3-4d53-8713-c9afca1c4d7c",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D102",
+  "url": "https://chat.openai.com/share/cb8855c9-c902-4b33-a2ce-32f6dfdb2b8c",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D103",
+  "url": "https://chat.openai.com/share/c8be7d22-e7e6-48c3-83e4-b4b75e0db58f",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D104",
+  "url": "https://chat.openai.com/share/452d8999-268d-4197-943e-fa6bc90ba26e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D105",
+  "url": "https://chat.openai.com/share/0009359a-f33c-4da4-98fa-8733c354ea33",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D106",
+  "url": "https://chat.openai.com/share/7f563fc3-d7bb-4451-a283-9459b034fc80",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D107",
+  "url": "https://chat.openai.com/share/9170b2ba-7dca-40bd-9e53-9891303b33e4",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-14",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D108",
+  "url": "https://chat.openai.com/share/074e0ac4-fdeb-47e6-ba3b-c85756ca8a93",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D109",
+  "url": "https://chat.openai.com/share/5a782aaa-64c1-42ce-b1ee-937364ecf713",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-19",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D110",
+  "url": "https://chat.openai.com/share/dce1497a-acdd-421f-8e1c-1737975b2f60",
+  "sources": [
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D111",
+  "url": "https://chat.openai.com/share/bd13d26b-a351-4ed5-a2ca-d6686111cfea",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D112",
+  "url": "https://chat.openai.com/share/2b616e34-2067-4682-adbd-9e57fe381f66",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 10,
+  "lang": "en"
+ },
+ {
+  "item": "D113",
+  "url": "https://chat.openai.com/share/f007e797-c7dd-4948-a3ba-de65512873ab",
+  "sources": [
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D114",
+  "url": "https://chat.openai.com/share/805fae2c-0fba-4c87-839a-ebc5227a3f97",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D115",
+  "url": "https://chat.openai.com/share/0baf7ad7-71cf-4b0b-9594-413ba4ab4ed3",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D116",
+  "url": "https://chat.openai.com/share/f0a48459-e26d-4eb0-97b2-af9c53412dac",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-25",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D117",
+  "url": "https://chat.openai.com/share/768723c2-4a3f-42e3-9559-fed47e4e7db3",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D118",
+  "url": "https://chat.openai.com/share/091cb115-9142-43a0-a4e5-1ad70e67dafa",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-04",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D119",
+  "url": "https://chat.openai.com/share/63477ea3-3d4d-4d29-94ae-1b41f2a22ec3",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-18",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D120",
+  "url": "https://chat.openai.com/share/abf27eaa-878b-42f9-bf08-de2a5105e3fd",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D121",
+  "url": "https://chat.openai.com/share/a14ba7f2-c3be-4e8c-ab86-bd0e39e7b10e",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-04",
+  "model": "Default (GPT-3.5)",
+  "pair": 226,
+  "n_pairs": 573,
+  "lang": "en"
+ },
+ {
+  "item": "D122",
+  "url": "https://chat.openai.com/share/af3e9e71-da60-4c59-b6fd-8e8b697436bb",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D123",
+  "url": "https://chat.openai.com/share/0a43cd4b-c477-4b4d-91da-8551c735566b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D124",
+  "url": "https://chat.openai.com/share/425a2879-ccfd-48f4-a359-8c39e073a256",
+  "sources": [
+   "discussion",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-22",
+  "model": "Advanced Data Analysis",
+  "pair": 4,
+  "n_pairs": 10,
+  "lang": "en"
+ },
+ {
+  "item": "D125",
+  "url": "https://chat.openai.com/share/fbd655e9-9a58-4cc9-80c0-736ba770ac34",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-30",
+  "model": "GPT-4",
+  "pair": 25,
+  "n_pairs": 41,
+  "lang": "en"
+ },
+ {
+  "item": "D126",
+  "url": "https://chat.openai.com/share/c94d2481-7aaf-45a7-b841-f5d691d9d5f5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D127",
+  "url": "https://chat.openai.com/share/b8142ab5-00ed-427b-a4c8-86c518d970e1",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D128",
+  "url": "https://chat.openai.com/share/330fa004-d116-44c3-bb42-12b031c783d5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D129",
+  "url": "https://chat.openai.com/share/056744c2-16e1-421e-8cde-b249a044f8e8",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-28",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D130",
+  "url": "https://chat.openai.com/share/3aa5fd83-f63a-4ca9-9feb-076b415e220b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-31",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D131",
+  "url": "https://chat.openai.com/share/ed9da883-473b-4cf1-a4b6-3aa2f7d92341",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 8,
+  "lang": "en"
+ },
+ {
+  "item": "D132",
+  "url": "https://chat.openai.com/share/abb7766a-f40a-4847-9b0e-968ead4c1da8",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D133",
+  "url": "https://chat.openai.com/share/e2298a40-b690-4710-bc11-a99c67d6fe37",
+  "sources": [
+   "commit",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-22",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D134",
+  "url": "https://chat.openai.com/share/14be6e61-41f4-485f-8db3-98d727d68843",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-20",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D135",
+  "url": "https://chat.openai.com/share/1eb0f85d-162e-4d55-88f9-4d44a3cfc6f4",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D136",
+  "url": "https://chat.openai.com/share/3a781505-0651-4afc-a025-a43a3fe13559",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D137",
+  "url": "https://chat.openai.com/share/f7d80da3-2bb5-4b21-a407-9cda89c62f20",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D138",
+  "url": "https://chat.openai.com/share/8d21b3a3-5e9e-416d-8205-d13351d7358b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D139",
+  "url": "https://chat.openai.com/share/e670f3e7-b8ae-4223-a8b8-4e0d3bf08227",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D140",
+  "url": "https://chat.openai.com/share/97a2a551-6c99-4807-9b3c-b906fb7d7fd4",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D141",
+  "url": "https://chat.openai.com/share/849b51cd-08ed-4f0b-be0f-e45700973ede",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D142",
+  "url": "https://chat.openai.com/share/31320d79-906c-4b4a-9bc8-b93874b3f43d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D143",
+  "url": "https://chat.openai.com/share/e09049b3-f29d-4500-960b-d7f3e557d347",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-24",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D144",
+  "url": "https://chat.openai.com/share/d7e0f6ad-02e2-4ffd-a670-91c0379d0e74",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D145",
+  "url": "https://chat.openai.com/share/01163fbd-cb50-491d-ae84-7ee81ad9c83a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D146",
+  "url": "https://chat.openai.com/share/7a56efac-27c4-4bac-a3cd-e11588e66dfd",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 9,
+  "lang": "en"
+ },
+ {
+  "item": "D147",
+  "url": "https://chat.openai.com/share/524146cc-2dee-4a6b-91d9-a66597c45c1a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-03",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D148",
+  "url": "https://chat.openai.com/share/f188d04a-e569-4e53-8226-2532f0801812",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-08",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D149",
+  "url": "https://chat.openai.com/share/010dedf4-3b8a-42a8-9889-c225f972f85a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D150",
+  "url": "https://chat.openai.com/share/937d8682-300c-4e1f-84e5-607425cc4b21",
+  "sources": [
+   "commit",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D151",
+  "url": "https://chat.openai.com/share/5dd42b0e-cbb8-4006-823b-7269df05e9eb",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-26",
+  "model": "Advanced Data Analysis",
+  "pair": 25,
+  "n_pairs": 39,
+  "lang": "en"
+ },
+ {
+  "item": "D152",
+  "url": "https://chat.openai.com/share/8cfc415b-98cb-463f-8cd1-2901ed9f7215",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-05",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D153",
+  "url": "https://chat.openai.com/share/cc7ea8e0-1d19-43d7-a069-2e8578344939",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-18",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D154",
+  "url": "https://chat.openai.com/share/1d5f665e-db04-42f9-8b5d-b7b3ca9323f2",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D155",
+  "url": "https://chat.openai.com/share/a084c16d-7508-4f11-a256-3109f80dbd10",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-16",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D156",
+  "url": "https://chat.openai.com/share/60b6257d-8270-439a-aec6-76bb8642f337",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-19",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D157",
+  "url": "https://chat.openai.com/share/5b553595-0ed0-4696-b759-65dfa139322f",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-14",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D158",
+  "url": "https://chat.openai.com/share/76b3bd8b-e7d4-43de-8152-21da6b097129",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-28",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D159",
+  "url": "https://chat.openai.com/share/ffb02aa3-76e5-40a0-85fe-21d72e2c14d6",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-05",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D160",
+  "url": "https://chat.openai.com/share/ebb35efe-114f-4924-a15e-d68db3733163",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D161",
+  "url": "https://chat.openai.com/share/39fb281e-44dd-4e59-993c-b77227ae9e37",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D162",
+  "url": "https://chat.openai.com/share/ac81c2da-a3e6-49ce-a5d2-b1d89e3d4c2d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-19",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D163",
+  "url": "https://chat.openai.com/share/cefda8cd-7a85-454a-adb2-7e126d94d538",
+  "sources": [
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D164",
+  "url": "https://chat.openai.com/share/17a9692d-b893-47da-bca1-b46554f00962",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-23",
+  "model": "Default (GPT-3.5)",
+  "pair": 1,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D165",
+  "url": "https://chat.openai.com/share/dd3d1664-619a-4288-b858-288001d9d72e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D166",
+  "url": "https://chat.openai.com/share/ded19c65-fc74-430b-b343-3530e3781cc4",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-20",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D167",
+  "url": "https://chat.openai.com/share/2259aa25-f359-4d47-816f-b98299b2de47",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D168",
+  "url": "https://chat.openai.com/share/b9b497c5-ec25-4f04-83f8-6031ae687551",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D169",
+  "url": "https://chat.openai.com/share/7aa422af-fcdc-424a-8be8-3af33327db5f",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D170",
+  "url": "https://chat.openai.com/share/c79f53ef-1f5c-4103-8f7f-ee4dfa5cad41",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-04",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D171",
+  "url": "https://chat.openai.com/share/b9f3c794-69bb-463f-ac0c-c5e7a3ec4cc4",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D172",
+  "url": "https://chat.openai.com/share/a2ac1068-4f41-4bf6-9191-9bd206f275fa",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D173",
+  "url": "https://chat.openai.com/share/15b0e8c7-353e-4c76-86c6-f98b226832d4",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-26",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D174",
+  "url": "https://chat.openai.com/share/dde8c893-2189-4664-b1bf-fcbf0152fadc",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D175",
+  "url": "https://chat.openai.com/share/689bbcb5-686e-431c-854a-f363eb801726",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D176",
+  "url": "https://chat.openai.com/share/e96f258a-54a3-4fcc-8713-e889582cb3fc",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-25",
+  "model": "Default (GPT-3.5)",
+  "pair": 20,
+  "n_pairs": 23,
+  "lang": "en"
+ },
+ {
+  "item": "D177",
+  "url": "https://chat.openai.com/share/3b34f31e-54cf-471b-919f-3e592b3cf08b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-20",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D178",
+  "url": "https://chat.openai.com/share/e4605046-d9e9-4fb6-838a-d0653670bbff",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-20",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D179",
+  "url": "https://chat.openai.com/share/2e5d1311-af04-4932-b93e-e58e58d541f0",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-18",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D180",
+  "url": "https://chat.openai.com/share/7eac5caf-d532-46d8-b999-8d642b29104b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D181",
+  "url": "https://chat.openai.com/share/1775107d-e050-4f7c-86f1-dce69a37b40f",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D182",
+  "url": "https://chat.openai.com/share/4552bd35-4e35-4bf5-909a-c270f05cdf9f",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-05-29",
+  "model": "Web Browsing",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D183",
+  "url": "https://chat.openai.com/share/cbcf1cae-b0a6-485c-aa78-3c7f7cefe664",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D184",
+  "url": "https://chat.openai.com/share/207c1f53-dd6a-4a19-a3f8-04b6f3b611cf",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-27",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 9,
+  "lang": "en"
+ },
+ {
+  "item": "D185",
+  "url": "https://chat.openai.com/share/ddd9e3a9-b41d-40b7-b5f0-21c745e9c4e1",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-11",
+  "model": "Advanced Data Analysis",
+  "pair": 46,
+  "n_pairs": 58,
+  "lang": "en"
+ },
+ {
+  "item": "D186",
+  "url": "https://chat.openai.com/share/558a8654-a0cb-4202-9097-b10041c2bdb9",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D187",
+  "url": "https://chat.openai.com/share/3b1300be-76b2-4f18-85de-465c3f5525c6",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-07",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 33,
+  "lang": "en"
+ },
+ {
+  "item": "D188",
+  "url": "https://chat.openai.com/share/029cb41c-36cb-4bbb-9ddc-bf1510faedfd",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-12",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D189",
+  "url": "https://chat.openai.com/share/833d5348-c5ce-4586-8bca-67fe9b80f74a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D190",
+  "url": "https://chat.openai.com/share/72618944-4c7b-4b72-9089-67f16ed6aa89",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D191",
+  "url": "https://chat.openai.com/share/1c044b0b-ae58-4d5a-b9d5-f1e3a8d43e7b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D192",
+  "url": "https://chat.openai.com/share/dfe3ad22-f9ac-4e3c-ae94-11646b46fb24",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-12",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D193",
+  "url": "https://chat.openai.com/share/9db511de-e30a-4ac3-afa2-6a4d3bbafe24",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-27",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D194",
+  "url": "https://chat.openai.com/share/793752b2-4080-4307-8c40-da6482c52ec9",
+  "sources": [
+   "discussion"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D195",
+  "url": "https://chat.openai.com/share/62aa46ca-9f23-4eb6-8f31-e45ce9add14b",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D196",
+  "url": "https://chat.openai.com/share/4d44546d-7e67-435e-8b61-22c330ce7531",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-15",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D197",
+  "url": "https://chat.openai.com/share/83b0156d-aa19-45a8-b6d5-d5baf7edfe51",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-28",
+  "model": "Default",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D198",
+  "url": "https://chat.openai.com/share/b9b519fd-4fca-44a8-b15e-19b3102f58dd",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D199",
+  "url": "https://chat.openai.com/share/3c7e542c-eb8f-443a-9b20-d9f728bcbd4d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-04",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D200",
+  "url": "https://chat.openai.com/share/5cfd46c4-ee0e-44b0-bbf2-35e3443982ea",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D201",
+  "url": "https://chat.openai.com/share/803cb244-bb66-4ebf-88cb-05ca1397bfec",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-12",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D202",
+  "url": "https://chat.openai.com/share/80dd999f-6bbc-4b54-ad32-631c13da180d",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-08",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D203",
+  "url": "https://chat.openai.com/share/77f9e025-457a-46f6-bc8a-db650c46dc78",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D204",
+  "url": "https://chat.openai.com/share/c3d2f634-8ec3-4ba0-9e29-1121427b1be5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D205",
+  "url": "https://chat.openai.com/share/aac9dc3d-096f-4c79-b987-7ea95a173e9e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D206",
+  "url": "https://chat.openai.com/share/568c217c-7ac3-47f6-bff0-f34d33a250cb",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-01",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 13,
+  "lang": "en"
+ },
+ {
+  "item": "D207",
+  "url": "https://chat.openai.com/share/d199e8cc-c8ee-470d-97fa-82b46c26c1dd",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-01",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D208",
+  "url": "https://chat.openai.com/share/e59bb15f-006c-4aad-b3fa-b4b986a11e3e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D209",
+  "url": "https://chat.openai.com/share/704180f1-163b-49d9-8124-f7c312f3499d",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-04",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D210",
+  "url": "https://chat.openai.com/share/5b66a668-ddd2-48ae-afeb-051de7769200",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-03",
+  "model": "GPT-4",
+  "pair": 3,
+  "n_pairs": 5,
+  "lang": "fr"
+ },
+ {
+  "item": "D211",
+  "url": "https://chat.openai.com/share/86534efb-12be-41a5-a32a-e5f9375eee98",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-27",
+  "model": "GPT-4",
+  "pair": 20,
+  "n_pairs": 46,
+  "lang": "en"
+ },
+ {
+  "item": "D212",
+  "url": "https://chat.openai.com/share/c68b4ee8-92fd-4091-94f0-1c2156d8b492",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-04",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D213",
+  "url": "https://chat.openai.com/share/2caf6815-3cec-458d-99e5-21c1f3fea1b2",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D214",
+  "url": "https://chat.openai.com/share/1d1889e2-6d41-4fb2-8ada-f9e8858fa257",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D215",
+  "url": "https://chat.openai.com/share/8a7c43db-2fcf-4876-b20e-deea2caef09b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D216",
+  "url": "https://chat.openai.com/share/97d23c69-b2fe-4f6f-9682-1fa8e7834746",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "Default (GPT-3.5)",
+  "pair": 3,
+  "n_pairs": 61,
+  "lang": "da"
+ },
+ {
+  "item": "D217",
+  "url": "https://chat.openai.com/share/9820791f-18e9-4212-9a47-2a7d3c228729",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D218",
+  "url": "https://chat.openai.com/share/a02f7081-28d0-4a7e-9f39-fb7d56fe611c",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D219",
+  "url": "https://chat.openai.com/share/68fe4770-ee0e-4245-ab72-4fe09b45f4e9",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-27",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D220",
+  "url": "https://chat.openai.com/share/204ecad6-142c-49ee-92e5-dcb77b5b7c77",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D221",
+  "url": "https://chat.openai.com/share/3fac1c44-7998-4d8a-aee8-603a300aede4",
+  "sources": [
+   "pr",
+   "issue",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-12",
+  "model": "Advanced Data Analysis",
+  "pair": 1,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D222",
+  "url": "https://chat.openai.com/share/a784f3e5-1e66-4249-a5e7-96ccf499d045",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D223",
+  "url": "https://chat.openai.com/share/dbd19d7c-c022-4a11-9a52-7217316afd2a",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-20",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D224",
+  "url": "https://chat.openai.com/share/7bd0924d-6aab-4dc4-bdee-78a0f2aaca37",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-14",
+  "model": "GPT-4",
+  "pair": 28,
+  "n_pairs": 29,
+  "lang": "en"
+ },
+ {
+  "item": "D225",
+  "url": "https://chat.openai.com/share/d7c957e5-0750-42b1-ac51-5d20bea54e34",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-18",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D226",
+  "url": "https://chat.openai.com/share/818d5139-d5a2-48ec-80a7-9d2d223ea729",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-31",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D227",
+  "url": "https://chat.openai.com/share/7f2d011a-a8da-4fa4-9c6d-e09102fdd49f",
+  "sources": [
+   "pr",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-28",
+  "model": "Default (GPT-3.5)",
+  "pair": 9,
+  "n_pairs": 21,
+  "lang": "en"
+ },
+ {
+  "item": "D228",
+  "url": "https://chat.openai.com/share/b1e09a40-2999-4fc5-820c-9f9f3a6955ea",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D229",
+  "url": "https://chat.openai.com/share/e55d0fc9-fedf-445c-8fae-50d0253f4c5d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-17",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D230",
+  "url": "https://chat.openai.com/share/683a6eeb-dca7-4143-a9db-2318bc5672f2",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-06",
+  "model": "GPT-4",
+  "pair": 1,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D231",
+  "url": "https://chat.openai.com/share/be5a2fa0-b8da-41d5-9e87-8f4beec691e6",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-18",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D232",
+  "url": "https://chat.openai.com/share/184ff4fa-49c5-40f6-9d6c-0a0b2d13971b",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-24",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D233",
+  "url": "https://chat.openai.com/share/59c9c587-311e-491e-9646-38913743ff1d",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-01",
+  "model": "Plugins",
+  "pair": 3,
+  "n_pairs": 13,
+  "lang": "en"
+ },
+ {
+  "item": "D234",
+  "url": "https://chat.openai.com/share/b6fe91cb-2722-4f00-820b-1dd121fbea11",
+  "sources": [
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D235",
+  "url": "https://chat.openai.com/share/24afafca-ca4e-46ef-89d5-a2dd13962593",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-03",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 10,
+  "lang": "en"
+ },
+ {
+  "item": "D236",
+  "url": "https://chat.openai.com/share/24254058-281d-412b-86ad-0b2e5afa12f6",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 18,
+  "lang": "ko"
+ },
+ {
+  "item": "D237",
+  "url": "https://chat.openai.com/share/a05fee36-09eb-4c94-8004-c3c33f0e89f5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-25",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D238",
+  "url": "https://chat.openai.com/share/47af2243-4d47-4dfe-91bb-4cf2f027699b",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-01",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 42,
+  "lang": "en"
+ },
+ {
+  "item": "D239",
+  "url": "https://chat.openai.com/share/0cd80cdc-1f72-482d-8b46-bde238870257",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "Advanced Data Analysis",
+  "pair": 6,
+  "n_pairs": 13,
+  "lang": "en"
+ },
+ {
+  "item": "D240",
+  "url": "https://chat.openai.com/share/4ff45953-7871-407e-ac58-989297b3793a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D241",
+  "url": "https://chat.openai.com/share/440a5108-f641-40c2-9870-c93663cf3c75",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D242",
+  "url": "https://chat.openai.com/share/09a4f6f0-1515-4b2c-b352-d4f9d6debc17",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D243",
+  "url": "https://chat.openai.com/share/d1ea3f05-37b8-4a44-ad35-46fb5f81aa68",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D244",
+  "url": "https://chat.openai.com/share/161a66d1-fe1a-4cd9-93e2-ef144471b522",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-24",
+  "model": "Default",
+  "pair": 9,
+  "n_pairs": 13,
+  "lang": "en"
+ },
+ {
+  "item": "D245",
+  "url": "https://chat.openai.com/share/c6599edc-b2e6-4c26-a9fd-78e6c78d456c",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-03",
+  "model": "Advanced Data Analysis",
+  "pair": 40,
+  "n_pairs": 53,
+  "lang": "en"
+ },
+ {
+  "item": "D246",
+  "url": "https://chat.openai.com/share/d09d47ad-3859-4404-957a-790207020dda",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D247",
+  "url": "https://chat.openai.com/share/1e191aa6-48f6-4808-bd24-a67e9dddc2d5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D248",
+  "url": "https://chat.openai.com/share/8fc1705b-89fe-4582-8576-2d6b9c831b3f",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D249",
+  "url": "https://chat.openai.com/share/68afc778-e3ea-4710-9ca9-886e76743b69",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D250",
+  "url": "https://chat.openai.com/share/ed4c7943-5762-4bdb-ac66-601356ce9ae8",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-28",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D251",
+  "url": "https://chat.openai.com/share/2142b4c2-c45a-4265-abb0-4a9718c0ed8b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-16",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D252",
+  "url": "https://chat.openai.com/share/9202c772-3173-4a9d-916f-3e527294d2dd",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-27",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D253",
+  "url": "https://chat.openai.com/share/d13410a4-4e0d-470c-93f7-d69aacde16cf",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D254",
+  "url": "https://chat.openai.com/share/3e018ae9-1e62-4dd2-bfd5-75c6ad8f0546",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-19",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D255",
+  "url": "https://chat.openai.com/share/ce7dd29a-051d-43bf-98e2-f2ec3a65469d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-31",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D256",
+  "url": "https://chat.openai.com/share/0123aceb-2a0d-4713-80c0-07d90dcc33c9",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D257",
+  "url": "https://chat.openai.com/share/7232447d-434f-4477-961b-a26bca1e7be8",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-05",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D258",
+  "url": "https://chat.openai.com/share/90692f3c-dc88-4ca1-81d5-5d557a4c4ea6",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D259",
+  "url": "https://chat.openai.com/share/07ee224f-764b-44f9-916a-7e13ba7f1092",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D260",
+  "url": "https://chat.openai.com/share/90ebe55e-bd60-47cf-b290-272980b7495e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "Advanced Data Analysis",
+  "pair": 1,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D261",
+  "url": "https://chat.openai.com/share/7b276092-2dad-4d22-9c2a-07e2eeaa11f1",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-12",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D262",
+  "url": "https://chat.openai.com/share/b991ba6d-b0f4-4115-886c-40729c32288f",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-31",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D263",
+  "url": "https://chat.openai.com/share/647ca18e-c368-424a-a939-284060cb5456",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D264",
+  "url": "https://chat.openai.com/share/e2b8c622-6a3f-417d-9142-fbf60643a965",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-31",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D265",
+  "url": "https://chat.openai.com/share/0faf7e4e-577a-4ea5-9206-215dca0936e6",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-04",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D266",
+  "url": "https://chat.openai.com/share/8bd33825-e8c6-447f-b86e-5827453f3448",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-05",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D267",
+  "url": "https://chat.openai.com/share/dba93de0-1f1b-4f79-a999-d0cde4c62aac",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-17",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D268",
+  "url": "https://chat.openai.com/share/b3c484d8-1a6f-4adc-b8d1-cfd226647902",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-22",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D269",
+  "url": "https://chat.openai.com/share/2f43b3b3-82ec-4d7d-939c-782244447415",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-22",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D270",
+  "url": "https://chat.openai.com/share/55c4ff38-c2b5-4c6d-8702-a3c096c1d1dd",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D271",
+  "url": "https://chat.openai.com/share/8cb16814-2855-4fbd-87e5-bde8ba349728",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-18",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D272",
+  "url": "https://chat.openai.com/share/6cddc53f-6699-4234-b500-9973a9b357b6",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-27",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 7,
+  "lang": "en"
+ },
+ {
+  "item": "D273",
+  "url": "https://chat.openai.com/share/14ec8acf-7a4f-4058-aa2c-a9a22789d8f2",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-17",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 4,
+  "lang": "en"
+ },
+ {
+  "item": "D274",
+  "url": "https://chat.openai.com/share/dc92fd96-676e-4600-b135-f0a842c04cc9",
+  "sources": [
+   "file",
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-26",
+  "model": "Advanced Data Analysis",
+  "pair": 3,
+  "n_pairs": 13,
+  "lang": "en"
+ },
+ {
+  "item": "D275",
+  "url": "https://chat.openai.com/share/3f347f56-d35f-41b2-bbf5-2d66fcd79475",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-12",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D276",
+  "url": "https://chat.openai.com/share/47891d03-89f0-4dac-91cc-4ee74683ab07",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D277",
+  "url": "https://chat.openai.com/share/cf6e2301-73a9-4354-bc2f-3b69a4d39bfc",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-22",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D278",
+  "url": "https://chat.openai.com/share/91537f79-b48a-4b50-b109-12f94405f7b5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "Advanced Data Analysis",
+  "pair": 9,
+  "n_pairs": 15,
+  "lang": "en"
+ },
+ {
+  "item": "D279",
+  "url": "https://chat.openai.com/share/92b4e61f-087c-4b58-afb4-1750b9c703a4",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-26",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D280",
+  "url": "https://chat.openai.com/share/704e3274-e669-49b1-a108-2a10a1da2ca3",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-06",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D281",
+  "url": "https://chat.openai.com/share/67f598d7-89c2-491a-9a7b-a027120e6acf",
+  "sources": [
+   "pr",
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-05-31",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D282",
+  "url": "https://chat.openai.com/share/bb0e173b-4c2c-4889-b0c8-f01d516b88cf",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-24",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D283",
+  "url": "https://chat.openai.com/share/b44935b7-e419-4dc1-b036-3b23abbbc399",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-20",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D284",
+  "url": "https://chat.openai.com/share/8bea5354-0760-47f1-85ce-436a6c6f40f6",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-07",
+  "model": "Default (GPT-3.5)",
+  "pair": 1,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D285",
+  "url": "https://chat.openai.com/share/0bad817d-14ab-428f-966c-83bc372fed40",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-01",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 60,
+  "lang": "en"
+ },
+ {
+  "item": "D286",
+  "url": "https://chat.openai.com/share/b175130a-0d77-465e-8187-59b92590df8b",
+  "sources": [
+   "discussion"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-20",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D287",
+  "url": "https://chat.openai.com/share/17c28969-96b1-41b6-80c7-a116e9cb8634",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-26",
+  "model": "Advanced Data Analysis",
+  "pair": 19,
+  "n_pairs": 24,
+  "lang": "en"
+ },
+ {
+  "item": "D288",
+  "url": "https://chat.openai.com/share/6fb9d957-8b61-487a-a8b4-4e3e45f23ae8",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-08",
+  "model": "Plugins",
+  "pair": 143,
+  "n_pairs": 301,
+  "lang": "en"
+ },
+ {
+  "item": "D289",
+  "url": "https://chat.openai.com/share/5ca0054b-352c-495b-88b7-b3d5289d80be",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-07",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 6,
+  "lang": "it"
+ },
+ {
+  "item": "D290",
+  "url": "https://chat.openai.com/share/856b8fba-3145-4e85-869a-52548b02244b",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-04",
+  "model": "GPT-4",
+  "pair": 3,
+  "n_pairs": 6,
+  "lang": "en"
+ },
+ {
+  "item": "D291",
+  "url": "https://chat.openai.com/share/cca33cb0-93f2-40c6-9d4b-33dff26f6973",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-18",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D292",
+  "url": "https://chat.openai.com/share/b4b81f0e-e910-4989-941e-7755c571bd4c",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-27",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D293",
+  "url": "https://chat.openai.com/share/2b402060-2cb3-4424-af25-970abeaada2d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-24",
+  "model": "Plugins",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D294",
+  "url": "https://chat.openai.com/share/f1cc7a9f-a1bb-4533-9df5-3af1e53c25fb",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D295",
+  "url": "https://chat.openai.com/share/07238a64-c9af-4224-a1ca-04bbab60e07a",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D296",
+  "url": "https://chat.openai.com/share/b79affb0-06e4-431d-a3ab-094504a96468",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-19",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D297",
+  "url": "https://chat.openai.com/share/88ee50af-84ed-40fe-9526-28d14bf50d50",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-08",
+  "model": "Advanced Data Analysis",
+  "pair": 0,
+  "n_pairs": 21,
+  "lang": "en"
+ },
+ {
+  "item": "D298",
+  "url": "https://chat.openai.com/share/53ce0785-3383-46cc-8faf-ebfde81ba41b",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-11",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D299",
+  "url": "https://chat.openai.com/share/76854e8a-0834-48be-8245-47551bd08c2e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D300",
+  "url": "https://chat.openai.com/share/70abea44-48b8-4310-a4ae-51f6b38acd0a",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D301",
+  "url": "https://chat.openai.com/share/e1f03f45-7d06-4d61-b32c-53b303831320",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D302",
+  "url": "https://chat.openai.com/share/692e1b13-0c07-41c3-9364-1be8a1db57a1",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-31",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D303",
+  "url": "https://chat.openai.com/share/e8e3eca0-2cdd-410c-b94e-c0b173eacb61",
+  "sources": [
+   "file",
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-27",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 11,
+  "lang": "en"
+ },
+ {
+  "item": "D304",
+  "url": "https://chat.openai.com/share/d3671f8b-4ee6-4e14-8a31-289717688636",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 6,
+  "lang": "en"
+ },
+ {
+  "item": "D305",
+  "url": "https://chat.openai.com/share/e6f25816-9949-460b-ac7e-50945be64d64",
+  "sources": [
+   "discussion"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-22",
+  "model": "Default",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D306",
+  "url": "https://chat.openai.com/share/6a1f6db3-3ea1-444a-90d5-01df38ee7f52",
+  "sources": [
+   "pr"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-21",
+  "model": "Default",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D307",
+  "url": "https://chat.openai.com/share/61555de8-a093-4763-a6d8-877b3fabd5f0",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D308",
+  "url": "https://chat.openai.com/share/a3622816-ce00-455e-a178-a75791555e5a",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-01",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D309",
+  "url": "https://chat.openai.com/share/4fd15898-4978-430e-b105-dc8d1683c9c5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-06",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D310",
+  "url": "https://chat.openai.com/share/09c9826f-b126-46de-bdcf-8fc3974426bb",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-29",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D311",
+  "url": "https://chat.openai.com/share/4a4d2047-57fc-4b94-848e-0e7bc0eef0ba",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 6,
+  "lang": "en"
+ },
+ {
+  "item": "D312",
+  "url": "https://chat.openai.com/share/1fa7f5ad-0d7e-41a0-9855-1733564c793e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-29",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D313",
+  "url": "https://chat.openai.com/share/20e21ac7-2314-422b-b679-818a921bde01",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-06",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D314",
+  "url": "https://chat.openai.com/share/8fd6624a-c4dc-4d71-898a-e1114fb2406e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D315",
+  "url": "https://chat.openai.com/share/19ad33f8-c595-4fd7-8ddf-272e56e1337d",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-15",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D316",
+  "url": "https://chat.openai.com/share/91efd434-e030-466b-984d-2ccc8a3b78d7",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-03",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "de"
+ },
+ {
+  "item": "D317",
+  "url": "https://chat.openai.com/share/d18913ea-f872-45d8-b74c-600addff6b54",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-05",
+  "model": "GPT-4",
+  "pair": 9,
+  "n_pairs": 17,
+  "lang": "en"
+ },
+ {
+  "item": "D318",
+  "url": "https://chat.openai.com/share/d5a744b8-20fa-4ceb-9896-114758537080",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-23",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D319",
+  "url": "https://chat.openai.com/share/d343e870-da01-498a-9264-1eed36c24616",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-02",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D320",
+  "url": "https://chat.openai.com/share/308207f2-c5c1-431b-9839-8bc0e0b9ecf5",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D321",
+  "url": "https://chat.openai.com/share/dbe7c9b0-f6fe-47ae-b0bf-3036a7d7dcb5",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-17",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D322",
+  "url": "https://chat.openai.com/share/43909dc8-030a-49c1-85de-ae0da9c0c4fb",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-07",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D323",
+  "url": "https://chat.openai.com/share/5e14af53-17cc-4591-9036-66644c5fff0e",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-30",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D324",
+  "url": "https://chat.openai.com/share/09291b04-532c-4c5c-adae-017538f447b6",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-16",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D325",
+  "url": "https://chat.openai.com/share/711b999f-a7d4-4882-9830-b2897e3f965b",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-24",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D326",
+  "url": "https://chat.openai.com/share/803e492a-4f22-448b-bd03-1489fe86eb3d",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-14",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D327",
+  "url": "https://chat.openai.com/share/722a4dd0-6544-41db-aeb4-38b49547f572",
+  "sources": [
+   "commit",
+   "commit",
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-10",
+  "model": "GPT-4",
+  "pair": 3,
+  "n_pairs": 5,
+  "lang": "en"
+ },
+ {
+  "item": "D328",
+  "url": "https://chat.openai.com/share/d46880f5-2d20-4115-801e-ea000e9f856f",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-09-17",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D329",
+  "url": "https://chat.openai.com/share/95f63b24-fbfb-4a3c-a179-dd74740658ac",
+  "sources": [
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 40,
+  "lang": "en"
+ },
+ {
+  "item": "D330",
+  "url": "https://chat.openai.com/share/65ee35ed-921b-47b9-a7be-ef79a7a194ef",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-10",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D331",
+  "url": "https://chat.openai.com/share/30c97365-704b-4731-a467-98cd21aadbe9",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D332",
+  "url": "https://chat.openai.com/share/de28ad07-f6dd-431c-9128-42d03aa5ca35",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-17",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D333",
+  "url": "https://chat.openai.com/share/e87dd574-b646-4834-b581-8ee57d330f6a",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-06-26",
+  "model": "Default (GPT-3.5)",
+  "pair": 1,
+  "n_pairs": 71,
+  "lang": "en"
+ },
+ {
+  "item": "D334",
+  "url": "https://chat.openai.com/share/1078eeab-70a4-45cb-a575-a0d8e2fb5313",
+  "sources": [
+   "commit",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-18",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D335",
+  "url": "https://chat.openai.com/share/803174c6-2cfe-48c8-bd0c-d88b517b4491",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-30",
+  "model": "Default (GPT-3.5)",
+  "pair": 9,
+  "n_pairs": 19,
+  "lang": "en"
+ },
+ {
+  "item": "D336",
+  "url": "https://chat.openai.com/share/e07a08b6-a9fd-40b4-ad29-55e90dbcbe9b",
+  "sources": [
+   "commit",
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-14",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D337",
+  "url": "https://chat.openai.com/share/738e5b55-fbf2-412c-ac94-8ec586af5e62",
+  "sources": [
+   "issue",
+   "issue",
+   "issue"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-08",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D338",
+  "url": "https://chat.openai.com/share/71fb3ae6-80d7-478c-8a27-a36aaa5ba921",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-08-09",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ },
+ {
+  "item": "D339",
+  "url": "https://chat.openai.com/share/9a7f804d-29f9-4219-90c0-c85ce1b07cd2",
+  "sources": [
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-05-31",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 2,
+  "lang": "en"
+ },
+ {
+  "item": "D340",
+  "url": "https://chat.openai.com/share/95090ac9-8de3-4714-9217-dc25032b4e87",
+  "sources": [
+   "commit"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-07-05",
+  "model": "GPT-4",
+  "pair": 0,
+  "n_pairs": 3,
+  "lang": "en"
+ },
+ {
+  "item": "D341",
+  "url": "https://chat.openai.com/share/0f24f5d8-fa45-438a-95c1-99e6b733c03d",
+  "sources": [
+   "file",
+   "file"
+  ],
+  "snapshot": "snapshot_20231012",
+  "date": "2023-10-01",
+  "model": "Default (GPT-3.5)",
+  "pair": 0,
+  "n_pairs": 1,
+  "lang": "en"
+ }
+]
